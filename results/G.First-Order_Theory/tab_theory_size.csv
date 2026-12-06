@@ -1,0 +1,4 @@
+,SupViT,MAE,DINO,ResNet
+R^2 (lr / steps exponents),0.96 (0.78/0.28),0.97 (0.76/0.41),0.98 (0.91/0.44),0.99 (0.68/0.48)
+corr. with learning rate,-0.85,-0.85,-0.84,-0.60
+"retrieval, low / mid / high lr",89 / 79 / 39,94 / 98 / 13,65 / 43 / 0,94 / 100 / 97

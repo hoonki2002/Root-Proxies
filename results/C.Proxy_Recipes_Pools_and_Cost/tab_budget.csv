@@ -1,0 +1,8 @@
+Budget,Allocation,Model-J,k-shift,k-shift-MJ
+80k,120 full-length leaves,96.94,96.27,95.80
+,400 proxies x 200 steps,97.47,97.41,96.94
+,800 proxies x 100 steps,96.97,96.97,95.53
+160k,240 full-length leaves,97.51,97.10,97.02
+,400 proxies x 400 steps,98.02,97.71,97.75
+,800 proxies x 200 steps,97.79,97.61,97.44
+,1600 proxies x 100 steps,97.08,97.48,95.65

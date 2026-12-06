@@ -1,0 +1,9 @@
+,Added,Model-J,k-shift,k-shift-MJ
+DINO,"full-length leaves, fixed recipe",81.25,91.5,79.1
+,"full-length leaves, random recipes",80.70,88.1,77.1
+,"400 mixed-k proxies, one recipe",82.18,93.6,82.0
+,"400 mixed-k proxies, random recipes",80.32,92.6,80.9
+MAE,"full-length leaves, fixed recipe",86.16,81.8,83.3
+,"full-length leaves, random recipes",86.57,72.1,85.6
+,"400 mixed-k proxies, one recipe",85.75,84.0,82.5
+,"400 mixed-k proxies, random recipes",85.41,80.7,85.7

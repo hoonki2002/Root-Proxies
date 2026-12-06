@@ -1,0 +1,11 @@
+# exp27: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp27/build.log
+{"tree": "SupViT", "mode": "r200", "n_real": 200, "n_proxy": 400, "scale": 3.538944925524211, "real_norm": 2.9635032328192383, "proxy_norm": 0.8373973868441215}
+{"tree": "SupViT", "mode": "r400", "n_real": 400, "n_proxy": 400, "scale": 3.783247690813828, "real_norm": 3.1680817300715565, "proxy_norm": 0.8373973868441215}
+
+### exp27/train.log
+VALIDATION best_val_acc=93.758 at_epoch=232/429 final_val_acc=53.516 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_1

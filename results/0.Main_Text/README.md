@@ -1,0 +1,12 @@
+# Main text (Sections 3-5)
+
+Numbers as printed in the paper (CSV) or the data plotted (figure folders), the command that produces them, and the measured outputs in [`../raw/`](../raw/).
+
+| Paper item | Numbers | Produced by | Raw source |
+|---|---|---|---|
+| Figure 1: limits of labelled leaves | [`fig1_limits/`](fig1_limits/) | `scripts/06_low_n.sh`, `scripts/01_eval_sets.sh` + `scripts/02_main_pools.sh` (labelled-only probes); `figures/fig1_limits.py` | `../raw/labelled_leaf_scaling/exp104/`, `exp113/` (+ training logs), `../raw/count_collapse/exp105/` |
+| Figure 2: predictions of the first-order account | [`fig2_theory/`](fig2_theory/) | `scripts/08_theory.sh` (`analysis/theory_first_steps.py`, `theory_step_budget.py`, `leaf_retrieval.py`); `figures/fig2_theory.py` | `fig2_theory/`; `../raw/theory_and_geometry/exp116/firststep.json`, `tau_*.json`, `exp115_log_extract.txt` (first steps, tau runs, DINO stability), `exp119_log_extract.txt` (seed replication of the first-step retrieval), `exp116/realret_*.json` |
+| Table 1: main results | [`tab_main.csv`](tab_main.csv) | `scripts/02_main_pools.sh`, `scripts/03_equal_compute.sh` | Model-J test: training logs of `../raw/count_collapse/exp67`, `../raw/coverage_and_shortcut/exp72`, `../raw/coverage_and_shortcut/exp110`, `../raw/other_trees_scaling/exp80`, `exp85`, `../raw/equal_compute_and_cost/exp88`, `../raw/alternatives_and_robustness/exp100` (eqh). k-shift-MJ: `../raw/posthoc_metrics_joint/exp108/exp108_summary.txt` (`default` column) and `exp108/<TREE>_mjk_s{1,2,3}.json` |
+| Figure 3: few labelled leaves plus proxies | [`fig3_ncurve/`](fig3_ncurve/) | `scripts/06_low_n.sh`; `figures/fig3_ncurve.py` | `../raw/labelled_leaf_scaling/exp107/`, `exp109/` (`exp109_summary.txt`/`.json`, `exp109_lowN_eval.log`); further subsets: `../raw/equal_compute_and_cost/exp103` |
+| Figure 4: coverage and the shortcut it creates | [`fig4_coverage/`](fig4_coverage/) | `scripts/04_coverage_shortcut.sh`; `figures/fig4_coverage.py` | `../raw/coverage_and_shortcut/exp110/` and `exp110_log_extract.txt`; k-shift-MJ / k-extreme also in `../raw/posthoc_metrics_joint/exp111/SupViT_*_cov.json`; control from `../raw/coverage_and_shortcut/exp66b` |
+| Table 2: coverage on SupViT | [`tab_coverage.csv`](tab_coverage.csv) | `scripts/04_coverage_shortcut.sh` | `../raw/coverage_and_shortcut/exp110/` and `exp110_log_extract.txt`; k-shift-MJ / k-extreme also in `../raw/posthoc_metrics_joint/exp111/SupViT_*_cov.json`; control from `../raw/coverage_and_shortcut/exp66b` |

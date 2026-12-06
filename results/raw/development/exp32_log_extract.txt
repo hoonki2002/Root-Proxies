@@ -1,0 +1,70 @@
+# exp32: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp32/DINO_mvprobe_proxy.log
+VALIDATION best_val_acc=80.12 at_epoch=326/500 final_val_acc=78.2 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/mvprobe/seed_1
+running: DINO/layer_47/mvprobe/seed_1
+
+### exp32/DINO_mvprobe_realonly.log
+VALIDATION best_val_acc=77.16 at_epoch=426/500 final_val_acc=72.13 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/mvprobe/seed_1
+running: DINO/layer_47/mvprobe/seed_1
+
+### exp32/DINO_probex4_proxy.log
+VALIDATION best_val_acc=75.6 at_epoch=426/500 final_val_acc=75.25 (Model-J validation accuracy, evaluated every 25 epochs)
+    return _run_code(code, main_globals, None,
+    exec(code, run_globals)
+    main()
+    prepared = (load_modelj_inputs(first, args.data_root) if first.task == "membership"
+    datasets = {split: ModelJDataset(data_root, job.model, job.layer, split)
+    datasets = {split: ModelJDataset(data_root, job.model, job.layer, split)
+    first_matrix, _ = self[0]
+    raise KeyError(f"Checkpoint lacks layer {self.layer_name}")
+KeyError: 'Checkpoint lacks layer vit.encoder.layer.7.attention.output.dense.weight'
+running: DINO/layer_47/probex4/seed_1
+
+### exp32/DINO_probex4_realonly.log
+VALIDATION best_val_acc=69.22 at_epoch=476/500 final_val_acc=69.22 (Model-J validation accuracy, evaluated every 25 epochs)
+    return _run_code(code, main_globals, None,
+    exec(code, run_globals)
+    main()
+    prepared = (load_modelj_inputs(first, args.data_root) if first.task == "membership"
+    datasets = {split: ModelJDataset(data_root, job.model, job.layer, split)
+    datasets = {split: ModelJDataset(data_root, job.model, job.layer, split)
+    first_matrix, _ = self[0]
+    raise KeyError(f"Checkpoint lacks layer {self.layer_name}")
+KeyError: 'Checkpoint lacks layer vit.encoder.layer.7.attention.output.dense.weight'
+running: DINO/layer_47/probex4/seed_1
+
+### exp32/MAE_mvprobe_proxy.log
+VALIDATION best_val_acc=78.616 at_epoch=151/500 final_val_acc=72.929 (Model-J validation accuracy, evaluated every 25 epochs)
+running: MAE/layer_65/mvprobe/seed_1
+
+### exp32/MAE_mvprobe_realonly.log
+VALIDATION best_val_acc=76.818 at_epoch=276/500 final_val_acc=75.788 (Model-J validation accuracy, evaluated every 25 epochs)
+running: MAE/layer_65/mvprobe/seed_1
+
+### exp32/MAE_probex4_proxy.log
+VALIDATION best_val_acc=73.909 at_epoch=401/500 final_val_acc=73.545 (Model-J validation accuracy, evaluated every 25 epochs)
+running: MAE/layer_65/probex4/seed_1
+
+### exp32/MAE_probex4_realonly.log
+VALIDATION best_val_acc=71.333 at_epoch=226/500 final_val_acc=71.02 (Model-J validation accuracy, evaluated every 25 epochs)
+running: MAE/layer_65/probex4/seed_1
+
+### exp32/SupViT_mvprobe_proxy.log
+VALIDATION best_val_acc=93.842 at_epoch=376/500 final_val_acc=87.684 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/mvprobe/seed_1
+
+### exp32/SupViT_mvprobe_realonly.log
+VALIDATION best_val_acc=92.4 at_epoch=451/500 final_val_acc=92.232 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/mvprobe/seed_1
+
+### exp32/SupViT_probex4_proxy.log
+VALIDATION best_val_acc=90.432 at_epoch=476/500 final_val_acc=90.432 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/probex4/seed_1
+
+### exp32/SupViT_probex4_realonly.log
+VALIDATION best_val_acc=87.589 at_epoch=451/500 final_val_acc=87.053 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/probex4/seed_1

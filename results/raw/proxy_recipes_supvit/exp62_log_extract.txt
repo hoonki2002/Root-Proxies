@@ -1,0 +1,82 @@
+# exp62: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp62/build.log
+combined SupViT_p50pkL 800
+{"tree": "SupViT", "mode": "all", "n_real": 694, "n_proxy": 800, "scale": 2.9249992853076967, "real_norm": 3.32155078140232, "proxy_norm": 1.1355731941838434}
+combined SupViT_p50x2pk 1200
+combined SupViT_p50x2pkL 1200
+{"tree": "SupViT", "mode": "all", "n_real": 694, "n_proxy": 800, "scale": 3.218577992182724, "real_norm": 3.32155078140232, "proxy_norm": 1.0319932558632092}
+{"tree": "SupViT", "mode": "all", "n_real": 694, "n_proxy": 1200, "scale": 3.0161201130658952, "real_norm": 3.32155078140232, "proxy_norm": 1.101266082545351}
+    assert [r["leaf_pos"] for r in recs] == list(range(NP)), (T, len(recs))
+AssertionError: ('SupViT', 1200)
+{"tree": "SupViT", "mode": "all", "n_real": 694, "n_proxy": 1200, "scale": 3.243910602258947, "real_norm": 3.32155078140232, "proxy_norm": 1.0239341303330947}
+
+### exp62/eval_evalk.log
+RESULT realall+proxy800_SupViT_p50pkL {"modelj_test": 98.585, "n_train": 1494, "n_eval": 200, "k10": {"acc": 99.27499890327454, "pred_pos": 9.375, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 99.17500019073486, "pred_pos": 29.274999618530273, "oracle_k_acc": 99.29999709129333}, "k50": {"acc": 98.29999804496765, "pred_pos": 50.04999923706055, "oracle_k_acc": 98.69999885559082}, "k70": {"acc": 97.54999876022339, "pred_pos": 70.55000305175781, "oracle_k_acc": 97.69999980926514}, "k90": {"acc": 98.50000143051147, "pred_pos": 90.44999694824219, "oracle_k_acc": 98.50000143051147}}
+RESULT realall+proxy800_SupViT_plain50_s200 {"modelj_test": 98.75, "n_train": 1494, "n_eval": 200, "k10": {"acc": 78.32499742507935, "pred_pos": 31.674999237060547, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 96.70000076293945, "pred_pos": 33.099998474121094, "oracle_k_acc": 99.50000047683716}, "k50": {"acc": 98.7500011920929, "pred_pos": 49.599998474121094, "oracle_k_acc": 98.7500011920929}, "k70": {"acc": 92.57500171661377, "pred_pos": 62.775001525878906, "oracle_k_acc": 98.35000038146973}, "k90": {"acc": 70.22500038146973, "pred_pos": 60.224998474121094, "oracle_k_acc": 98.7999975681305}}
+    st = torch.load(SD / f"state_{TREE}_{cond}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_SupViT_realall+proxy1200_SupViT_p50x2pk.pt'
+
+### exp62/eval_extk.log
+RESULT realall+proxy800_SupViT_p50pkL {"modelj_test": 98.585, "n_train": 1494, "n_eval": 40, "k5": {"acc": 99.50000047683716, "pred_pos": 4.5, "oracle_k_acc": 99.59999918937683}, "k95": {"acc": 98.69999885559082, "pred_pos": 94.9000015258789, "oracle_k_acc": 99.29999709129333}}
+RESULT realall+proxy800_SupViT_plain50_s200 {"modelj_test": 98.75, "n_train": 1494, "n_eval": 40, "k5": {"acc": 66.79999828338623, "pred_pos": 38.20000076293945, "oracle_k_acc": 99.6999979019165}, "k95": {"acc": 60.54999828338623, "pred_pos": 55.54999923706055, "oracle_k_acc": 99.19999837875366}}
+    st = torch.load(SD / f"state_{TREE}_{cond}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_SupViT_realall+proxy1200_SupViT_p50x2pk.pt'
+
+### exp62/eval_mjk.log
+RESULT realall+proxy800_SupViT_p50pkL {"modelj_test": 98.585, "n_train": 1494, "n_eval": 200, "k10": {"acc": 98.7749993801117, "pred_pos": 10.225000381469727, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 98.87499809265137, "pred_pos": 29.725000381469727, "oracle_k_acc": 99.09999966621399}, "k50": {"acc": 98.62499833106995, "pred_pos": 49.224998474121094, "oracle_k_acc": 99.04999732971191}, "k70": {"acc": 97.79999852180481, "pred_pos": 68.3499984741211, "oracle_k_acc": 98.65000247955322}, "k90": {"acc": 96.60000205039978, "pred_pos": 87.0, "oracle_k_acc": 99.29999709129333}}
+RESULT realall+proxy800_SupViT_plain50_s200 {"modelj_test": 98.75, "n_train": 1494, "n_eval": 200, "k10": {"acc": 78.4749984741211, "pred_pos": 31.524999618530273, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 97.00000286102295, "pred_pos": 32.849998474121094, "oracle_k_acc": 99.00000095367432}, "k50": {"acc": 98.50000143051147, "pred_pos": 49.849998474121094, "oracle_k_acc": 98.4499990940094}, "k70": {"acc": 94.0750002861023, "pred_pos": 64.17500305175781, "oracle_k_acc": 98.4499990940094}, "k90": {"acc": 72.79999852180481, "pred_pos": 62.79999923706055, "oracle_k_acc": 99.19999837875366}}
+    st = torch.load(SD / f"state_{TREE}_{cond}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_SupViT_realall+proxy1200_SupViT_p50x2pk.pt'
+
+### exp62/evalb_evalk.log
+RESULT realall+proxy1200_SupViT_p50x2pkL {"modelj_test": 98.885, "n_train": 1894, "n_eval": 200, "k10": {"acc": 99.55000281333923, "pred_pos": 9.699999809265137, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 99.44999814033508, "pred_pos": 29.549999237060547, "oracle_k_acc": 99.6999979019165}, "k50": {"acc": 98.92500042915344, "pred_pos": 50.07500076293945, "oracle_k_acc": 99.40000176429749}, "k70": {"acc": 98.67500066757202, "pred_pos": 70.2750015258789, "oracle_k_acc": 98.54999780654907}, "k90": {"acc": 98.72499704360962, "pred_pos": 89.875, "oracle_k_acc": 99.04999732971191}}
+RESULT realall+proxy1200_SupViT_p50x2pS {"modelj_test": 98.845, "n_train": 1894, "n_eval": 200, "k10": {"acc": 99.50000047683716, "pred_pos": 9.649999618530273, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 99.44999814033508, "pred_pos": 29.649999618530273, "oracle_k_acc": 99.59999918937683}, "k50": {"acc": 98.92500042915344, "pred_pos": 49.775001525878906, "oracle_k_acc": 99.09999966621399}, "k70": {"acc": 98.27499985694885, "pred_pos": 69.9749984741211, "oracle_k_acc": 98.54999780654907}, "k90": {"acc": 98.4499990940094, "pred_pos": 89.5, "oracle_k_acc": 99.09999966621399}}
+
+### exp62/evalb_extk.log
+RESULT realall+proxy1200_SupViT_p50x2pkL {"modelj_test": 98.885, "n_train": 1894, "n_eval": 40, "k5": {"acc": 99.59999918937683, "pred_pos": 4.599999904632568, "oracle_k_acc": 99.80000257492065}, "k95": {"acc": 98.90000224113464, "pred_pos": 94.5, "oracle_k_acc": 99.19999837875366}}
+RESULT realall+proxy1200_SupViT_p50x2pS {"modelj_test": 98.845, "n_train": 1894, "n_eval": 40, "k5": {"acc": 99.6500015258789, "pred_pos": 4.650000095367432, "oracle_k_acc": 99.6999979019165}, "k95": {"acc": 98.50000143051147, "pred_pos": 94.0999984741211, "oracle_k_acc": 99.29999709129333}}
+
+### exp62/evalb_mjk.log
+RESULT realall+proxy1200_SupViT_p50x2pkL {"modelj_test": 98.885, "n_train": 1894, "n_eval": 200, "k10": {"acc": 99.12499785423279, "pred_pos": 10.125, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.02499914169312, "pred_pos": 30.274999618530273, "oracle_k_acc": 99.29999709129333}, "k50": {"acc": 98.7500011920929, "pred_pos": 49.45000076293945, "oracle_k_acc": 99.19999837875366}, "k70": {"acc": 98.0750024318695, "pred_pos": 68.57499694824219, "oracle_k_acc": 99.04999732971191}, "k90": {"acc": 96.70000076293945, "pred_pos": 86.8499984741211, "oracle_k_acc": 99.34999942779541}}
+RESULT realall+proxy1200_SupViT_p50x2pS {"modelj_test": 98.845, "n_train": 1894, "n_eval": 200, "k10": {"acc": 98.65000247955322, "pred_pos": 10.75, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 98.87499809265137, "pred_pos": 30.174999237060547, "oracle_k_acc": 99.09999966621399}, "k50": {"acc": 98.69999885559082, "pred_pos": 49.45000076293945, "oracle_k_acc": 99.00000095367432}, "k70": {"acc": 97.37499952316284, "pred_pos": 67.7249984741211, "oracle_k_acc": 98.90000224113464}, "k90": {"acc": 94.47500109672546, "pred_pos": 84.625, "oracle_k_acc": 99.15000200271606}}
+
+### exp62/status.log
+evalk RESULT realall+proxy800_SupViT_p50pkL {"modelj_test": 98.585, "n_train": 1494, "n_eval": 200, "k10": {"acc": 99.27499890327454, "pred_pos": 9.375, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 99.17500019073486, "pred_pos": 29.274999618530273, "oracle_k_acc": 99.29999709129333}, "k50": {"acc": 98.29999804496765, "pred_pos": 50.04999923706055, "oracle_k_acc": 98.69999885559082}, "k70": {"acc": 97.54999876022339, "pred_pos": 70.55000305175781, "oracle_k_acc": 97.69999980926514}, "k90": {"acc": 98.50000143051147, "pred_pos": 90.44999694824219, "oracle_k_acc": 98.50000143051147}}
+evalk RESULT realall+proxy800_SupViT_plain50_s200 {"modelj_test": 98.75, "n_train": 1494, "n_eval": 200, "k10": {"acc": 78.32499742507935, "pred_pos": 31.674999237060547, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 96.70000076293945, "pred_pos": 33.099998474121094, "oracle_k_acc": 99.50000047683716}, "k50": {"acc": 98.7500011920929, "pred_pos": 49.599998474121094, "oracle_k_acc": 98.7500011920929}, "k70": {"acc": 92.57500171661377, "pred_pos": 62.775001525878906, "oracle_k_acc": 98.35000038146973}, "k90": {"acc": 70.22500038146973, "pred_pos": 60.224998474121094, "oracle_k_acc": 98.7999975681305}}
+mjk RESULT realall+proxy800_SupViT_p50pkL {"modelj_test": 98.585, "n_train": 1494, "n_eval": 200, "k10": {"acc": 98.7749993801117, "pred_pos": 10.225000381469727, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 98.87499809265137, "pred_pos": 29.725000381469727, "oracle_k_acc": 99.09999966621399}, "k50": {"acc": 98.62499833106995, "pred_pos": 49.224998474121094, "oracle_k_acc": 99.04999732971191}, "k70": {"acc": 97.79999852180481, "pred_pos": 68.3499984741211, "oracle_k_acc": 98.65000247955322}, "k90": {"acc": 96.60000205039978, "pred_pos": 87.0, "oracle_k_acc": 99.29999709129333}}
+mjk RESULT realall+proxy800_SupViT_plain50_s200 {"modelj_test": 98.75, "n_train": 1494, "n_eval": 200, "k10": {"acc": 78.4749984741211, "pred_pos": 31.524999618530273, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 97.00000286102295, "pred_pos": 32.849998474121094, "oracle_k_acc": 99.00000095367432}, "k50": {"acc": 98.50000143051147, "pred_pos": 49.849998474121094, "oracle_k_acc": 98.4499990940094}, "k70": {"acc": 94.0750002861023, "pred_pos": 64.17500305175781, "oracle_k_acc": 98.4499990940094}, "k90": {"acc": 72.79999852180481, "pred_pos": 62.79999923706055, "oracle_k_acc": 99.19999837875366}}
+extk RESULT realall+proxy800_SupViT_p50pkL {"modelj_test": 98.585, "n_train": 1494, "n_eval": 40, "k5": {"acc": 99.50000047683716, "pred_pos": 4.5, "oracle_k_acc": 99.59999918937683}, "k95": {"acc": 98.69999885559082, "pred_pos": 94.9000015258789, "oracle_k_acc": 99.29999709129333}}
+extk RESULT realall+proxy800_SupViT_plain50_s200 {"modelj_test": 98.75, "n_train": 1494, "n_eval": 40, "k5": {"acc": 66.79999828338623, "pred_pos": 38.20000076293945, "oracle_k_acc": 99.6999979019165}, "k95": {"acc": 60.54999828338623, "pred_pos": 55.54999923706055, "oracle_k_acc": 99.19999837875366}}
+evalk RESULT realall+proxy1200_SupViT_p50x2pkL {"modelj_test": 98.885, "n_train": 1894, "n_eval": 200, "k10": {"acc": 99.55000281333923, "pred_pos": 9.699999809265137, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 99.44999814033508, "pred_pos": 29.549999237060547, "oracle_k_acc": 99.6999979019165}, "k50": {"acc": 98.92500042915344, "pred_pos": 50.07500076293945, "oracle_k_acc": 99.40000176429749}, "k70": {"acc": 98.67500066757202, "pred_pos": 70.2750015258789, "oracle_k_acc": 98.54999780654907}, "k90": {"acc": 98.72499704360962, "pred_pos": 89.875, "oracle_k_acc": 99.04999732971191}}
+evalk RESULT realall+proxy1200_SupViT_p50x2pS {"modelj_test": 98.845, "n_train": 1894, "n_eval": 200, "k10": {"acc": 99.50000047683716, "pred_pos": 9.649999618530273, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 99.44999814033508, "pred_pos": 29.649999618530273, "oracle_k_acc": 99.59999918937683}, "k50": {"acc": 98.92500042915344, "pred_pos": 49.775001525878906, "oracle_k_acc": 99.09999966621399}, "k70": {"acc": 98.27499985694885, "pred_pos": 69.9749984741211, "oracle_k_acc": 98.54999780654907}, "k90": {"acc": 98.4499990940094, "pred_pos": 89.5, "oracle_k_acc": 99.09999966621399}}
+mjk RESULT realall+proxy1200_SupViT_p50x2pkL {"modelj_test": 98.885, "n_train": 1894, "n_eval": 200, "k10": {"acc": 99.12499785423279, "pred_pos": 10.125, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.02499914169312, "pred_pos": 30.274999618530273, "oracle_k_acc": 99.29999709129333}, "k50": {"acc": 98.7500011920929, "pred_pos": 49.45000076293945, "oracle_k_acc": 99.19999837875366}, "k70": {"acc": 98.0750024318695, "pred_pos": 68.57499694824219, "oracle_k_acc": 99.04999732971191}, "k90": {"acc": 96.70000076293945, "pred_pos": 86.8499984741211, "oracle_k_acc": 99.34999942779541}}
+mjk RESULT realall+proxy1200_SupViT_p50x2pS {"modelj_test": 98.845, "n_train": 1894, "n_eval": 200, "k10": {"acc": 98.65000247955322, "pred_pos": 10.75, "oracle_k_acc": 99.80000257492065}, "k30": {"acc": 98.87499809265137, "pred_pos": 30.174999237060547, "oracle_k_acc": 99.09999966621399}, "k50": {"acc": 98.69999885559082, "pred_pos": 49.45000076293945, "oracle_k_acc": 99.00000095367432}, "k70": {"acc": 97.37499952316284, "pred_pos": 67.7249984741211, "oracle_k_acc": 98.90000224113464}, "k90": {"acc": 94.47500109672546, "pred_pos": 84.625, "oracle_k_acc": 99.15000200271606}}
+extk RESULT realall+proxy1200_SupViT_p50x2pkL {"modelj_test": 98.885, "n_train": 1894, "n_eval": 40, "k5": {"acc": 99.59999918937683, "pred_pos": 4.599999904632568, "oracle_k_acc": 99.80000257492065}, "k95": {"acc": 98.90000224113464, "pred_pos": 94.5, "oracle_k_acc": 99.19999837875366}}
+extk RESULT realall+proxy1200_SupViT_p50x2pS {"modelj_test": 98.845, "n_train": 1894, "n_eval": 40, "k5": {"acc": 99.6500015258789, "pred_pos": 4.650000095367432, "oracle_k_acc": 99.6999979019165}, "k95": {"acc": 98.50000143051147, "pred_pos": 94.0999984741211, "oracle_k_acc": 99.29999709129333}}
+
+### exp62/train_realall+proxy1200_SupViT_p50x2pS.log
+VALIDATION best_val_acc=98.853 at_epoch=176/500 final_val_acc=97.053 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1200_SupViT_p50x2pS modelj_test 98.845
+
+### exp62/train_realall+proxy1200_SupViT_p50x2pkL.log
+VALIDATION best_val_acc=99.011 at_epoch=151/500 final_val_acc=98.074 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1200_SupViT_p50x2pkL modelj_test 98.885
+
+### exp62/train_realall+proxy800_SupViT_p50pkL.log
+VALIDATION best_val_acc=98.747 at_epoch=226/500 final_val_acc=95.895 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy800_SupViT_p50pkL modelj_test 98.585
+
+### exp62/train_realall+proxy800_SupViT_plain50_s200.log
+VALIDATION best_val_acc=98.747 at_epoch=176/500 final_val_acc=50.663 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy800_SupViT_plain50_s200 modelj_test 98.75

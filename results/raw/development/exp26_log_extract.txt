@@ -1,0 +1,23 @@
+# exp26: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp26/build.log
+{"tree": "MAE", "mode": "r200only", "n_real": 200, "n_proxy": 0}
+{"tree": "MAE", "mode": "r200", "n_real": 200, "n_proxy": 400, "scale": 10.150678498554658, "real_norm": 3.6492149111843384, "proxy_norm": 0.3595045308255941}
+{"tree": "DINO", "mode": "r200only", "n_real": 200, "n_proxy": 0}
+{"tree": "DINO", "mode": "r200", "n_real": 200, "n_proxy": 600, "scale": 3.941462978854406, "real_norm": 2.5791516214603356, "proxy_norm": 0.65436403571396}
+{"tree": "MAE", "mode": "r400only", "n_real": 400, "n_proxy": 0}
+{"tree": "MAE", "mode": "r400", "n_real": 400, "n_proxy": 400, "scale": 10.981990322033948, "real_norm": 3.948075278254029, "proxy_norm": 0.3595045308255941}
+{"tree": "DINO", "mode": "r400only", "n_real": 400, "n_proxy": 0}
+{"tree": "DINO", "mode": "r400", "n_real": 400, "n_proxy": 600, "scale": 4.400327691242293, "real_norm": 2.8794161865051984, "proxy_norm": 0.65436403571396}
+
+### exp26/train.log
+VALIDATION best_val_acc=81.545 at_epoch=316/429 final_val_acc=74.31 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/r_dsprobe/seed_1
+running: MAE/layer_65/r_dsprobe/seed_1
+running: MAE/layer_65/r_dsprobe/seed_1
+running: DINO/layer_47/r_dsprobe/seed_1
+running: MAE/layer_65/r_dsprobe/seed_1
+running: DINO/layer_47/r_dsprobe/seed_1
+running: MAE/layer_65/r_dsprobe/seed_1
+running: DINO/layer_47/r_dsprobe/seed_1

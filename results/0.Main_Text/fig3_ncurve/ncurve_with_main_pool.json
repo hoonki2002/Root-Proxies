@@ -1,0 +1,139 @@
+{
+ "ResNet": {
+  "100": {
+   "cond": "real100+proxy800_ResNet_rcombo",
+   "seeds": [
+    95.395,
+    95.335,
+    95.165
+   ]
+  },
+  "200": {
+   "cond": "real200+proxy800_ResNet_rcombo",
+   "seeds": [
+    96.615,
+    96.74,
+    96.83
+   ]
+  },
+  "400": {
+   "cond": "real400+proxy800_ResNet_rcombo",
+   "seeds": [
+    98.105,
+    98.0,
+    98.08
+   ]
+  },
+  "all": {
+   "cond": "realall+proxy800_ResNet_rcombo",
+   "seeds": [
+    98.685,
+    98.71,
+    98.82
+   ]
+  }
+ },
+ "SupViT": {
+  "100": {
+   "cond": "real100+proxy2400_SupViT_qC2400",
+   "seeds": [
+    97.125,
+    97.21,
+    97.38
+   ]
+  },
+  "200": {
+   "cond": "real200+proxy2400_SupViT_qC2400",
+   "seeds": [
+    97.8,
+    97.87,
+    98.225
+   ]
+  },
+  "400": {
+   "cond": "real400+proxy2400_SupViT_qC2400",
+   "seeds": [
+    98.73,
+    98.69,
+    98.6
+   ]
+  },
+  "all": {
+   "cond": "realall+proxy2400_SupViT_qC2400",
+   "seeds": [
+    99.05,
+    99.095,
+    99.055
+   ]
+  }
+ },
+ "MAE": {
+  "100": {
+   "cond": "real100+proxy1200_MAE_mcombo",
+   "seeds": [
+    80.82,
+    80.555,
+    80.96
+   ]
+  },
+  "200": {
+   "cond": "real200+proxy1200_MAE_mcombo",
+   "seeds": [
+    83.35,
+    83.48,
+    83.805
+   ]
+  },
+  "400": {
+   "cond": "real400+proxy1200_MAE_mcombo",
+   "seeds": [
+    86.1,
+    85.94,
+    86.325
+   ]
+  },
+  "all": {
+   "cond": "realall+proxy1200_MAE_mcombo",
+   "seeds": [
+    87.72,
+    88.015,
+    87.84
+   ]
+  }
+ },
+ "DINO": {
+  "100": {
+   "cond": "real100+proxy2000_DINO_dcombo",
+   "seeds": [
+    81.35323383084577,
+    81.636815920398,
+    81.35323383084577
+   ]
+  },
+  "200": {
+   "cond": "real200+proxy2000_DINO_dcombo",
+   "seeds": [
+    82.8457711442786,
+    82.56716417910448,
+    82.51243781094527
+   ]
+  },
+  "400": {
+   "cond": "real400+proxy2000_DINO_dcombo",
+   "seeds": [
+    84.32338308457712,
+    84.30845771144278,
+    84.03482587064677
+   ]
+  },
+  "all": {
+   "cond": "realall+proxy2000_DINO_dcombo",
+   "seeds": [
+    85.48756218905473,
+    85.42786069651741,
+    84.83582089552239
+   ]
+  }
+ },
+ "_note": "exp107: real{N}+main pool (tab:main), R-DSProbe seeds 1-3, Model-J test; 'all' = tab:main row"
+}

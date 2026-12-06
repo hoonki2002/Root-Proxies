@@ -1,0 +1,116 @@
+# exp70: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp70/build.log
+combined DINO_fcombo 2400
+    P = torch.stack([r["disp"][STEP].double().reshape(-1) for r in recs]).to(dev); Y = torch.stack([r["label"] for r in recs])
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 10.55 GiB. GPU 2 has a total capacity of 79.25 GiB of which 6.04 GiB is free. Process 3845161 has 7.10 GiB memory in use. Process 3845332 has 7.10 GiB memory in use. Process 3845489 has 7.10 GiB memory in use. Process 3845650 has 7.10 GiB memory in use. Process 3845925 has 7.10 GiB memory in use. Process 3846864 has 5.65 GiB memory in use. Process 3847747 has 7.10 GiB memory in use. Process 3847910 has 7.10 GiB memory in use. Process 3848085 has 7.10 GiB memory in use. Process 3854407 has 7.10 GiB memory in use. Including non-PyTorch memory, this process has 3.57 GiB memory in use. Of the allocated memory 3.08 GiB is allocated by PyTorch, and 15.50 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 400, "scale": 3.865572220326146, "real_norm": 3.1419453401993076, "proxy_norm": 0.8128021315132008}
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 2400, "scale": 4.277071602857425, "real_norm": 3.1419453401993076, "proxy_norm": 0.7346019968663227}
+
+### exp70/eval_evalk.log
+RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 200, "k10": {"acc": 97.12499976158142, "pred_pos": 10.925000190734863, "oracle_k_acc": 97.54999876022339}, "k30": {"acc": 92.1500027179718, "pred_pos": 33.54999923706055, "oracle_k_acc": 93.59999895095825}, "k50": {"acc": 89.17499780654907, "pred_pos": 54.67499923706055, "oracle_k_acc": 90.89999794960022}, "k70": {"acc": 90.6000018119812, "pred_pos": 71.94999694824219, "oracle_k_acc": 90.89999794960022}, "k90": {"acc": 93.17499995231628, "pred_pos": 89.82499694824219, "oracle_k_acc": 93.69999766349792}}
+    st = torch.load(SD / f"state_{TREE}_{cond}{SFX}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_DINO_realall+proxy2400_DINO_fcombo.pt'
+
+### exp70/eval_evfrA.log
+RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 52.57499814033508, "pred_pos": 49.775001525878906, "oracle_k_acc": 52.70000100135803}}
+RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 60.02500057220459, "pred_pos": 50.67499923706055, "oracle_k_acc": 60.44999957084656}}
+RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 50.575000047683716, "pred_pos": 1.024999976158142, "oracle_k_acc": 55.69999814033508}}
+RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 56.2749981880188, "pred_pos": 9.975000381469727, "oracle_k_acc": 62.199997901916504}}
+RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 52.47499942779541, "pred_pos": 8.975000381469727, "oracle_k_acc": 55.34999966621399}}
+    st = torch.load(SD / f"state_{TREE}_{cond}{SFX}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_DINO_realall+proxy2400_DINO_fcombo.pt'
+
+### exp70/eval_evfrB.log
+RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 60.00000238418579, "pred_pos": 49.650001525878906, "oracle_k_acc": 59.3999981880188}}
+RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 72.50000238418579, "pred_pos": 50.70000076293945, "oracle_k_acc": 72.04999923706055}}
+RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 56.65000081062317, "pred_pos": 10.050000190734863, "oracle_k_acc": 64.24999833106995}}
+RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 70.45000195503235, "pred_pos": 28.450000762939453, "oracle_k_acc": 74.40000176429749}}
+RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 61.07500195503235, "pred_pos": 32.125, "oracle_k_acc": 62.699997425079346}}
+    st = torch.load(SD / f"state_{TREE}_{cond}{SFX}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_DINO_realall+proxy2400_DINO_fcombo.pt'
+
+### exp70/eval_evfrC.log
+RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 68.84999871253967, "pred_pos": 49.75, "oracle_k_acc": 68.80000233650208}}
+RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 81.5750002861023, "pred_pos": 50.57500076293945, "oracle_k_acc": 81.5999984741211}}
+RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 71.875, "pred_pos": 32.42499923706055, "oracle_k_acc": 75.55000185966492}}
+RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 82.52500295639038, "pred_pos": 40.07500076293945, "oracle_k_acc": 84.14999842643738}}
+RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 71.97499871253967, "pred_pos": 49.17499923706055, "oracle_k_acc": 72.10000157356262}}
+    st = torch.load(SD / f"state_{TREE}_{cond}{SFX}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_DINO_realall+proxy2400_DINO_fcombo.pt'
+
+### exp70/eval_evfrE.log
+RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 88.22500109672546, "pred_pos": 49.224998474121094, "oracle_k_acc": 88.40000033378601}}
+RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 94.65000033378601, "pred_pos": 49.400001525878906, "oracle_k_acc": 94.55000162124634}}
+RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 90.70000052452087, "pred_pos": 56.04999923706055, "oracle_k_acc": 93.4000015258789}}
+RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 96.60000205039978, "pred_pos": 49.79999923706055, "oracle_k_acc": 96.79999947547913}}
+RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 89.30000066757202, "pred_pos": 54.54999923706055, "oracle_k_acc": 90.9500002861023}}
+    st = torch.load(SD / f"state_{TREE}_{cond}{SFX}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_DINO_realall+proxy2400_DINO_fcombo.pt'
+
+### exp70/eval_fix_evalk.log
+RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 200, "k10": {"acc": 98.72499704360962, "pred_pos": 10.774999618530273, "oracle_k_acc": 99.40000176429749}, "k30": {"acc": 97.77500033378601, "pred_pos": 29.774999618530273, "oracle_k_acc": 97.64999747276306}, "k50": {"acc": 95.82499861717224, "pred_pos": 48.82500076293945, "oracle_k_acc": 96.35000228881836}, "k70": {"acc": 94.9500024318695, "pred_pos": 67.1500015258789, "oracle_k_acc": 96.29999995231628}, "k90": {"acc": 94.0500020980835, "pred_pos": 86.0999984741211, "oracle_k_acc": 96.64999842643738}}
+
+### exp70/eval_fix_evfrA.log
+RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 54.90000247955322, "pred_pos": 7.199999809265137, "oracle_k_acc": 63.499999046325684}}
+
+### exp70/eval_fix_evfrB.log
+RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 70.37500143051147, "pred_pos": 29.174999237060547, "oracle_k_acc": 74.6999979019165}}
+
+### exp70/eval_fix_evfrC.log
+RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 81.74999952316284, "pred_pos": 40.400001525878906, "oracle_k_acc": 84.50000286102295}}
+
+### exp70/eval_fix_evfrE.log
+RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 96.02500200271606, "pred_pos": 48.775001525878906, "oracle_k_acc": 96.20000123977661}}
+
+### exp70/status.log
+DINO evfrA RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 52.57499814033508, "pred_pos": 49.775001525878906, "oracle_k_acc": 52.70000100135803}}
+DINO evfrA RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 60.02500057220459, "pred_pos": 50.67499923706055, "oracle_k_acc": 60.44999957084656}}
+DINO evfrA RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 50.575000047683716, "pred_pos": 1.024999976158142, "oracle_k_acc": 55.69999814033508}}
+DINO evfrA RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 56.2749981880188, "pred_pos": 9.975000381469727, "oracle_k_acc": 62.199997901916504}}
+DINO evfrA RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 52.47499942779541, "pred_pos": 8.975000381469727, "oracle_k_acc": 55.34999966621399}}
+DINO evfrB RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 60.00000238418579, "pred_pos": 49.650001525878906, "oracle_k_acc": 59.3999981880188}}
+DINO evfrB RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 72.50000238418579, "pred_pos": 50.70000076293945, "oracle_k_acc": 72.04999923706055}}
+DINO evfrB RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 56.65000081062317, "pred_pos": 10.050000190734863, "oracle_k_acc": 64.24999833106995}}
+DINO evfrB RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 70.45000195503235, "pred_pos": 28.450000762939453, "oracle_k_acc": 74.40000176429749}}
+DINO evfrB RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 61.07500195503235, "pred_pos": 32.125, "oracle_k_acc": 62.699997425079346}}
+DINO evfrC RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 68.84999871253967, "pred_pos": 49.75, "oracle_k_acc": 68.80000233650208}}
+DINO evfrC RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 81.5750002861023, "pred_pos": 50.57500076293945, "oracle_k_acc": 81.5999984741211}}
+DINO evfrC RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 71.875, "pred_pos": 32.42499923706055, "oracle_k_acc": 75.55000185966492}}
+DINO evfrC RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 82.52500295639038, "pred_pos": 40.07500076293945, "oracle_k_acc": 84.14999842643738}}
+DINO evfrC RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 71.97499871253967, "pred_pos": 49.17499923706055, "oracle_k_acc": 72.10000157356262}}
+DINO evfrE RESULT real {"modelj_test": 79.02985074626865, "n_train": 700, "n_eval": 40, "k50": {"acc": 88.22500109672546, "pred_pos": 49.224998474121094, "oracle_k_acc": 88.40000033378601}}
+DINO evfrE RESULT realall+proxy1600 {"modelj_test": 84.03482587064677, "n_train": 2300, "n_eval": 40, "k50": {"acc": 94.65000033378601, "pred_pos": 49.400001525878906, "oracle_k_acc": 94.55000162124634}}
+DINO evfrE RESULT realall+proxy400_DINO_pkmixL_s300 {"modelj_test": 82.17910447761194, "n_train": 1100, "n_eval": 40, "k50": {"acc": 90.70000052452087, "pred_pos": 56.04999923706055, "oracle_k_acc": 93.4000015258789}}
+DINO evfrE RESULT realall+proxy2000_DINO_dcombo {"modelj_test": 85.48756218905473, "n_train": 2700, "n_eval": 40, "k50": {"acc": 96.60000205039978, "pred_pos": 49.79999923706055, "oracle_k_acc": 96.79999947547913}}
+DINO evfrE RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 40, "k50": {"acc": 89.30000066757202, "pred_pos": 54.54999923706055, "oracle_k_acc": 90.9500002861023}}
+DINO evalk RESULT realall+proxy400_DINO_pfrmix {"modelj_test": 80.17412935323384, "n_train": 1100, "n_eval": 200, "k10": {"acc": 97.12499976158142, "pred_pos": 10.925000190734863, "oracle_k_acc": 97.54999876022339}, "k30": {"acc": 92.1500027179718, "pred_pos": 33.54999923706055, "oracle_k_acc": 93.59999895095825}, "k50": {"acc": 89.17499780654907, "pred_pos": 54.67499923706055, "oracle_k_acc": 90.89999794960022}, "k70": {"acc": 90.6000018119812, "pred_pos": 71.94999694824219, "oracle_k_acc": 90.89999794960022}, "k90": {"acc": 93.17499995231628, "pred_pos": 89.82499694824219, "oracle_k_acc": 93.69999766349792}}
+DINO evfrA RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 54.90000247955322, "pred_pos": 7.199999809265137, "oracle_k_acc": 63.499999046325684}}
+DINO evfrB RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 70.37500143051147, "pred_pos": 29.174999237060547, "oracle_k_acc": 74.6999979019165}}
+DINO evfrC RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 81.74999952316284, "pred_pos": 40.400001525878906, "oracle_k_acc": 84.50000286102295}}
+DINO evfrE RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 40, "k50": {"acc": 96.02500200271606, "pred_pos": 48.775001525878906, "oracle_k_acc": 96.20000123977661}}
+DINO evalk RESULT realall+proxy2400_DINO_fcombo {"modelj_test": 84.92039800995025, "n_train": 3100, "n_eval": 200, "k10": {"acc": 98.72499704360962, "pred_pos": 10.774999618530273, "oracle_k_acc": 99.40000176429749}, "k30": {"acc": 97.77500033378601, "pred_pos": 29.774999618530273, "oracle_k_acc": 97.64999747276306}, "k50": {"acc": 95.82499861717224, "pred_pos": 48.82500076293945, "oracle_k_acc": 96.35000228881836}, "k70": {"acc": 94.9500024318695, "pred_pos": 67.1500015258789, "oracle_k_acc": 96.29999995231628}, "k90": {"acc": 94.0500020980835, "pred_pos": 86.0999984741211, "oracle_k_acc": 96.64999842643738}}
+
+### exp70/train_realall+proxy2400_DINO_fcombo.log
+VALIDATION best_val_acc=83.5 at_epoch=76/500 final_val_acc=82.3 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy2400_DINO_fcombo modelj_test 84.92039800995025
+
+### exp70/train_realall+proxy400_DINO_pfrmix.log
+VALIDATION best_val_acc=79.23 at_epoch=126/500 final_val_acc=76.63 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy400_DINO_pfrmix modelj_test 80.17412935323384

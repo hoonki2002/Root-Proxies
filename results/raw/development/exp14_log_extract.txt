@@ -1,0 +1,10 @@
+# exp14: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp14/analysis.txt
+    R = torch.stack([(ds[order[p]][0] - Wpre).flatten() for p in pos]).double()
+RuntimeError: stack expects a non-empty TensorList
+MAE [MAE_lpft200_real*.pt]: n=64 real-leaf subsets; real disp norm 4.172
+    33 steps: retrieval@1  73.4%  matched cos 0.0218  mismatched -0.0003  norm ratio 0.051
+    67 steps: retrieval@1  75.0%  matched cos 0.0324  mismatched -0.0005  norm ratio 0.072
+   100 steps: retrieval@1  76.6%  matched cos 0.0411  mismatched -0.0007  norm ratio 0.086

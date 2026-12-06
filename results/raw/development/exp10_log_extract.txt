@@ -1,0 +1,13 @@
+# exp10: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp10/build.log
+{"n_real": 694, "n_proxy": 400, "scale": 3.966516773977723}
+
+### exp10/real694+proxy400_ep500.log
+VALIDATION best_val_acc=97.621 at_epoch=326/500 final_val_acc=50.347 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp10/real694+proxy400_steps3000.log
+VALIDATION best_val_acc=97.6 at_epoch=321/334 final_val_acc=50.505 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1

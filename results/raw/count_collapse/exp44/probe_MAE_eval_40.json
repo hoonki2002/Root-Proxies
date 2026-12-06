@@ -1,0 +1,18 @@
+{
+ "_eval": {
+  "n": 40,
+  "k_counts": {
+   "50": 40
+  }
+ },
+ "realall+proxy400_MAE_mjkmix_s300": {
+  "modelj_test": 85.185,
+  "n_train": 1099,
+  "n_eval": 40,
+  "k50": {
+   "acc": 57.32499957084656,
+   "pred_pos": 37.375,
+   "oracle_k_acc": 58.149999380111694
+  }
+ }
+}

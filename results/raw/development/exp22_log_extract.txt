@@ -1,0 +1,14 @@
+# exp22: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp22/build.log
+    recs = sorted([r for f in glob.glob(str(Z / f"results/exp11/{PREFIX}*.pt")) for r in torch.load(f, weights_only=False)],
+    recs = sorted([r for f in glob.glob(str(Z / f"results/exp11/{PREFIX}*.pt")) for r in torch.load(f, weights_only=False)],
+    with _open_zipfile_reader(opened_file) as opened_zipfile:
+    super().__init__(torch._C.PyTorchFileReader(name_or_buffer))
+RuntimeError: PytorchStreamReader failed reading zip archive: failed finding central directory
+{"tree": "SupViT", "mode": "all", "n_real": 694, "n_proxy": 400, "scale": 9.532288251062798, "real_norm": 3.32155078140232, "proxy_norm": 0.3484526164042495}
+
+### exp22/train.log
+VALIDATION best_val_acc=96.453 at_epoch=276/500 final_val_acc=50.347 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1

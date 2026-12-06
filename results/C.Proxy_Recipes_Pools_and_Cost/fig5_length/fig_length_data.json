@@ -1,0 +1,72 @@
+{
+ "_note": "Figure 4 (fig:length): SupViT, probe seed 1, all labelled leaves + 400 mixed-k models. x = backbone steps per model (a Model-J leaf has 666). evalk = k-shift, mjk = k-shift-MJ (mean accuracy over k), mj = Model-J test accuracy. Raw lines: raw/proxy_recipes_supvit/ (exp49, exp60, exp61 RESULT lines).",
+ "lpft_mixed_k": {
+  "x": [
+   25,
+   50,
+   100
+  ],
+  "evalk": [
+   93.18,
+   94.88,
+   96.24
+  ],
+  "mjk": [
+   91.99,
+   93.67,
+   95.46
+  ],
+  "mj": [
+   95.43,
+   95.88,
+   96.67
+  ]
+ },
+ "plain_mixed_k": {
+  "x": [
+   50,
+   100,
+   200,
+   300,
+   400
+  ],
+  "evalk": [
+   71.4,
+   96.35,
+   97.41,
+   97.45,
+   97.71
+  ],
+  "mjk": [
+   75.25,
+   94.78,
+   96.94,
+   97.3,
+   97.75
+  ],
+  "mj": [
+   95.53,
+   96.61,
+   97.47,
+   97.83,
+   98.02
+  ]
+ },
+ "full_length_mixed_k_leaves": {
+  "x": 666,
+  "evalk": 97.6,
+  "mjk": 97.55,
+  "mj": 97.81
+ },
+ "no_proxies": {
+  "evalk": 82.2,
+  "mjk": 84.45,
+  "mj": 96.18
+ },
+ "plain_matched_plus_mixed_k_800": {
+  "x": 200,
+  "evalk": 98.48,
+  "mjk": 97.49,
+  "mj": 98.46
+ }
+}

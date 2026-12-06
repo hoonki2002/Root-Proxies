@@ -1,0 +1,135 @@
+# exp66: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp66/build.log
+combined SupViT_qC2400 2400
+{"tree": "SupViT", "mode": "all", "n_real": 694, "n_proxy": 400, "scale": 3.4140769129192896, "real_norm": 3.32155078140232, "proxy_norm": 0.9728986388189325}
+{"tree": "SupViT", "mode": "all", "n_real": 694, "n_proxy": 2400, "scale": 3.142780277945642, "real_norm": 3.32155078140232, "proxy_norm": 1.056882915013561}
+
+### exp66/eval_evalk.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 200, "k10": {"acc": 98.90000224113464, "pred_pos": 9.5, "oracle_k_acc": 99.00000095367432}, "k30": {"acc": 97.29999899864197, "pred_pos": 30.850000381469727, "oracle_k_acc": 98.00000190734863}, "k50": {"acc": 95.39999961853027, "pred_pos": 52.25, "oracle_k_acc": 96.14999890327454}, "k70": {"acc": 94.70000267028809, "pred_pos": 72.3499984741211, "oracle_k_acc": 95.39999961853027}, "k90": {"acc": 96.07499837875366, "pred_pos": 90.625, "oracle_k_acc": 96.10000252723694}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 200, "k10": {"acc": 99.80000257492065, "pred_pos": 10.050000190734863, "oracle_k_acc": 100.0}, "k30": {"acc": 99.75000023841858, "pred_pos": 29.950000762939453, "oracle_k_acc": 99.84999895095825}, "k50": {"acc": 99.47500228881836, "pred_pos": 49.724998474121094, "oracle_k_acc": 99.6999979019165}, "k70": {"acc": 98.87499809265137, "pred_pos": 69.67500305175781, "oracle_k_acc": 99.25000071525574}, "k90": {"acc": 98.29999804496765, "pred_pos": 88.94999694824219, "oracle_k_acc": 99.25000071525574}}
+
+### exp66/eval_extk.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k5": {"acc": 99.29999709129333, "pred_pos": 4.400000095367432, "oracle_k_acc": 99.50000047683716}, "k95": {"acc": 97.10000157356262, "pred_pos": 94.80000305175781, "oracle_k_acc": 97.60000109672546}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k5": {"acc": 99.6500015258789, "pred_pos": 5.050000190734863, "oracle_k_acc": 99.90000128746033}, "k95": {"acc": 98.29999804496765, "pred_pos": 93.5999984741211, "oracle_k_acc": 99.19999837875366}}
+
+### exp66/eval_mjk.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 200, "k10": {"acc": 97.2249984741211, "pred_pos": 11.725000381469727, "oracle_k_acc": 99.29999709129333}, "k30": {"acc": 97.42500185966492, "pred_pos": 30.725000381469727, "oracle_k_acc": 98.1000006198883}, "k50": {"acc": 96.97499871253967, "pred_pos": 49.625, "oracle_k_acc": 97.00000286102295}, "k70": {"acc": 95.22500038146973, "pred_pos": 67.17500305175781, "oracle_k_acc": 96.60000205039978}, "k90": {"acc": 93.84999871253967, "pred_pos": 85.05000305175781, "oracle_k_acc": 98.1000006198883}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 200, "k10": {"acc": 98.84999990463257, "pred_pos": 11.0, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.17500019073486, "pred_pos": 30.225000381469727, "oracle_k_acc": 99.55000281333923}, "k50": {"acc": 99.42499995231628, "pred_pos": 49.67499923706055, "oracle_k_acc": 99.75000023841858}, "k70": {"acc": 97.94999957084656, "pred_pos": 68.4000015258789, "oracle_k_acc": 98.90000224113464}, "k90": {"acc": 96.14999890327454, "pred_pos": 86.25, "oracle_k_acc": 99.50000047683716}}
+
+### exp66/eval_new_A.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 60.02500057220459, "pred_pos": 15.475000381469727, "oracle_k_acc": 68.69999766349792}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 71.35000228881836, "pred_pos": 26.049999237060547, "oracle_k_acc": 77.70000100135803}}
+
+### exp66/eval_new_B.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 80.37499785423279, "pred_pos": 43.67499923706055, "oracle_k_acc": 81.84999823570251}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 90.10000228881836, "pred_pos": 46.75, "oracle_k_acc": 90.89999794960022}}
+
+### exp66/eval_new_C.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 87.87500262260437, "pred_pos": 50.974998474121094, "oracle_k_acc": 88.84999752044678}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 95.85000276565552, "pred_pos": 49.79999923706055, "oracle_k_acc": 95.89999914169312}}
+
+### exp66/eval_new_D.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 92.10000038146973, "pred_pos": 53.29999923706055, "oracle_k_acc": 93.25000047683716}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 98.25000166893005, "pred_pos": 50.29999923706055, "oracle_k_acc": 98.60000014305115}}
+
+### exp66/eval_new_E.log
+RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 95.20000219345093, "pred_pos": 51.849998474121094, "oracle_k_acc": 96.35000228881836}}
+RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 99.50000047683716, "pred_pos": 49.900001525878906, "oracle_k_acc": 99.59999918937683}}
+
+### exp66/eval_old_A.log
+RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 62.97500133514404, "pred_pos": 49.974998474121094, "oracle_k_acc": 62.65000104904175}}
+RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 64.34999704360962, "pred_pos": 49.95000076293945, "oracle_k_acc": 64.14999961853027}}
+RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 73.32500219345093, "pred_pos": 47.525001525878906, "oracle_k_acc": 73.25000166893005}}
+RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 50.40000081062317, "pred_pos": 0.4000000059604645, "oracle_k_acc": 68.84999871253967}}
+RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 50.09999871253967, "pred_pos": 0.10000000149011612, "oracle_k_acc": 69.15000081062317}}
+RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 53.974997997283936, "pred_pos": 4.074999809265137, "oracle_k_acc": 75.40000081062317}}
+
+### exp66/eval_old_B.log
+RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 76.39999985694885, "pred_pos": 49.849998474121094, "oracle_k_acc": 76.30000114440918}}
+RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 80.15000224113464, "pred_pos": 49.150001525878906, "oracle_k_acc": 80.65000176429749}}
+RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 89.27500247955322, "pred_pos": 48.275001525878906, "oracle_k_acc": 89.55000042915344}}
+RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 64.82499837875366, "pred_pos": 15.425000190734863, "oracle_k_acc": 82.8000009059906}}
+RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 59.324997663497925, "pred_pos": 9.425000190734863, "oracle_k_acc": 83.30000042915344}}
+RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 76.5749990940094, "pred_pos": 26.875, "oracle_k_acc": 90.49999713897705}}
+
+### exp66/eval_old_C.log
+RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 83.87500047683716, "pred_pos": 49.775001525878906, "oracle_k_acc": 84.20000076293945}}
+RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 88.42499852180481, "pred_pos": 48.92499923706055, "oracle_k_acc": 88.45000267028809}}
+RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 95.45000195503235, "pred_pos": 49.04999923706055, "oracle_k_acc": 95.55000066757202}}
+RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 83.27500224113464, "pred_pos": 35.07500076293945, "oracle_k_acc": 90.49999713897705}}
+RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 78.60000133514404, "pred_pos": 29.049999237060547, "oracle_k_acc": 91.29999876022339}}
+RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 91.90000295639038, "pred_pos": 42.29999923706055, "oracle_k_acc": 96.24999761581421}}
+
+### exp66/eval_old_D.log
+RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 90.42500257492065, "pred_pos": 50.275001525878906, "oracle_k_acc": 90.2999997138977}}
+RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 93.80000233650208, "pred_pos": 49.5, "oracle_k_acc": 93.80000233650208}}
+RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 97.87499904632568, "pred_pos": 49.375, "oracle_k_acc": 98.15000295639038}}
+RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 93.99999976158142, "pred_pos": 47.150001525878906, "oracle_k_acc": 95.05000114440918}}
+RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 93.82500052452087, "pred_pos": 45.67499923706055, "oracle_k_acc": 95.74999809265137}}
+RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 97.72499799728394, "pred_pos": 48.375, "oracle_k_acc": 98.7500011920929}}
+
+### exp66/eval_old_E.log
+RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 94.24999952316284, "pred_pos": 49.900001525878906, "oracle_k_acc": 94.15000081062317}}
+RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 96.27500176429749, "pred_pos": 50.17499923706055, "oracle_k_acc": 96.20000123977661}}
+RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 99.15000200271606, "pred_pos": 49.75, "oracle_k_acc": 99.40000176429749}}
+RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 97.14999794960022, "pred_pos": 49.900001525878906, "oracle_k_acc": 97.54999876022339}}
+RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 97.77500033378601, "pred_pos": 49.82500076293945, "oracle_k_acc": 98.15000295639038}}
+RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 99.27499890327454, "pred_pos": 49.724998474121094, "oracle_k_acc": 99.55000281333923}}
+
+### exp66/status.log
+frA RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 62.97500133514404, "pred_pos": 49.974998474121094, "oracle_k_acc": 62.65000104904175}}
+frA RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 64.34999704360962, "pred_pos": 49.95000076293945, "oracle_k_acc": 64.14999961853027}}
+frA RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 73.32500219345093, "pred_pos": 47.525001525878906, "oracle_k_acc": 73.25000166893005}}
+frA RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 50.40000081062317, "pred_pos": 0.4000000059604645, "oracle_k_acc": 68.84999871253967}}
+frA RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 50.09999871253967, "pred_pos": 0.10000000149011612, "oracle_k_acc": 69.15000081062317}}
+frA RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 53.974997997283936, "pred_pos": 4.074999809265137, "oracle_k_acc": 75.40000081062317}}
+frB RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 76.39999985694885, "pred_pos": 49.849998474121094, "oracle_k_acc": 76.30000114440918}}
+frB RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 80.15000224113464, "pred_pos": 49.150001525878906, "oracle_k_acc": 80.65000176429749}}
+frB RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 89.27500247955322, "pred_pos": 48.275001525878906, "oracle_k_acc": 89.55000042915344}}
+frB RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 64.82499837875366, "pred_pos": 15.425000190734863, "oracle_k_acc": 82.8000009059906}}
+frB RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 59.324997663497925, "pred_pos": 9.425000190734863, "oracle_k_acc": 83.30000042915344}}
+frB RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 76.5749990940094, "pred_pos": 26.875, "oracle_k_acc": 90.49999713897705}}
+frC RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 83.87500047683716, "pred_pos": 49.775001525878906, "oracle_k_acc": 84.20000076293945}}
+frC RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 88.42499852180481, "pred_pos": 48.92499923706055, "oracle_k_acc": 88.45000267028809}}
+frC RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 95.45000195503235, "pred_pos": 49.04999923706055, "oracle_k_acc": 95.55000066757202}}
+frC RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 83.27500224113464, "pred_pos": 35.07500076293945, "oracle_k_acc": 90.49999713897705}}
+frC RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 78.60000133514404, "pred_pos": 29.049999237060547, "oracle_k_acc": 91.29999876022339}}
+frC RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 91.90000295639038, "pred_pos": 42.29999923706055, "oracle_k_acc": 96.24999761581421}}
+frD RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 90.42500257492065, "pred_pos": 50.275001525878906, "oracle_k_acc": 90.2999997138977}}
+frD RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 93.80000233650208, "pred_pos": 49.5, "oracle_k_acc": 93.80000233650208}}
+frD RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 97.87499904632568, "pred_pos": 49.375, "oracle_k_acc": 98.15000295639038}}
+frD RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 93.99999976158142, "pred_pos": 47.150001525878906, "oracle_k_acc": 95.05000114440918}}
+frD RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 93.82500052452087, "pred_pos": 45.67499923706055, "oracle_k_acc": 95.74999809265137}}
+frD RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 97.72499799728394, "pred_pos": 48.375, "oracle_k_acc": 98.7500011920929}}
+frE RESULT real {"modelj_test": 96.175, "n_train": 694, "n_eval": 40, "k50": {"acc": 94.24999952316284, "pred_pos": 49.900001525878906, "oracle_k_acc": 94.15000081062317}}
+frE RESULT realall+proxy400_SupViT_lpft15new {"modelj_test": 97.41, "n_train": 1094, "n_eval": 40, "k50": {"acc": 96.27500176429749, "pred_pos": 50.17499923706055, "oracle_k_acc": 96.20000123977661}}
+frE RESULT realall+proxy1600_SupViT_qA1600 {"modelj_test": 99.075, "n_train": 2294, "n_eval": 40, "k50": {"acc": 99.15000200271606, "pred_pos": 49.75, "oracle_k_acc": 99.40000176429749}}
+frE RESULT realall+proxy400_SupViT_plainkmix_s200 {"modelj_test": 97.47, "n_train": 1094, "n_eval": 40, "k50": {"acc": 97.14999794960022, "pred_pos": 49.900001525878906, "oracle_k_acc": 97.54999876022339}}
+frE RESULT realall+proxy400_SupViT_plainkmixL_s400 {"modelj_test": 98.02, "n_train": 1094, "n_eval": 40, "k50": {"acc": 97.77500033378601, "pred_pos": 49.82500076293945, "oracle_k_acc": 98.15000295639038}}
+frE RESULT realall+proxy2000_SupViT_qB2000 {"modelj_test": 99.01, "n_train": 2694, "n_eval": 40, "k50": {"acc": 99.27499890327454, "pred_pos": 49.724998474121094, "oracle_k_acc": 99.55000281333923}}
+frA RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 60.02500057220459, "pred_pos": 15.475000381469727, "oracle_k_acc": 68.69999766349792}}
+frA RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 71.35000228881836, "pred_pos": 26.049999237060547, "oracle_k_acc": 77.70000100135803}}
+frB RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 80.37499785423279, "pred_pos": 43.67499923706055, "oracle_k_acc": 81.84999823570251}}
+frB RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 90.10000228881836, "pred_pos": 46.75, "oracle_k_acc": 90.89999794960022}}
+frC RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 87.87500262260437, "pred_pos": 50.974998474121094, "oracle_k_acc": 88.84999752044678}}
+frC RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 95.85000276565552, "pred_pos": 49.79999923706055, "oracle_k_acc": 95.89999914169312}}
+frD RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 92.10000038146973, "pred_pos": 53.29999923706055, "oracle_k_acc": 93.25000047683716}}
+frD RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 98.25000166893005, "pred_pos": 50.29999923706055, "oracle_k_acc": 98.60000014305115}}
+frE RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k50": {"acc": 95.20000219345093, "pred_pos": 51.849998474121094, "oracle_k_acc": 96.35000228881836}}
+frE RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k50": {"acc": 99.50000047683716, "pred_pos": 49.900001525878906, "oracle_k_acc": 99.59999918937683}}
+evalk RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 200, "k10": {"acc": 98.90000224113464, "pred_pos": 9.5, "oracle_k_acc": 99.00000095367432}, "k30": {"acc": 97.29999899864197, "pred_pos": 30.850000381469727, "oracle_k_acc": 98.00000190734863}, "k50": {"acc": 95.39999961853027, "pred_pos": 52.25, "oracle_k_acc": 96.14999890327454}, "k70": {"acc": 94.70000267028809, "pred_pos": 72.3499984741211, "oracle_k_acc": 95.39999961853027}, "k90": {"acc": 96.07499837875366, "pred_pos": 90.625, "oracle_k_acc": 96.10000252723694}}
+evalk RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 200, "k10": {"acc": 99.80000257492065, "pred_pos": 10.050000190734863, "oracle_k_acc": 100.0}, "k30": {"acc": 99.75000023841858, "pred_pos": 29.950000762939453, "oracle_k_acc": 99.84999895095825}, "k50": {"acc": 99.47500228881836, "pred_pos": 49.724998474121094, "oracle_k_acc": 99.6999979019165}, "k70": {"acc": 98.87499809265137, "pred_pos": 69.67500305175781, "oracle_k_acc": 99.25000071525574}, "k90": {"acc": 98.29999804496765, "pred_pos": 88.94999694824219, "oracle_k_acc": 99.25000071525574}}
+mjk RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 200, "k10": {"acc": 97.2249984741211, "pred_pos": 11.725000381469727, "oracle_k_acc": 99.29999709129333}, "k30": {"acc": 97.42500185966492, "pred_pos": 30.725000381469727, "oracle_k_acc": 98.1000006198883}, "k50": {"acc": 96.97499871253967, "pred_pos": 49.625, "oracle_k_acc": 97.00000286102295}, "k70": {"acc": 95.22500038146973, "pred_pos": 67.17500305175781, "oracle_k_acc": 96.60000205039978}, "k90": {"acc": 93.84999871253967, "pred_pos": 85.05000305175781, "oracle_k_acc": 98.1000006198883}}
+mjk RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 200, "k10": {"acc": 98.84999990463257, "pred_pos": 11.0, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.17500019073486, "pred_pos": 30.225000381469727, "oracle_k_acc": 99.55000281333923}, "k50": {"acc": 99.42499995231628, "pred_pos": 49.67499923706055, "oracle_k_acc": 99.75000023841858}, "k70": {"acc": 97.94999957084656, "pred_pos": 68.4000015258789, "oracle_k_acc": 98.90000224113464}, "k90": {"acc": 96.14999890327454, "pred_pos": 86.25, "oracle_k_acc": 99.50000047683716}}
+extk RESULT realall+proxy400_SupViT_pfrmix {"modelj_test": 96.96, "n_train": 1094, "n_eval": 40, "k5": {"acc": 99.29999709129333, "pred_pos": 4.400000095367432, "oracle_k_acc": 99.50000047683716}, "k95": {"acc": 97.10000157356262, "pred_pos": 94.80000305175781, "oracle_k_acc": 97.60000109672546}}
+extk RESULT realall+proxy2400_SupViT_qC2400 {"modelj_test": 99.05, "n_train": 3094, "n_eval": 40, "k5": {"acc": 99.6500015258789, "pred_pos": 5.050000190734863, "oracle_k_acc": 99.90000128746033}, "k95": {"acc": 98.29999804496765, "pred_pos": 93.5999984741211, "oracle_k_acc": 99.19999837875366}}
+
+### exp66/train_realall+proxy2400_SupViT_qC2400.log
+VALIDATION best_val_acc=99.126 at_epoch=76/500 final_val_acc=97.884 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy2400_SupViT_qC2400 modelj_test 99.05
+
+### exp66/train_realall+proxy400_SupViT_pfrmix.log
+VALIDATION best_val_acc=97.358 at_epoch=301/500 final_val_acc=49.116 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy400_SupViT_pfrmix modelj_test 96.96

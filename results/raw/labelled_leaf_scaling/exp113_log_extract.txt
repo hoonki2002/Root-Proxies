@@ -1,0 +1,108 @@
+# exp113: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp113/build.log
+{"tree": "SupViT", "mode": "r150only", "n_real": 150, "n_proxy": 0}
+{"tree": "SupViT", "mode": "r300only", "n_real": 300, "n_proxy": 0}
+{"tree": "SupViT", "mode": "r550only", "n_real": 550, "n_proxy": 0}
+{"tree": "SupViT", "mode": "r50only", "n_real": 50, "n_proxy": 0}
+{"tree": "ResNet", "mode": "r150only", "n_real": 150, "n_proxy": 0}
+{"tree": "ResNet", "mode": "r300only", "n_real": 300, "n_proxy": 0}
+{"tree": "ResNet", "mode": "r550only", "n_real": 550, "n_proxy": 0}
+{"tree": "ResNet", "mode": "r50only", "n_real": 50, "n_proxy": 0}
+
+### exp113/train_ResNet_real150_s1.log
+VALIDATION best_val_acc=75.04 at_epoch=226/500 final_val_acc=71.54 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real150 modelj_test 75.24
+
+### exp113/train_ResNet_real150_s2.log
+VALIDATION best_val_acc=75.22 at_epoch=151/500 final_val_acc=71.88 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real150 modelj_test 76.165
+
+### exp113/train_ResNet_real150_s3.log
+VALIDATION best_val_acc=75.92 at_epoch=151/500 final_val_acc=72.94 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real150 modelj_test 76.415
+
+### exp113/train_ResNet_real300_s1.log
+VALIDATION best_val_acc=87.02 at_epoch=76/500 final_val_acc=84.52 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real300 modelj_test 88.13
+
+### exp113/train_ResNet_real300_s2.log
+VALIDATION best_val_acc=87.37 at_epoch=76/500 final_val_acc=84.86 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real300 modelj_test 88.3
+
+### exp113/train_ResNet_real300_s3.log
+VALIDATION best_val_acc=87.65 at_epoch=126/500 final_val_acc=84.27 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real300 modelj_test 88.19
+
+### exp113/train_ResNet_real50_s1.log
+VALIDATION best_val_acc=60.02 at_epoch=500/500 final_val_acc=60.02 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real50 modelj_test 60.16
+
+### exp113/train_ResNet_real50_s2.log
+VALIDATION best_val_acc=59.99 at_epoch=500/500 final_val_acc=59.99 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real50 modelj_test 60.22
+
+### exp113/train_ResNet_real50_s3.log
+VALIDATION best_val_acc=60.52 at_epoch=500/500 final_val_acc=60.52 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real50 modelj_test 60.4
+
+### exp113/train_ResNet_real550_s1.log
+VALIDATION best_val_acc=94.75 at_epoch=101/500 final_val_acc=93.25 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real550 modelj_test 95.62
+
+### exp113/train_ResNet_real550_s2.log
+VALIDATION best_val_acc=94.74 at_epoch=76/500 final_val_acc=92.44 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real550 modelj_test 95.92
+
+### exp113/train_ResNet_real550_s3.log
+VALIDATION best_val_acc=94.68 at_epoch=76/500 final_val_acc=93.27 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real550 modelj_test 96.02
+
+### exp113/train_SupViT_real150_s1.log
+VALIDATION best_val_acc=73.589 at_epoch=451/500 final_val_acc=73.495 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real150 modelj_test 72.95
+
+### exp113/train_SupViT_real150_s2.log
+VALIDATION best_val_acc=74.2 at_epoch=500/500 final_val_acc=74.2 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real150 modelj_test 73.175
+
+### exp113/train_SupViT_real150_s3.log
+VALIDATION best_val_acc=73.242 at_epoch=500/500 final_val_acc=73.242 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real150 modelj_test 73.19
+
+### exp113/train_SupViT_real300_s1.log
+VALIDATION best_val_acc=85.558 at_epoch=451/500 final_val_acc=85.484 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real300 modelj_test 84.93
+
+### exp113/train_SupViT_real300_s2.log
+VALIDATION best_val_acc=85.821 at_epoch=476/500 final_val_acc=85.768 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real300 modelj_test 85.345
+
+### exp113/train_SupViT_real300_s3.log
+VALIDATION best_val_acc=85.116 at_epoch=500/500 final_val_acc=85.116 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real300 modelj_test 84.965
+
+### exp113/train_SupViT_real50_s1.log
+VALIDATION best_val_acc=58.368 at_epoch=500/500 final_val_acc=58.368 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real50 modelj_test 57.64
+
+### exp113/train_SupViT_real50_s2.log
+VALIDATION best_val_acc=58.168 at_epoch=476/500 final_val_acc=58.158 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real50 modelj_test 57.745
+
+### exp113/train_SupViT_real50_s3.log
+VALIDATION best_val_acc=58.547 at_epoch=500/500 final_val_acc=58.547 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real50 modelj_test 57.49
+
+### exp113/train_SupViT_real550_s1.log
+VALIDATION best_val_acc=94.211 at_epoch=426/500 final_val_acc=94.032 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real550 modelj_test 93.89
+
+### exp113/train_SupViT_real550_s2.log
+VALIDATION best_val_acc=94.211 at_epoch=476/500 final_val_acc=94.105 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real550 modelj_test 93.925
+
+### exp113/train_SupViT_real550_s3.log
+VALIDATION best_val_acc=94.379 at_epoch=500/500 final_val_acc=94.379 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real550 modelj_test 93.91

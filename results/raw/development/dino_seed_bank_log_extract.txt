@@ -1,0 +1,5 @@
+# dino_seed_bank: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### dino_seed_bank
+realall+proxy600

@@ -1,0 +1,16 @@
+# exp17: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp17/analysis.txt
+ResNet [ResNet_real*_steps.pt]: n=64 real-leaf subsets; real disp norm 13.243
+   117 steps: retrieval@1  98.4%  matched cos 0.0544  mismatched -0.0009  norm ratio 0.606
+   233 steps: retrieval@1  98.4%  matched cos 0.0874  mismatched -0.0014  norm ratio 0.798
+   350 steps: retrieval@1  98.4%  matched cos 0.1017  mismatched -0.0016  norm ratio 0.907
+ResNet [ResNet_lpft200_real*.pt]: n=64 real-leaf subsets; real disp norm 13.243
+   117 steps: retrieval@1 100.0%  matched cos 0.0786  mismatched -0.0012  norm ratio 0.449
+   233 steps: retrieval@1  98.4%  matched cos 0.0980  mismatched -0.0015  norm ratio 0.595
+   350 steps: retrieval@1  98.4%  matched cos 0.1084  mismatched -0.0017  norm ratio 0.700
+
+### exp17/baseline.log
+VALIDATION best_val_acc=96.67 at_epoch=76/500 final_val_acc=95.76 (Model-J validation accuracy, evaluated every 25 epochs)
+running: ResNet/layer_98/r_dsprobe/seed_1

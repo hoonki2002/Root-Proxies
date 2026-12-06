@@ -1,0 +1,16 @@
+# exp12: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp12/analysis.txt
+DINO: n=64 real-leaf subsets; real disp norm 2.530
+   100 steps: retrieval@1  71.9%  matched cos 0.0136  mismatched -0.0002  norm ratio 0.258
+   200 steps: retrieval@1  73.4%  matched cos 0.0233  mismatched -0.0004  norm ratio 0.334
+   300 steps: retrieval@1  73.4%  matched cos 0.0292  mismatched -0.0005  norm ratio 0.392
+MAE: n=64 real-leaf subsets; real disp norm 4.172
+    33 steps: retrieval@1   6.2%  matched cos 0.0019  mismatched -0.0000  norm ratio 0.054
+    67 steps: retrieval@1  10.9%  matched cos 0.0033  mismatched -0.0001  norm ratio 0.098
+   100 steps: retrieval@1  14.1%  matched cos 0.0050  mismatched -0.0001  norm ratio 0.133
+SupViT [SupViT_real*_steps.pt]: n=64 real-leaf subsets; real disp norm 2.840
+    33 steps: retrieval@1  29.7%  matched cos 0.0091  mismatched -0.0001  norm ratio 0.166
+    67 steps: retrieval@1  95.3%  matched cos 0.0245  mismatched -0.0004  norm ratio 0.252
+   100 steps: retrieval@1 100.0%  matched cos 0.0371  mismatched -0.0006  norm ratio 0.295

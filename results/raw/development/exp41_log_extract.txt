@@ -1,0 +1,19 @@
+# exp41: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp41/build.log
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 600, "scale": 4.891553552528357, "real_norm": 3.1419453401993076, "proxy_norm": 0.6423205442727479}
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 600, "scale": 5.422575297737484, "real_norm": 3.1419453401993076, "proxy_norm": 0.579419402716317}
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 600, "scale": 6.092787767009578, "real_norm": 3.1419453401993076, "proxy_norm": 0.515682715424932}
+
+### exp41/train_DINO_k10new.log
+VALIDATION best_val_acc=80.18 at_epoch=151/500 final_val_acc=78.76 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/r_dsprobe/seed_1
+
+### exp41/train_DINO_k20new.log
+VALIDATION best_val_acc=81.23 at_epoch=151/500 final_val_acc=79.63 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/r_dsprobe/seed_1
+
+### exp41/train_DINO_kmixnew.log
+VALIDATION best_val_acc=79.49 at_epoch=101/500 final_val_acc=77.3 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/r_dsprobe/seed_1

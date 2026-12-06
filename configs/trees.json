@@ -1,0 +1,99 @@
+{
+ "_doc": "Per-tree settings hard-coded in rootproxies/train_models.py (TREES) and used by every pool. lr/wd: the learning rate and weight decay of one Model-J recipe of the tree, used by every proxy at a constant learning rate (AdamW, batch 64, fresh head). leaf_steps: length of a fixed-recipe full-length leaf (Model-J recipe, cosine schedule), the unit of 'leaf equivalents'. probe_layer: R-DSProbe layer index in the official code's indexing; the probed weight is the attention output projection of `block` (ViT) or `key` (ResNet).",
+ "SupViT": {
+  "root": "references/SupViT.safetensors",
+  "probe_layer": 53,
+  "block": 6,
+  "key": "vit.encoder.layer.6.attention.output.dense.weight",
+  "lr": 7e-05,
+  "wd": 0.01,
+  "image_norm": {
+   "mean": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "std": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "leaf_steps": 666,
+  "random_crop": true,
+  "modelj_data": "$RDSPROBE_DIR/data"
+ },
+ "MAE": {
+  "root": "references/MAE.safetensors",
+  "probe_layer": 65,
+  "block": 8,
+  "key": "vit.encoder.layer.8.attention.output.dense.weight",
+  "lr": 3e-05,
+  "wd": 0.03,
+  "image_norm": "imagenet",
+  "leaf_steps": 666,
+  "random_crop": true,
+  "modelj_data": "$RDSPROBE_DIR/data"
+ },
+ "DINO": {
+  "root": "references/DINO.bin",
+  "probe_layer": 47,
+  "block": 5,
+  "key": "vit.encoder.layer.5.attention.output.dense.weight",
+  "lr": 9e-05,
+  "wd": 0.007,
+  "image_norm": "imagenet",
+  "leaf_steps": 1998,
+  "random_crop": true,
+  "modelj_data": "$RDSPROBE_DIR/data"
+ },
+ "ResNet": {
+  "root": "references/ResNet.bin",
+  "probe_layer": 98,
+  "key": "resnet.encoder.stages.3.layers.0.shortcut.convolution.weight",
+  "lr": 0.0003,
+  "wd": 0.009,
+  "image_norm": "imagenet",
+  "leaf_steps": 2331,
+  "random_crop": false,
+  "modelj_data": "$MJ_DATA_RESNET"
+ },
+ "imagenet_norm": {
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ]
+ },
+ "proxy_recipes_tab_recipes": {
+  "_doc": "tab:recipes: backbone steps per pool and tree; 'lpft' = 200 head-only steps at lr 1e-3 before the backbone steps.",
+  "SupViT": {
+   "matched": "plain 200",
+   "mixed_k": "plain 400",
+   "mixed_fraction": "plain 200"
+  },
+  "DINO": {
+   "matched": "plain 100",
+   "mixed_k": "plain 300",
+   "mixed_fraction": "plain 300"
+  },
+  "MAE": {
+   "matched": "lpft + 100",
+   "mixed_k": "plain 300 (larger pool); lpft + 400 in the main pool",
+   "mixed_fraction": "plain 300"
+  },
+  "ResNet": {
+   "matched": "lpft + 117",
+   "mixed_k": "lpft + 350",
+   "mixed_fraction": null
+  }
+ },
+ "label_set_lists": {
+  "_doc": "Label sets are drawn from fixed generator seeds inside train_models.py: k=50 proxies use list seed 777 (the 'NEW' list); --k-mix uses list seed 7799 unless --list-seed is given; --k-classes K uses 7770+K. Training seeds: --seed-base (default 50000) + position. Evaluation sets and diagnostic/held-out proxies use their own list seeds and seed bases (see eval_sets.json, proxy_pools.json)."
+ }
+}

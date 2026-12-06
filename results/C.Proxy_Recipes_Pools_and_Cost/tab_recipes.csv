@@ -1,0 +1,5 @@
+Tree (leaf length),matched (k=50),mixed-k,mixed-fraction
+SupViT (666),plain 200 (30%),plain 400 (60%),plain 200 (30%)
+"DINO (1,998)",plain 100 (5%),plain 300 (15%),plain 300 (15%)
+MAE (666),LP-FT + 100 (15%),plain 300 (45%),plain 300 (45%)
+"ResNet (2,331)",LP-FT + 117 (5%),LP-FT + 350 (15%),-

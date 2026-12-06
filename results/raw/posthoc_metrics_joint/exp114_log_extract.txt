@@ -1,0 +1,141 @@
+# exp114: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp114/build.log
+{"tree": "SupViT", "seed": 1, "bank": "realall+pseudomjk1", "n_real": 694, "n_pseudo": 200, "pseudo_label_acc": 95.25, "pseudo_pos": 47.1}
+{"tree": "DINO", "seed": 1, "bank": "realall+pseudomjk1", "n_real": 700, "n_pseudo": 200, "pseudo_label_acc": 74.45, "pseudo_pos": 45.4}
+{"tree": "MAE", "seed": 1, "bank": "realall+pseudomjk1", "n_real": 699, "n_pseudo": 200, "pseudo_label_acc": 85.02, "pseudo_pos": 44.6}
+{"tree": "ResNet", "seed": 1, "bank": "realall+pseudomjk1", "n_real": 701, "n_pseudo": 200, "pseudo_label_acc": 95.6, "pseudo_pos": 48.0}
+{"tree": "SupViT", "seed": 1, "bank": "realall+pseudoextk1", "n_real": 694, "n_pseudo": 40, "pseudo_label_acc": 81.17, "pseudo_pos": 32.4}
+{"tree": "SupViT", "seed": 2, "bank": "realall+pseudomjk2", "n_real": 694, "n_pseudo": 200, "pseudo_label_acc": 95.2, "pseudo_pos": 46.9}
+{"tree": "DINO", "seed": 2, "bank": "realall+pseudomjk2", "n_real": 700, "n_pseudo": 200, "pseudo_label_acc": 73.7, "pseudo_pos": 46.3}
+{"tree": "MAE", "seed": 2, "bank": "realall+pseudomjk2", "n_real": 699, "n_pseudo": 200, "pseudo_label_acc": 85.17, "pseudo_pos": 43.6}
+{"tree": "ResNet", "seed": 2, "bank": "realall+pseudomjk2", "n_real": 701, "n_pseudo": 200, "pseudo_label_acc": 95.59, "pseudo_pos": 47.8}
+{"tree": "SupViT", "seed": 2, "bank": "realall+pseudoextk2", "n_real": 694, "n_pseudo": 40, "pseudo_label_acc": 82.13, "pseudo_pos": 33.6}
+{"tree": "SupViT", "seed": 3, "bank": "realall+pseudomjk3", "n_real": 694, "n_pseudo": 200, "pseudo_label_acc": 95.07, "pseudo_pos": 46.9}
+{"tree": "DINO", "seed": 3, "bank": "realall+pseudomjk3", "n_real": 700, "n_pseudo": 200, "pseudo_label_acc": 73.44, "pseudo_pos": 45.9}
+{"tree": "MAE", "seed": 3, "bank": "realall+pseudomjk3", "n_real": 699, "n_pseudo": 200, "pseudo_label_acc": 84.87, "pseudo_pos": 43.7}
+{"tree": "ResNet", "seed": 3, "bank": "realall+pseudomjk3", "n_real": 701, "n_pseudo": 200, "pseudo_label_acc": 95.28, "pseudo_pos": 47.6}
+{"tree": "SupViT", "seed": 3, "bank": "realall+pseudoextk3", "n_real": 694, "n_pseudo": 40, "pseudo_label_acc": 82.2, "pseudo_pos": 33.2}
+
+### exp114/m_DINO_mjk_s1.log
+RESULT DINO mjk s1 realall+pseudomjk1 {"auc": 79.68, "default": {"acc": 74.45, "bal": 76.72, "f1": 70.42, "cnt_err": 16.51}, "kmeans2": {"acc": 73.03, "bal": 75.83, "f1": 69.02, "cnt_err": 18.08}, "oracle_k": {"acc": 82.75, "bal": 72.57, "f1": 73.67, "cnt_err": 0.0}}
+
+### exp114/m_DINO_mjk_s2.log
+RESULT DINO mjk s2 realall+pseudomjk2 {"auc": 78.99, "default": {"acc": 73.7, "bal": 76.17, "f1": 69.7, "cnt_err": 17.27}, "kmeans2": {"acc": 72.74, "bal": 75.68, "f1": 68.9, "cnt_err": 18.25}, "oracle_k": {"acc": 82.36, "bal": 71.7, "f1": 72.9, "cnt_err": 0.0}}
+
+### exp114/m_DINO_mjk_s3.log
+RESULT DINO mjk s3 realall+pseudomjk3 {"auc": 79.6, "default": {"acc": 73.44, "bal": 76.05, "f1": 69.62, "cnt_err": 17.65}, "kmeans2": {"acc": 72.52, "bal": 75.17, "f1": 67.97, "cnt_err": 18.69}, "oracle_k": {"acc": 82.1, "bal": 71.64, "f1": 73.0, "cnt_err": 0.0}}
+
+### exp114/m_MAE_mjk_s1.log
+RESULT MAE mjk s1 realall+pseudomjk1 {"auc": 88.84, "default": {"acc": 85.02, "bal": 85.17, "f1": 83.79, "cnt_err": 9.07}, "kmeans2": {"acc": 84.72, "bal": 85.0, "f1": 83.4, "cnt_err": 9.38}, "oracle_k": {"acc": 88.8, "bal": 82.45, "f1": 85.83, "cnt_err": 0.0}}
+
+### exp114/m_MAE_mjk_s2.log
+RESULT MAE mjk s2 realall+pseudomjk2 {"auc": 89.72, "default": {"acc": 85.17, "bal": 85.64, "f1": 84.17, "cnt_err": 9.43}, "kmeans2": {"acc": 84.06, "bal": 85.16, "f1": 83.17, "cnt_err": 10.54}, "oracle_k": {"acc": 89.61, "bal": 84.09, "f1": 87.41, "cnt_err": 0.0}}
+
+### exp114/m_MAE_mjk_s3.log
+RESULT MAE mjk s3 realall+pseudomjk3 {"auc": 89.04, "default": {"acc": 84.87, "bal": 85.5, "f1": 83.99, "cnt_err": 9.48}, "kmeans2": {"acc": 83.85, "bal": 84.69, "f1": 83.16, "cnt_err": 10.6}, "oracle_k": {"acc": 88.88, "bal": 82.77, "f1": 86.26, "cnt_err": 0.0}}
+
+### exp114/m_ResNet_mjk_s1.log
+RESULT ResNet mjk s1 realall+pseudomjk1 {"auc": 98.28, "default": {"acc": 95.6, "bal": 96.15, "f1": 94.97, "cnt_err": 3.41}, "kmeans2": {"acc": 95.16, "bal": 95.71, "f1": 94.65, "cnt_err": 3.86}, "oracle_k": {"acc": 96.91, "bal": 94.74, "f1": 96.39, "cnt_err": 0.0}}
+
+### exp114/m_ResNet_mjk_s2.log
+RESULT ResNet mjk s2 realall+pseudomjk2 {"auc": 98.13, "default": {"acc": 95.59, "bal": 96.23, "f1": 95.14, "cnt_err": 3.41}, "kmeans2": {"acc": 95.59, "bal": 96.23, "f1": 95.14, "cnt_err": 3.41}, "oracle_k": {"acc": 96.82, "bal": 94.86, "f1": 96.24, "cnt_err": 0.0}}
+
+### exp114/m_ResNet_mjk_s3.log
+RESULT ResNet mjk s3 realall+pseudomjk3 {"auc": 98.24, "default": {"acc": 95.28, "bal": 96.02, "f1": 94.94, "cnt_err": 3.69}, "kmeans2": {"acc": 95.24, "bal": 95.79, "f1": 94.93, "cnt_err": 3.7}, "oracle_k": {"acc": 96.64, "bal": 94.44, "f1": 96.24, "cnt_err": 0.0}}
+
+### exp114/m_SupViT_extk_s1.log
+RESULT SupViT extk s1 realall+pseudoextk1 {"auc": 94.81, "default": {"acc": 81.17, "bal": 87.49, "f1": 81.27, "cnt_err": 18.62}, "kmeans2": {"acc": 81.17, "bal": 87.49, "f1": 81.27, "cnt_err": 18.62}, "oracle_k": {"acc": 96.55, "bal": 81.84, "f1": 93.45, "cnt_err": 0.0}}
+
+### exp114/m_SupViT_extk_s2.log
+RESULT SupViT extk s2 realall+pseudoextk2 {"auc": 94.29, "default": {"acc": 82.13, "bal": 87.51, "f1": 80.28, "cnt_err": 17.58}, "kmeans2": {"acc": 82.13, "bal": 87.51, "f1": 80.28, "cnt_err": 17.58}, "oracle_k": {"acc": 96.4, "bal": 81.05, "f1": 91.47, "cnt_err": 0.0}}
+
+### exp114/m_SupViT_extk_s3.log
+RESULT SupViT extk s3 realall+pseudoextk3 {"auc": 94.67, "default": {"acc": 82.2, "bal": 87.32, "f1": 80.76, "cnt_err": 17.65}, "kmeans2": {"acc": 82.2, "bal": 87.32, "f1": 80.76, "cnt_err": 17.65}, "oracle_k": {"acc": 96.65, "bal": 82.37, "f1": 93.5, "cnt_err": 0.0}}
+
+### exp114/m_SupViT_mjk_s1.log
+RESULT SupViT mjk s1 realall+pseudomjk1 {"auc": 98.53, "default": {"acc": 95.25, "bal": 94.91, "f1": 94.25, "cnt_err": 3.68}, "kmeans2": {"acc": 95.25, "bal": 94.91, "f1": 94.25, "cnt_err": 3.68}, "oracle_k": {"acc": 96.29, "bal": 94.05, "f1": 95.07, "cnt_err": 0.0}}
+
+### exp114/m_SupViT_mjk_s2.log
+RESULT SupViT mjk s2 realall+pseudomjk2 {"auc": 98.46, "default": {"acc": 95.2, "bal": 95.11, "f1": 94.48, "cnt_err": 3.57}, "kmeans2": {"acc": 95.2, "bal": 95.11, "f1": 94.48, "cnt_err": 3.57}, "oracle_k": {"acc": 96.22, "bal": 93.85, "f1": 95.1, "cnt_err": 0.0}}
+
+### exp114/m_SupViT_mjk_s3.log
+RESULT SupViT mjk s3 realall+pseudomjk3 {"auc": 98.36, "default": {"acc": 95.07, "bal": 95.05, "f1": 94.43, "cnt_err": 3.78}, "kmeans2": {"acc": 95.07, "bal": 95.05, "f1": 94.43, "cnt_err": 3.78}, "oracle_k": {"acc": 95.94, "bal": 93.27, "f1": 94.6, "cnt_err": 0.0}}
+
+### exp114/results.log
+RESULT SupViT mjk s1 realall+pseudomjk1 {"auc": 98.53, "default": {"acc": 95.25, "bal": 94.91, "f1": 94.25, "cnt_err": 3.68}, "kmeans2": {"acc": 95.25, "bal": 94.91, "f1": 94.25, "cnt_err": 3.68}, "oracle_k": {"acc": 96.29, "bal": 94.05, "f1": 95.07, "cnt_err": 0.0}}
+RESULT DINO mjk s1 realall+pseudomjk1 {"auc": 79.68, "default": {"acc": 74.45, "bal": 76.72, "f1": 70.42, "cnt_err": 16.51}, "kmeans2": {"acc": 73.03, "bal": 75.83, "f1": 69.02, "cnt_err": 18.08}, "oracle_k": {"acc": 82.75, "bal": 72.57, "f1": 73.67, "cnt_err": 0.0}}
+RESULT MAE mjk s1 realall+pseudomjk1 {"auc": 88.84, "default": {"acc": 85.02, "bal": 85.17, "f1": 83.79, "cnt_err": 9.07}, "kmeans2": {"acc": 84.72, "bal": 85.0, "f1": 83.4, "cnt_err": 9.38}, "oracle_k": {"acc": 88.8, "bal": 82.45, "f1": 85.83, "cnt_err": 0.0}}
+RESULT ResNet mjk s1 realall+pseudomjk1 {"auc": 98.28, "default": {"acc": 95.6, "bal": 96.15, "f1": 94.97, "cnt_err": 3.41}, "kmeans2": {"acc": 95.16, "bal": 95.71, "f1": 94.65, "cnt_err": 3.86}, "oracle_k": {"acc": 96.91, "bal": 94.74, "f1": 96.39, "cnt_err": 0.0}}
+RESULT SupViT extk s1 realall+pseudoextk1 {"auc": 94.81, "default": {"acc": 81.17, "bal": 87.49, "f1": 81.27, "cnt_err": 18.62}, "kmeans2": {"acc": 81.17, "bal": 87.49, "f1": 81.27, "cnt_err": 18.62}, "oracle_k": {"acc": 96.55, "bal": 81.84, "f1": 93.45, "cnt_err": 0.0}}
+RESULT DINO mjk s2 realall+pseudomjk2 {"auc": 78.99, "default": {"acc": 73.7, "bal": 76.17, "f1": 69.7, "cnt_err": 17.27}, "kmeans2": {"acc": 72.74, "bal": 75.68, "f1": 68.9, "cnt_err": 18.25}, "oracle_k": {"acc": 82.36, "bal": 71.7, "f1": 72.9, "cnt_err": 0.0}}
+RESULT SupViT mjk s2 realall+pseudomjk2 {"auc": 98.46, "default": {"acc": 95.2, "bal": 95.11, "f1": 94.48, "cnt_err": 3.57}, "kmeans2": {"acc": 95.2, "bal": 95.11, "f1": 94.48, "cnt_err": 3.57}, "oracle_k": {"acc": 96.22, "bal": 93.85, "f1": 95.1, "cnt_err": 0.0}}
+RESULT MAE mjk s2 realall+pseudomjk2 {"auc": 89.72, "default": {"acc": 85.17, "bal": 85.64, "f1": 84.17, "cnt_err": 9.43}, "kmeans2": {"acc": 84.06, "bal": 85.16, "f1": 83.17, "cnt_err": 10.54}, "oracle_k": {"acc": 89.61, "bal": 84.09, "f1": 87.41, "cnt_err": 0.0}}
+RESULT ResNet mjk s2 realall+pseudomjk2 {"auc": 98.13, "default": {"acc": 95.59, "bal": 96.23, "f1": 95.14, "cnt_err": 3.41}, "kmeans2": {"acc": 95.59, "bal": 96.23, "f1": 95.14, "cnt_err": 3.41}, "oracle_k": {"acc": 96.82, "bal": 94.86, "f1": 96.24, "cnt_err": 0.0}}
+RESULT SupViT extk s2 realall+pseudoextk2 {"auc": 94.29, "default": {"acc": 82.13, "bal": 87.51, "f1": 80.28, "cnt_err": 17.58}, "kmeans2": {"acc": 82.13, "bal": 87.51, "f1": 80.28, "cnt_err": 17.58}, "oracle_k": {"acc": 96.4, "bal": 81.05, "f1": 91.47, "cnt_err": 0.0}}
+RESULT DINO mjk s3 realall+pseudomjk3 {"auc": 79.6, "default": {"acc": 73.44, "bal": 76.05, "f1": 69.62, "cnt_err": 17.65}, "kmeans2": {"acc": 72.52, "bal": 75.17, "f1": 67.97, "cnt_err": 18.69}, "oracle_k": {"acc": 82.1, "bal": 71.64, "f1": 73.0, "cnt_err": 0.0}}
+RESULT SupViT mjk s3 realall+pseudomjk3 {"auc": 98.36, "default": {"acc": 95.07, "bal": 95.05, "f1": 94.43, "cnt_err": 3.78}, "kmeans2": {"acc": 95.07, "bal": 95.05, "f1": 94.43, "cnt_err": 3.78}, "oracle_k": {"acc": 95.94, "bal": 93.27, "f1": 94.6, "cnt_err": 0.0}}
+RESULT MAE mjk s3 realall+pseudomjk3 {"auc": 89.04, "default": {"acc": 84.87, "bal": 85.5, "f1": 83.99, "cnt_err": 9.48}, "kmeans2": {"acc": 83.85, "bal": 84.69, "f1": 83.16, "cnt_err": 10.6}, "oracle_k": {"acc": 88.88, "bal": 82.77, "f1": 86.26, "cnt_err": 0.0}}
+RESULT ResNet mjk s3 realall+pseudomjk3 {"auc": 98.24, "default": {"acc": 95.28, "bal": 96.02, "f1": 94.94, "cnt_err": 3.69}, "kmeans2": {"acc": 95.24, "bal": 95.79, "f1": 94.93, "cnt_err": 3.7}, "oracle_k": {"acc": 96.64, "bal": 94.44, "f1": 96.24, "cnt_err": 0.0}}
+RESULT SupViT extk s3 realall+pseudoextk3 {"auc": 94.67, "default": {"acc": 82.2, "bal": 87.32, "f1": 80.76, "cnt_err": 17.65}, "kmeans2": {"acc": 82.2, "bal": 87.32, "f1": 80.76, "cnt_err": 17.65}, "oracle_k": {"acc": 96.65, "bal": 82.37, "f1": 93.5, "cnt_err": 0.0}}
+
+### exp114/train_DINO_realall+pseudomjk1_s1.log
+VALIDATION best_val_acc=76.24 at_epoch=226/500 final_val_acc=75.36 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk1 modelj_test 77.81094527363184
+
+### exp114/train_DINO_realall+pseudomjk2_s2.log
+VALIDATION best_val_acc=75.46 at_epoch=426/500 final_val_acc=68.56 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk2 modelj_test 76.7860696517413
+
+### exp114/train_DINO_realall+pseudomjk3_s3.log
+VALIDATION best_val_acc=76.54 at_epoch=326/500 final_val_acc=75.09 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk3 modelj_test 77.70646766169155
+
+### exp114/train_MAE_realall+pseudomjk1_s1.log
+VALIDATION best_val_acc=81.051 at_epoch=151/500 final_val_acc=80.879 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk1 modelj_test 83.57
+
+### exp114/train_MAE_realall+pseudomjk2_s2.log
+VALIDATION best_val_acc=81.899 at_epoch=326/500 final_val_acc=80.909 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk2 modelj_test 84.155
+
+### exp114/train_MAE_realall+pseudomjk3_s3.log
+VALIDATION best_val_acc=81.747 at_epoch=251/500 final_val_acc=81.707 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk3 modelj_test 84.17
+
+### exp114/train_ResNet_realall+pseudomjk1_s1.log
+VALIDATION best_val_acc=96.6 at_epoch=51/500 final_val_acc=90.61 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk1 modelj_test 97.17
+
+### exp114/train_ResNet_realall+pseudomjk2_s2.log
+VALIDATION best_val_acc=96.67 at_epoch=76/500 final_val_acc=94.55 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk2 modelj_test 97.335
+
+### exp114/train_ResNet_realall+pseudomjk3_s3.log
+VALIDATION best_val_acc=96.61 at_epoch=51/500 final_val_acc=95.48 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk3 modelj_test 97.295
+
+### exp114/train_SupViT_realall+pseudoextk1_s1.log
+VALIDATION best_val_acc=96.137 at_epoch=451/500 final_val_acc=95.989 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudoextk1 modelj_test 95.76
+
+### exp114/train_SupViT_realall+pseudoextk2_s2.log
+VALIDATION best_val_acc=95.8 at_epoch=451/500 final_val_acc=95.558 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudoextk2 modelj_test 95.98
+
+### exp114/train_SupViT_realall+pseudoextk3_s3.log
+VALIDATION best_val_acc=95.853 at_epoch=476/500 final_val_acc=95.811 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudoextk3 modelj_test 95.69
+
+### exp114/train_SupViT_realall+pseudomjk1_s1.log
+VALIDATION best_val_acc=96.137 at_epoch=451/500 final_val_acc=49.737 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk1 modelj_test 96.215
+
+### exp114/train_SupViT_realall+pseudomjk2_s2.log
+VALIDATION best_val_acc=96.179 at_epoch=451/500 final_val_acc=50.042 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk2 modelj_test 96.26
+
+### exp114/train_SupViT_realall+pseudomjk3_s3.log
+VALIDATION best_val_acc=96.653 at_epoch=476/500 final_val_acc=49.863 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+pseudomjk3 modelj_test 96.19

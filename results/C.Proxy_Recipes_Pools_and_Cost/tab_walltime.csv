@@ -1,0 +1,5 @@
+Tree,Seconds per model / leaf,Seconds per model / matched,Seconds per model / mixed-k,Seconds per model / mixed-frac.,Main pool / hours,Main pool / leaf equiv.,Main pool / Table 1,Main pool / 700 leaves (h)
+ResNet,286,24.4,51.3,-,8.4,106,101,55.6
+SupViT,58,17.6,33.6,17.7,13.5,843,840,11.2
+MAE,76,15.3,39.0,-,7.7,366,468,14.8
+DINO,168,9.8,25.3,-,7.2,153,140,32.7

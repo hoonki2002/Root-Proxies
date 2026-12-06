@@ -1,0 +1,27 @@
+,k-shift,k-sh.-MJ,k-ext.,2%,imb. 100
+SupViT,,,,,
+no proxies,82.2,84.4,59.7,63.0,78.1
+"no proxies, true k (bound)",96.0,97.2,98.2,62.7,77.6
+"two-stage, |dW|",74.6,75.1,55.5,62.2,77.9
+"two-stage, linear",78.3,79.0,62.1,62.3,78.0
+"two-stage, logits",88.9,90.8,69.3,62.6,77.6
+"joint, mixed-k",97.7,97.8,98.5,50.1,72.0
+"joint, main pool",99.2,98.3,99.0,71.3,82.2
+DINO,,,,,
+no proxies,76.9,69.7,,52.6,68.4
+"no proxies, true k (bound)",91.6,84.5,,52.7,68.4
+"two-stage, all three^+",72.7 / 74.3 / 77.5,66.9 / 68.1 / 68.9,,52.8 / 52.7 / 52.7,68.4 / 68.5 / 66.9
+"joint, main pool",95.9,84.4,,56.3,74.7
+"joint, larger pool",99.1,88.0,,52.6,74.0
+MAE,,,,,
+no proxies,68.2,76.5,,55.9,
+"no proxies, true k (bound)",83.5,90.3,,55.7,
+"two-stage, all three^+",66.4 / 66.6 / 69.5,70.8 / 71.0 / 82.2,,55.7 / 55.2 / 56.0,
+"joint, main pool",79.6,83.9,,61.2,
+"joint, larger pool",92.5,86.5,,67.6,
+ResNet,,,,,
+no proxies,85.3,,,,
+"no proxies, true k (bound)",98.5,,,,
+"two-stage, all three^+",75.8 / 81.4 / 90.8,,,,
+"joint, main pool",98.3,,,,
+"joint, larger pool",99.4,,,,

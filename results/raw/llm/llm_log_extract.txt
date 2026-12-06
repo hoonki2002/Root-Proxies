@@ -1,0 +1,7 @@
+# llm: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### llm/fetch.log
+06:01:30 Qwen2-1.5B 2.9G
+06:01:38 arc 6 files
+06:22:29 lol zip 14G

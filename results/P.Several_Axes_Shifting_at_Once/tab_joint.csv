@@ -1,0 +1,7 @@
+,SupViT / acc,SupViT / AUC,DINO / acc,DINO / AUC,MAE / acc,MAE / AUC
+no proxies,68.8,79.9,56.3,60.4,63.7,71.4
++ 2-means,71.2,-,56.6,-,64.5,-
+same compute,77.8,85.4,58.4,61.7,68.0,74.2
+main pool,80.2,86.5,62.1,68.4,67.9,75.3
++ 2-means,79.0,-,61.2,-,67.7,-
+larger pool,-,-,62.1,70.2,71.7,78.8

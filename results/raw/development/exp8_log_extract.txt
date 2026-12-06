@@ -1,0 +1,298 @@
+# exp8: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp8/build_n400.log
+{
+ "NP": 400,
+ "s1": 3.4502815478515076,
+ "s2": 6.900563095703015,
+ "sd": 3.551397304026423,
+ "norms": {
+  "real_dev": 2.84295541549292,
+  "proxy_dev": 0.8005174223311198
+ },
+ "banks": {
+  "C3_s1": 400,
+  "C3_s2": 400,
+  "C3_sd": 400,
+  "B3_s1": 500
+ }
+}
+
+### exp8/proxies_gpu1.log
+{"pos": 400, "new": true, "loss": 0.48, "sec": 8.0}
+{"pos": 401, "new": true, "loss": 0.569, "sec": 7.8}
+{"pos": 402, "new": true, "loss": 0.616, "sec": 7.8}
+{"pos": 403, "new": true, "loss": 0.493, "sec": 8.0}
+{"pos": 404, "new": true, "loss": 0.472, "sec": 8.3}
+{"pos": 405, "new": true, "loss": 0.552, "sec": 12.4}
+{"pos": 406, "new": true, "loss": 0.483, "sec": 12.7}
+{"pos": 407, "new": true, "loss": 0.388, "sec": 12.7}
+{"pos": 408, "new": true, "loss": 0.668, "sec": 12.7}
+{"pos": 409, "new": true, "loss": 0.513, "sec": 13.0}
+{"pos": 410, "new": true, "loss": 0.442, "sec": 12.7}
+{"pos": 411, "new": true, "loss": 0.449, "sec": 12.6}
+{"pos": 412, "new": true, "loss": 0.424, "sec": 12.9}
+{"pos": 413, "new": true, "loss": 0.374, "sec": 12.9}
+{"pos": 414, "new": true, "loss": 0.522, "sec": 13.1}
+{"pos": 415, "new": true, "loss": 0.557, "sec": 13.0}
+{"pos": 416, "new": true, "loss": 0.54, "sec": 13.0}
+{"pos": 417, "new": true, "loss": 0.525, "sec": 13.0}
+{"pos": 418, "new": true, "loss": 0.503, "sec": 13.1}
+{"pos": 419, "new": true, "loss": 0.488, "sec": 13.0}
+{"pos": 420, "new": true, "loss": 0.632, "sec": 12.9}
+{"pos": 421, "new": true, "loss": 0.433, "sec": 13.1}
+{"pos": 422, "new": true, "loss": 0.502, "sec": 13.3}
+{"pos": 423, "new": true, "loss": 0.633, "sec": 13.2}
+{"pos": 424, "new": true, "loss": 0.44, "sec": 13.6}
+{"pos": 425, "new": true, "loss": 0.595, "sec": 13.4}
+{"pos": 426, "new": true, "loss": 0.45, "sec": 13.8}
+{"pos": 427, "new": true, "loss": 0.535, "sec": 13.3}
+{"pos": 428, "new": true, "loss": 0.53, "sec": 13.1}
+{"pos": 429, "new": true, "loss": 0.405, "sec": 13.1}
+{"pos": 430, "new": true, "loss": 0.559, "sec": 13.2}
+{"pos": 431, "new": true, "loss": 0.735, "sec": 13.2}
+{"pos": 432, "new": true, "loss": 0.52, "sec": 13.2}
+{"pos": 433, "new": true, "loss": 0.42, "sec": 13.1}
+{"pos": 434, "new": true, "loss": 0.452, "sec": 13.3}
+{"pos": 435, "new": true, "loss": 0.401, "sec": 12.7}
+{"pos": 436, "new": true, "loss": 0.421, "sec": 12.9}
+{"pos": 437, "new": true, "loss": 0.518, "sec": 12.5}
+{"pos": 438, "new": true, "loss": 0.39, "sec": 12.4}
+{"pos": 439, "new": true, "loss": 0.814, "sec": 11.7}
+{"pos": 440, "new": true, "loss": 0.475, "sec": 12.4}
+{"pos": 441, "new": true, "loss": 0.576, "sec": 11.8}
+{"pos": 442, "new": true, "loss": 0.529, "sec": 12.4}
+{"pos": 443, "new": true, "loss": 0.4, "sec": 10.6}
+{"pos": 444, "new": true, "loss": 0.441, "sec": 10.7}
+{"pos": 445, "new": true, "loss": 0.518, "sec": 9.2}
+{"pos": 446, "new": true, "loss": 0.596, "sec": 8.2}
+{"pos": 447, "new": true, "loss": 0.612, "sec": 8.2}
+{"pos": 448, "new": true, "loss": 0.459, "sec": 8.2}
+{"pos": 449, "new": true, "loss": 0.672, "sec": 8.2}
+{"pos": 450, "new": true, "loss": 0.595, "sec": 8.2}
+{"pos": 451, "new": true, "loss": 0.477, "sec": 8.2}
+{"pos": 452, "new": true, "loss": 0.37, "sec": 8.2}
+{"pos": 453, "new": true, "loss": 0.605, "sec": 8.2}
+{"pos": 454, "new": true, "loss": 0.577, "sec": 8.2}
+{"pos": 455, "new": true, "loss": 0.437, "sec": 8.2}
+{"pos": 456, "new": true, "loss": 0.393, "sec": 8.2}
+{"pos": 457, "new": true, "loss": 0.428, "sec": 8.2}
+{"pos": 458, "new": true, "loss": 0.428, "sec": 8.2}
+{"pos": 459, "new": true, "loss": 0.499, "sec": 8.2}
+{"pos": 460, "new": true, "loss": 0.567, "sec": 8.2}
+{"pos": 461, "new": true, "loss": 0.561, "sec": 8.2}
+{"pos": 462, "new": true, "loss": 0.724, "sec": 8.2}
+{"pos": 463, "new": true, "loss": 0.464, "sec": 8.2}
+{"pos": 464, "new": true, "loss": 0.465, "sec": 8.2}
+{"pos": 465, "new": true, "loss": 0.451, "sec": 8.2}
+{"pos": 466, "new": true, "loss": 0.478, "sec": 8.2}
+{"pos": 467, "new": true, "loss": 0.494, "sec": 8.2}
+{"pos": 468, "new": true, "loss": 0.524, "sec": 8.2}
+{"pos": 469, "new": true, "loss": 0.517, "sec": 8.2}
+{"pos": 470, "new": true, "loss": 0.503, "sec": 8.2}
+{"pos": 471, "new": true, "loss": 0.566, "sec": 8.2}
+{"pos": 472, "new": true, "loss": 0.456, "sec": 8.2}
+{"pos": 473, "new": true, "loss": 0.359, "sec": 8.2}
+{"pos": 474, "new": true, "loss": 0.508, "sec": 8.2}
+{"pos": 475, "new": true, "loss": 0.493, "sec": 8.2}
+{"pos": 476, "new": true, "loss": 0.439, "sec": 8.2}
+{"pos": 477, "new": true, "loss": 0.675, "sec": 8.2}
+{"pos": 478, "new": true, "loss": 0.5, "sec": 8.2}
+{"pos": 479, "new": true, "loss": 0.361, "sec": 8.2}
+{"pos": 480, "new": true, "loss": 0.594, "sec": 15.9}
+{"pos": 481, "new": true, "loss": 0.435, "sec": 18.2}
+{"pos": 482, "new": true, "loss": 0.611, "sec": 18.2}
+{"pos": 483, "new": true, "loss": 0.426, "sec": 18.2}
+{"pos": 484, "new": true, "loss": 0.7, "sec": 18.3}
+{"pos": 485, "new": true, "loss": 0.502, "sec": 18.4}
+{"pos": 486, "new": true, "loss": 0.553, "sec": 17.0}
+{"pos": 487, "new": true, "loss": 0.368, "sec": 18.3}
+{"pos": 488, "new": true, "loss": 0.528, "sec": 18.3}
+{"pos": 489, "new": true, "loss": 0.504, "sec": 18.5}
+{"pos": 490, "new": true, "loss": 0.295, "sec": 18.5}
+{"pos": 491, "new": true, "loss": 0.569, "sec": 18.4}
+{"pos": 492, "new": true, "loss": 0.411, "sec": 17.1}
+{"pos": 493, "new": true, "loss": 0.501, "sec": 18.3}
+{"pos": 494, "new": true, "loss": 0.598, "sec": 18.3}
+{"pos": 495, "new": true, "loss": 0.473, "sec": 18.3}
+{"pos": 496, "new": true, "loss": 0.85, "sec": 18.5}
+{"pos": 497, "new": true, "loss": 0.543, "sec": 18.5}
+{"pos": 498, "new": true, "loss": 0.586, "sec": 17.2}
+{"pos": 499, "new": true, "loss": 0.553, "sec": 18.5}
+{"pos": 500, "new": true, "loss": 0.541, "sec": 18.5}
+{"pos": 501, "new": true, "loss": 0.65, "sec": 18.5}
+{"pos": 502, "new": true, "loss": 0.584, "sec": 18.5}
+{"pos": 503, "new": true, "loss": 0.498, "sec": 18.3}
+{"pos": 504, "new": true, "loss": 0.517, "sec": 17.0}
+{"pos": 505, "new": true, "loss": 0.557, "sec": 18.3}
+{"pos": 506, "new": true, "loss": 0.416, "sec": 18.3}
+{"pos": 507, "new": true, "loss": 0.445, "sec": 18.3}
+{"pos": 508, "new": true, "loss": 0.358, "sec": 18.3}
+{"pos": 509, "new": true, "loss": 0.38, "sec": 18.3}
+{"pos": 510, "new": true, "loss": 0.429, "sec": 17.0}
+{"pos": 511, "new": true, "loss": 0.374, "sec": 18.3}
+{"pos": 512, "new": true, "loss": 0.407, "sec": 18.3}
+{"pos": 513, "new": true, "loss": 0.456, "sec": 18.3}
+{"pos": 514, "new": true, "loss": 0.595, "sec": 18.3}
+{"pos": 515, "new": true, "loss": 0.518, "sec": 18.3}
+{"pos": 516, "new": true, "loss": 0.311, "sec": 17.0}
+{"pos": 517, "new": true, "loss": 0.478, "sec": 18.3}
+{"pos": 518, "new": true, "loss": 0.716, "sec": 18.3}
+{"pos": 519, "new": true, "loss": 0.564, "sec": 18.3}
+{"pos": 520, "new": true, "loss": 0.606, "sec": 18.3}
+{"pos": 521, "new": true, "loss": 0.768, "sec": 18.4}
+{"pos": 522, "new": true, "loss": 0.525, "sec": 20.2}
+{"pos": 523, "new": true, "loss": 0.541, "sec": 21.9}
+{"pos": 524, "new": true, "loss": 0.521, "sec": 21.8}
+{"pos": 525, "new": true, "loss": 0.559, "sec": 21.9}
+{"pos": 526, "new": true, "loss": 0.57, "sec": 21.8}
+{"pos": 527, "new": true, "loss": 0.487, "sec": 21.9}
+{"pos": 528, "new": true, "loss": 0.412, "sec": 21.8}
+{"pos": 529, "new": true, "loss": 0.419, "sec": 23.6}
+
+### exp8/proxies_gpu2.log
+{"pos": 1200, "new": true, "loss": 0.524, "sec": 7.8}
+{"pos": 1201, "new": true, "loss": 0.581, "sec": 7.5}
+{"pos": 1202, "new": true, "loss": 0.62, "sec": 7.6}
+{"pos": 1203, "new": true, "loss": 0.471, "sec": 7.6}
+{"pos": 1204, "new": true, "loss": 0.542, "sec": 7.7}
+{"pos": 1205, "new": true, "loss": 0.469, "sec": 11.4}
+{"pos": 1206, "new": true, "loss": 0.534, "sec": 11.9}
+{"pos": 1207, "new": true, "loss": 0.403, "sec": 12.5}
+{"pos": 1208, "new": true, "loss": 0.506, "sec": 12.4}
+{"pos": 1209, "new": true, "loss": 0.689, "sec": 12.8}
+{"pos": 1210, "new": true, "loss": 0.573, "sec": 12.8}
+{"pos": 1211, "new": true, "loss": 0.474, "sec": 12.3}
+{"pos": 1212, "new": true, "loss": 0.558, "sec": 12.3}
+{"pos": 1213, "new": true, "loss": 0.503, "sec": 12.5}
+{"pos": 1214, "new": true, "loss": 0.436, "sec": 13.0}
+{"pos": 1215, "new": true, "loss": 0.493, "sec": 13.1}
+{"pos": 1216, "new": true, "loss": 0.453, "sec": 13.1}
+{"pos": 1217, "new": true, "loss": 0.555, "sec": 13.0}
+{"pos": 1218, "new": true, "loss": 0.532, "sec": 13.0}
+{"pos": 1219, "new": true, "loss": 0.568, "sec": 13.2}
+{"pos": 1220, "new": true, "loss": 0.732, "sec": 13.3}
+{"pos": 1221, "new": true, "loss": 0.561, "sec": 13.2}
+{"pos": 1222, "new": true, "loss": 0.612, "sec": 13.3}
+{"pos": 1223, "new": true, "loss": 0.473, "sec": 13.2}
+{"pos": 1224, "new": true, "loss": 0.44, "sec": 13.3}
+{"pos": 1225, "new": true, "loss": 0.494, "sec": 12.8}
+{"pos": 1226, "new": true, "loss": 0.417, "sec": 12.8}
+{"pos": 1227, "new": true, "loss": 0.484, "sec": 12.8}
+{"pos": 1228, "new": true, "loss": 0.458, "sec": 12.9}
+{"pos": 1229, "new": true, "loss": 0.447, "sec": 12.9}
+{"pos": 1230, "new": true, "loss": 0.311, "sec": 13.1}
+{"pos": 1231, "new": true, "loss": 0.679, "sec": 13.1}
+{"pos": 1232, "new": true, "loss": 0.422, "sec": 12.8}
+{"pos": 1233, "new": true, "loss": 0.616, "sec": 13.1}
+{"pos": 1234, "new": true, "loss": 0.751, "sec": 13.9}
+{"pos": 1235, "new": true, "loss": 0.636, "sec": 13.7}
+{"pos": 1236, "new": true, "loss": 0.503, "sec": 13.5}
+{"pos": 1237, "new": true, "loss": 0.644, "sec": 13.3}
+{"pos": 1238, "new": true, "loss": 0.444, "sec": 13.5}
+{"pos": 1239, "new": true, "loss": 0.52, "sec": 13.2}
+{"pos": 1240, "new": true, "loss": 0.599, "sec": 13.4}
+{"pos": 1241, "new": true, "loss": 0.454, "sec": 13.2}
+{"pos": 1242, "new": true, "loss": 0.586, "sec": 12.1}
+{"pos": 1243, "new": true, "loss": 0.522, "sec": 10.4}
+{"pos": 1244, "new": true, "loss": 0.653, "sec": 10.4}
+{"pos": 1245, "new": true, "loss": 0.585, "sec": 10.3}
+{"pos": 1246, "new": true, "loss": 0.447, "sec": 10.3}
+{"pos": 1247, "new": true, "loss": 0.506, "sec": 10.4}
+{"pos": 1248, "new": true, "loss": 0.691, "sec": 10.4}
+{"pos": 1249, "new": true, "loss": 0.204, "sec": 10.0}
+{"pos": 1250, "new": true, "loss": 0.734, "sec": 8.0}
+{"pos": 1251, "new": true, "loss": 0.558, "sec": 8.0}
+{"pos": 1252, "new": true, "loss": 0.69, "sec": 8.4}
+{"pos": 1253, "new": true, "loss": 0.443, "sec": 8.1}
+{"pos": 1254, "new": true, "loss": 0.602, "sec": 8.0}
+{"pos": 1255, "new": true, "loss": 0.49, "sec": 8.5}
+{"pos": 1256, "new": true, "loss": 0.605, "sec": 8.0}
+{"pos": 1257, "new": true, "loss": 0.566, "sec": 8.0}
+{"pos": 1258, "new": true, "loss": 0.612, "sec": 8.0}
+{"pos": 1259, "new": true, "loss": 0.45, "sec": 8.1}
+{"pos": 1260, "new": true, "loss": 0.656, "sec": 8.3}
+{"pos": 1261, "new": true, "loss": 0.651, "sec": 8.1}
+{"pos": 1262, "new": true, "loss": 0.471, "sec": 8.2}
+{"pos": 1263, "new": true, "loss": 0.56, "sec": 8.0}
+{"pos": 1264, "new": true, "loss": 0.38, "sec": 8.0}
+{"pos": 1265, "new": true, "loss": 0.421, "sec": 8.4}
+{"pos": 1266, "new": true, "loss": 0.699, "sec": 8.1}
+{"pos": 1267, "new": true, "loss": 0.409, "sec": 8.0}
+{"pos": 1268, "new": true, "loss": 0.483, "sec": 8.0}
+{"pos": 1269, "new": true, "loss": 0.43, "sec": 8.0}
+{"pos": 1270, "new": true, "loss": 0.443, "sec": 8.0}
+{"pos": 1271, "new": true, "loss": 0.518, "sec": 8.1}
+{"pos": 1272, "new": true, "loss": 0.396, "sec": 8.5}
+{"pos": 1273, "new": true, "loss": 0.609, "sec": 8.1}
+{"pos": 1274, "new": true, "loss": 0.352, "sec": 8.0}
+{"pos": 1275, "new": true, "loss": 0.554, "sec": 8.4}
+{"pos": 1276, "new": true, "loss": 0.486, "sec": 8.0}
+{"pos": 1277, "new": true, "loss": 0.399, "sec": 8.0}
+{"pos": 1278, "new": true, "loss": 0.354, "sec": 9.4}
+{"pos": 1279, "new": true, "loss": 0.472, "sec": 18.2}
+{"pos": 1280, "new": true, "loss": 0.418, "sec": 18.3}
+{"pos": 1281, "new": true, "loss": 0.379, "sec": 18.2}
+{"pos": 1282, "new": true, "loss": 0.504, "sec": 18.3}
+{"pos": 1283, "new": true, "loss": 0.673, "sec": 18.3}
+{"pos": 1284, "new": true, "loss": 0.534, "sec": 16.9}
+{"pos": 1285, "new": true, "loss": 0.637, "sec": 18.9}
+{"pos": 1286, "new": true, "loss": 0.532, "sec": 18.1}
+{"pos": 1287, "new": true, "loss": 0.615, "sec": 18.1}
+{"pos": 1288, "new": true, "loss": 0.586, "sec": 18.3}
+{"pos": 1289, "new": true, "loss": 0.582, "sec": 18.4}
+{"pos": 1290, "new": true, "loss": 0.612, "sec": 16.9}
+{"pos": 1291, "new": true, "loss": 0.43, "sec": 18.2}
+{"pos": 1292, "new": true, "loss": 0.554, "sec": 18.2}
+{"pos": 1293, "new": true, "loss": 0.552, "sec": 18.2}
+{"pos": 1294, "new": true, "loss": 0.579, "sec": 18.4}
+{"pos": 1295, "new": true, "loss": 0.575, "sec": 18.7}
+{"pos": 1296, "new": true, "loss": 0.494, "sec": 16.4}
+{"pos": 1297, "new": true, "loss": 0.511, "sec": 18.2}
+{"pos": 1298, "new": true, "loss": 0.476, "sec": 18.4}
+{"pos": 1299, "new": true, "loss": 0.598, "sec": 18.4}
+{"pos": 1300, "new": true, "loss": 0.446, "sec": 18.4}
+{"pos": 1301, "new": true, "loss": 0.47, "sec": 18.4}
+{"pos": 1302, "new": true, "loss": 0.431, "sec": 16.9}
+{"pos": 1303, "new": true, "loss": 0.425, "sec": 18.2}
+{"pos": 1304, "new": true, "loss": 0.607, "sec": 18.3}
+{"pos": 1305, "new": true, "loss": 0.719, "sec": 18.2}
+{"pos": 1306, "new": true, "loss": 0.551, "sec": 18.3}
+{"pos": 1307, "new": true, "loss": 0.554, "sec": 18.1}
+{"pos": 1308, "new": true, "loss": 0.717, "sec": 16.8}
+{"pos": 1309, "new": true, "loss": 0.598, "sec": 18.2}
+{"pos": 1310, "new": true, "loss": 0.4, "sec": 18.3}
+{"pos": 1311, "new": true, "loss": 0.75, "sec": 18.3}
+{"pos": 1312, "new": true, "loss": 0.409, "sec": 18.3}
+{"pos": 1313, "new": true, "loss": 0.43, "sec": 18.3}
+{"pos": 1314, "new": true, "loss": 0.548, "sec": 16.8}
+{"pos": 1315, "new": true, "loss": 0.487, "sec": 18.2}
+{"pos": 1316, "new": true, "loss": 0.589, "sec": 18.2}
+{"pos": 1317, "new": true, "loss": 0.557, "sec": 18.2}
+{"pos": 1318, "new": true, "loss": 0.553, "sec": 18.2}
+{"pos": 1319, "new": true, "loss": 0.383, "sec": 18.2}
+{"pos": 1320, "new": true, "loss": 0.673, "sec": 18.1}
+{"pos": 1321, "new": true, "loss": 0.496, "sec": 21.5}
+{"pos": 1322, "new": true, "loss": 0.47, "sec": 21.8}
+{"pos": 1323, "new": true, "loss": 0.587, "sec": 21.9}
+{"pos": 1324, "new": true, "loss": 0.543, "sec": 21.3}
+{"pos": 1325, "new": true, "loss": 0.652, "sec": 21.4}
+{"pos": 1326, "new": true, "loss": 0.416, "sec": 20.6}
+{"pos": 1327, "new": true, "loss": 0.403, "sec": 21.7}
+
+### exp8/train_B3_s1_n400.log
+VALIDATION best_val_acc=82.021 at_epoch=75/750 final_val_acc=50.768 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp8/train_C3_s1_n400.log
+VALIDATION best_val_acc=75.505 at_epoch=75/750 final_val_acc=50.863 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp8/train_C3_s2_n400.log
+VALIDATION best_val_acc=72.663 at_epoch=75/750 final_val_acc=52.011 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp8/train_C3_sd_n400.log
+VALIDATION best_val_acc=75.453 at_epoch=75/750 final_val_acc=50.884 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1

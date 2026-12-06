@@ -1,0 +1,13 @@
+Probe,Added,Model-J test,k-shift,frac 2%
+"MVProbe, SupViT",none,91.51,76.7,58.0
+,matched 1600,96.42,83.2,65.5
+,mixed-k 400,93.88,93.7,51.0 (1)
+,all pools (2400),96.61,96.4,67.8 (27)
+"MVProbe, DINO",none,77.74,76.0,52.9 (50)
+,matched 1600,82.48,80.8,57.8 (50)
+,mixed-k 400,80.12,92.3,51.9 (9)
+,combination (2000),83.86,92.7,56.5 (18)
+"ProbeX, DINO",none,71.64,69.4,53.6
+,matched 1600,75.02,72.7,57.2
+,mixed-k 400,74.96,85.5,52.6 (11)
+,combination (2000),75.90,82.7,57.3

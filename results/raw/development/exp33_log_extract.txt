@@ -1,0 +1,13 @@
+# exp33: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp33/build.log
+{"tree": "DINO", "mode": "r100", "n_real": 100, "n_proxy": 200, "scale": 4.065584357101786, "real_norm": 2.6606417011656958, "proxy_norm": 0.6544303272217367}
+{"tree": "DINO", "mode": "r100", "n_real": 100, "n_proxy": 1000, "scale": 4.065256287917405, "real_norm": 2.6606417011656958, "proxy_norm": 0.6544831402324006}
+{"tree": "DINO", "mode": "r100", "n_real": 100, "n_proxy": 1600, "scale": 4.067227796499647, "real_norm": 2.6606417011656958, "proxy_norm": 0.6541658924182973}
+
+### exp33/train.log
+VALIDATION best_val_acc=76.99 at_epoch=181/215 final_val_acc=69.58 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/r_dsprobe/seed_1
+running: DINO/layer_47/r_dsprobe/seed_1
+running: DINO/layer_47/r_dsprobe/seed_1

@@ -1,0 +1,5 @@
+Tree,Pool,Model-J test,k-shift,k-shift-MJ,frac 2%
+DINO,original,85.25,95.7,84.4,56.3
+,regenerated,85.02+-0.15,95.7+-0.2,84.0+-0.3,55.7+-1.0
+SupViT,original,99.07,99.2,98.3,71.1
+,regenerated,98.99+-0.19,99.0+-0.1,98.1+-0.2,68.8+-0.1

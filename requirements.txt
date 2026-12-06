@@ -1,0 +1,15 @@
+# Core pipeline (tested: Python 3.10, torch 2.5.1+cu124, torchvision 0.20.1, transformers 4.46.3, datasets 3.6.0,
+# safetensors 0.8.0, numpy 2.2.6). The official R-DSProbe code is installed separately (see README).
+torch>=2.5
+transformers>=4.46,<5
+datasets>=3.0
+safetensors>=0.4
+numpy>=1.24
+# analyses and figures
+scipy
+scikit-learn
+matplotlib
+# LLM extension (ARC tree) and generated images for tab:robust (optional)
+pandas
+torchvision
+diffusers>=0.31

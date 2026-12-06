@@ -1,0 +1,501 @@
+{
+ "_doc": "Evaluation leaves. Each set is generated with `python -m rootproxies.train_models --tree T <train_models_args> --new a:b --tag <prefix>{a:04d}-{b-1:04d}` over the range 0:n_models (chunks of `chunk`), and evaluated with PROBE_EVALGLOB='<prefix>[0-9A-Z]*.pt'. Label-set lists and training seeds are disjoint from every proxy pool.",
+ "sets": {
+  "SupViT_evalk": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 10,30,50,70,90 --list-seed 8800 --seed-base 880000",
+   "n_models": 200,
+   "chunk": 10,
+   "description": "k-shift: 40 leaves per k in {10,30,50,70,90}, one fixed Model-J recipe of the tree (cosine).",
+   "used_in": [
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:lown",
+    "tab:trees",
+    "tab:coverage",
+    "fig:coverage",
+    "tab:budget",
+    "tab:mjeqc"
+   ]
+  },
+  "MAE_evalk": {
+   "tree": "MAE",
+   "train_models_args": "--steps 666 --cosine --k-list 10,30,50,70,90 --list-seed 8800 --seed-base 880000",
+   "n_models": 200,
+   "chunk": 10,
+   "description": "k-shift: 40 leaves per k in {10,30,50,70,90}, one fixed Model-J recipe of the tree (cosine).",
+   "used_in": [
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:lown",
+    "tab:trees",
+    "tab:coverage",
+    "fig:coverage",
+    "tab:budget",
+    "tab:mjeqc"
+   ]
+  },
+  "DINO_evalk": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --k-list 10,30,50,70,90 --list-seed 8800 --seed-base 880000",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "k-shift: 40 leaves per k in {10,30,50,70,90}, one fixed Model-J recipe of the tree (cosine).",
+   "used_in": [
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:lown",
+    "tab:trees",
+    "tab:coverage",
+    "fig:coverage",
+    "tab:budget",
+    "tab:mjeqc"
+   ]
+  },
+  "ResNet_evalk": {
+   "tree": "ResNet",
+   "train_models_args": "--steps 2331 --cosine --k-list 10,30,50,70,90 --list-seed 8800 --seed-base 880000",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "k-shift: 40 leaves per k in {10,30,50,70,90}, one fixed Model-J recipe of the tree (cosine).",
+   "used_in": [
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:lown",
+    "tab:trees",
+    "tab:coverage",
+    "fig:coverage",
+    "tab:budget",
+    "tab:mjeqc"
+   ]
+  },
+  "SupViT_mjk": {
+   "tree": "SupViT",
+   "train_models_args": "--mj-random --k-list 10,30,50,70,90 --list-seed 8830 --seed-base 883000",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "k-shift-MJ: 40 leaves per k, per-leaf random Model-J-style recipe (lr, wd, 2-9 epochs x 333 steps, scheduler, crop, flip). Note: train_models draws the recipe from one hyperparameter list (the SupViT Model-J lists) for every tree.",
+   "used_in": [
+    "tab:main",
+    "fig:limits",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:transductive",
+    "tab:lown",
+    "tab:e4",
+    "tab:mjeqc"
+   ]
+  },
+  "DINO_mjk": {
+   "tree": "DINO",
+   "train_models_args": "--mj-random --k-list 10,30,50,70,90 --list-seed 8860 --seed-base 886000",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "k-shift-MJ: 40 leaves per k, per-leaf random Model-J-style recipe (lr, wd, 2-9 epochs x 333 steps, scheduler, crop, flip). Note: train_models draws the recipe from one hyperparameter list (the SupViT Model-J lists) for every tree.",
+   "used_in": [
+    "tab:main",
+    "fig:limits",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:transductive",
+    "tab:lown",
+    "tab:e4",
+    "tab:mjeqc"
+   ]
+  },
+  "MAE_mjk": {
+   "tree": "MAE",
+   "train_models_args": "--mj-random --k-list 10,30,50,70,90 --list-seed 8870 --seed-base 887000",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "k-shift-MJ: 40 leaves per k, per-leaf random Model-J-style recipe (lr, wd, 2-9 epochs x 333 steps, scheduler, crop, flip). Note: train_models draws the recipe from one hyperparameter list (the SupViT Model-J lists) for every tree.",
+   "used_in": [
+    "tab:main",
+    "fig:limits",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:transductive",
+    "tab:lown",
+    "tab:e4",
+    "tab:mjeqc"
+   ]
+  },
+  "ResNet_mjk": {
+   "tree": "ResNet",
+   "train_models_args": "--mj-random --k-list 10,30,50,70,90 --list-seed 8880 --seed-base 888000",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "k-shift-MJ: 40 leaves per k, per-leaf random Model-J-style recipe (lr, wd, 2-9 epochs x 333 steps, scheduler, crop, flip). Note: train_models draws the recipe from one hyperparameter list (the SupViT Model-J lists) for every tree.",
+   "used_in": [
+    "tab:main",
+    "fig:limits",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:transductive",
+    "tab:lown",
+    "tab:e4",
+    "tab:mjeqc"
+   ]
+  },
+  "SupViT_extk": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 5,95 --list-seed 8820 --seed-base 882000",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "k-extreme: 20 leaves each with k=5 and k=95 (outside the mixed-k range), fixed recipe.",
+   "used_in": [
+    "tab:coverage",
+    "tab:posthoc",
+    "tab:transductive",
+    "tab:seeds",
+    "tab:twostage"
+   ]
+  },
+  "SupViT_evfrA": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.02",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=0.02 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "SupViT_evfrB": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.05",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=0.05 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "SupViT_evfrC": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.1",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=0.1 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "SupViT_evfrD": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.25",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=0.25 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "SupViT_evfrE": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 1.0",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=1.0 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "DINO_evfrA": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.02",
+   "n_models": 40,
+   "chunk": 5,
+   "description": "frac: k=50 leaves trained on a fraction f=0.02 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "DINO_evfrB": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.05",
+   "n_models": 40,
+   "chunk": 5,
+   "description": "frac: k=50 leaves trained on a fraction f=0.05 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "DINO_evfrC": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.1",
+   "n_models": 40,
+   "chunk": 5,
+   "description": "frac: k=50 leaves trained on a fraction f=0.1 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "DINO_evfrE": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 1.0",
+   "n_models": 40,
+   "chunk": 5,
+   "description": "frac: k=50 leaves trained on a fraction f=1.0 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "MAE_evfrA": {
+   "tree": "MAE",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.02",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=0.02 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "MAE_evfrC": {
+   "tree": "MAE",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 0.1",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=0.1 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "MAE_evfrE": {
+   "tree": "MAE",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8811 --seed-base 881000 --frac 1.0",
+   "n_models": 40,
+   "chunk": 10,
+   "description": "frac: k=50 leaves trained on a fraction f=1.0 of each class's images (nested subsets, paired label sets and seeds across f).",
+   "used_in": [
+    "tab:coverage",
+    "fig:coverage",
+    "tab:diag",
+    "tab:diag23",
+    "tab:frac_trees",
+    "tab:baug",
+    "tab:seeds",
+    "tab:regen",
+    "tab:twostage",
+    "tab:aug",
+    "tab:probes",
+    "tab:robust"
+   ]
+  },
+  "SupViT_evimbA": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8812 --seed-base 882000 --imbalance 10",
+   "n_models": 40,
+   "chunk": 5,
+   "description": "imbalance: k=50, long-tailed class sizes with class-size ratio R=10.",
+   "used_in": [
+    "tab:imb"
+   ]
+  },
+  "SupViT_evimbB": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-list 50 --list-seed 8812 --seed-base 882000 --imbalance 100",
+   "n_models": 40,
+   "chunk": 5,
+   "description": "imbalance: k=50, class-size ratio R=100.",
+   "used_in": [
+    "tab:imb",
+    "tab:diag",
+    "tab:diag23",
+    "tab:diagwithin",
+    "tab:twostage"
+   ]
+  },
+  "DINO_evimbB": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --k-list 50 --list-seed 8812 --seed-base 882000 --imbalance 100",
+   "n_models": 40,
+   "chunk": 5,
+   "description": "imbalance: k=50, class-size ratio R=100.",
+   "used_in": [
+    "tab:imb",
+    "tab:diag",
+    "tab:twostage"
+   ]
+  },
+  "SupViT_evsc": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --superclass --k-list 10,30,50,70,90 --list-seed 8970 --seed-base 897000",
+   "n_models": 100,
+   "chunk": 5,
+   "description": "superclass: label set = union of k/5 whole CIFAR-100 superclasses, 20 leaves per k, k-shift recipe.",
+   "used_in": [
+    "tab:sc"
+   ]
+  },
+  "DINO_evsc": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --superclass --k-list 10,30,50,70,90 --list-seed 8971 --seed-base 897100",
+   "n_models": 100,
+   "chunk": 5,
+   "description": "superclass label sets (see SupViT_evsc).",
+   "used_in": [
+    "tab:sc"
+   ]
+  },
+  "SupViT_jointA": {
+   "tree": "SupViT",
+   "train_models_args": "--mj-random --k-mix 10:90 --frac-mix 0.02:1 --imb-mix 1:100 --list-seed 8911 --seed-base 891100",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "joint shift: per-leaf random Model-J recipe, k~U[10,90], fraction logU[0.02,1], class-size ratio logU[1,100], independent.",
+   "used_in": [
+    "tab:joint"
+   ]
+  },
+  "DINO_jointA": {
+   "tree": "DINO",
+   "train_models_args": "--mj-random --k-mix 10:90 --frac-mix 0.02:1 --imb-mix 1:100 --list-seed 8912 --seed-base 891200",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "joint shift: per-leaf random Model-J recipe, k~U[10,90], fraction logU[0.02,1], class-size ratio logU[1,100], independent.",
+   "used_in": [
+    "tab:joint"
+   ]
+  },
+  "MAE_jointA": {
+   "tree": "MAE",
+   "train_models_args": "--mj-random --k-mix 10:90 --frac-mix 0.02:1 --imb-mix 1:100 --list-seed 8913 --seed-base 891300",
+   "n_models": 200,
+   "chunk": 5,
+   "description": "joint shift: per-leaf random Model-J recipe, k~U[10,90], fraction logU[0.02,1], class-size ratio logU[1,100], independent.",
+   "used_in": [
+    "tab:joint"
+   ]
+  }
+ }
+}

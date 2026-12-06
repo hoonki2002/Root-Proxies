@@ -1,0 +1,10 @@
+# exp3b: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp3b.log
+SupViT reliability {'offdiag': -0.005, 'diag': 0.136, 'diag_positive_frac': 0.84}
+MAE reliability {'offdiag': -0.007, 'diag': -0.069, 'diag_positive_frac': 0.65}
+DINO reliability {'offdiag': 0.017, 'diag': -0.105, 'diag_positive_frac': 0.62}
+SupViT MAE {'offdiag': 0.007, 'diag': 0.161, 'offdiag_null_max': 0.039}
+SupViT DINO {'offdiag': -0.006, 'diag': -0.072, 'offdiag_null_max': 0.041}
+MAE DINO {'offdiag': 0.028, 'diag': -0.065, 'offdiag_null_max': 0.054}

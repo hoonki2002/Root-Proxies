@@ -1,0 +1,6 @@
+Tree,Model,task acc.,|dW|,cosine,top-1
+SupViT (20 subsets),"full-length leaf, 666 steps",94.2,1.11,1,-
+,"LP-FT proxy, 100 steps",92.3,0.53,0.14 (0.00),20/20
+DINO (10 subsets),"full-length leaf, 1,998 steps",92.2,1.39,1,-
+,"LP-FT proxy, 100 steps",82.3,0.59,0.11 (-0.01),10/10
+,"plain proxy, 100 steps",77.5,0.66,0.49 (-0.06),10/10

@@ -1,0 +1,8 @@
+# exp44: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp44/train_a.log
+VALIDATION best_val_acc=77.46 at_epoch=226/500 final_val_acc=77.38 (Model-J validation accuracy, evaluated every 25 epochs)
+
+### exp44/train_b.log
+VALIDATION best_val_acc=80.29 at_epoch=101/500 final_val_acc=80.11 (Model-J validation accuracy, evaluated every 25 epochs)

@@ -1,0 +1,24 @@
+# resnet: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### resnet/download.log
+1002 checkpoints; tensors: ResNet: resnet.encoder.stages.3.layers.0.shortcut.convolution.weight
+  100/1002  failures=0  107s
+  200/1002  failures=0  208s
+  300/1002  failures=0  310s
+  400/1002  failures=0  410s
+  500/1002  failures=0  507s
+  600/1002  failures=0  608s
+  700/1002  failures=0  713s
+  800/1002  failures=0  813s
+  900/1002  failures=0  913s
+  1000/1002  failures=1  1015s
+  1002/1002  failures=1  1017s
+[
+  {
+    "repo": "ProbeX/Model-J__ResNet__model_idx_0939",
+    "split": "test",
+    "error": "RepositoryNotFoundError('401 Client Error. (Request ID: Root=1-6affe129-04c90c0633882e35156e38b0;ea7f006f-db12-48f7-b375-0d2bb1f15589)\\n\\nRepository Not Found for url: https://huggingface.co/ProbeX/Model-J__ResNet__model_idx_0939/resolve/main/model.safetensors.\\nPlease make sure you specified the correct `repo_id` and `repo_type`.\\nIf you are trying to access a private or gated repo, make sure you are authenticated and your token has the required permissions.\\nFor more details, see https://huggingface.co/docs/huggingface_hub/authentication\\nInvalid username or password.')"
+  }
+]
+Done: fetched/present=1001 failures=1

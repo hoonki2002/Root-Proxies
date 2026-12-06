@@ -1,0 +1,11 @@
+# exp100 E5: label-free self-consistency of proxies (tab:e5). Printed to the console by analysis/self_consistency
+# (exp100_selfcons.py), not written to a log file; values transcribed from the experiment notebook.
+# Per tree/variant, n label sets (k ~ U[10,90]) x two training seeds (A, B); displacements mean-removed per length.
+# Cell: top-1 retrieval of A_i's partner among all B / snr = (mean same-set cosine - mean different-set cosine) / sd(different).
+# n = 50 for SupViT plain (25 + 25 label sets), n = 25 otherwise.
+tree_variant   50           100          200          300          400          600
+SupViT_plain   0.32/1.7     0.98/4.7     1.00/7.3     -            1.00/9.2     -
+SupViT_LP-FT   1.00/5.3     1.00/7.4     1.00/8.8     -            1.00/10.1    -
+MAE_plain      0.00/-0.1    0.04/0.2     0.24/1.0     -            0.72/3.1     -
+MAE_LP-FT      1.00/8.3     1.00/9.2     1.00/10.0    -            1.00/10.5    -
+DINO_plain     0.20/1.3     0.84/3.2     1.00/6.1     1.00/7.7     -            1.00/9.8

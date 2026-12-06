@@ -1,0 +1,508 @@
+# exp84: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp84/scan_0.k_proj.log
+VALIDATION best_val_acc=62.3 at_epoch=235/375 final_val_acc=61.9 (Model-J validation accuracy, evaluated every 25 epochs)
+[0.k_proj] pool P: 800 leaves, scale 0.85
+[0.k_proj] pool K: 1925 leaves, scale 0.86
+[0.k_proj] pool F: 400 leaves, scale 0.87
+[0.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 0.k_proj R400 {"n": 400, "test": 62.8, "val": 62.3, "ep": 235, "evalk": {"2": {"acc": 53.5, "pred_pos": 9.9, "oracle": 83.25}, "5": {"acc": 54.62, "pred_pos": 10.68, "oracle": 68.25}, "10": {"acc": 63.0, "pred_pos": 10.15, "oracle": 63.5}, "15": {"acc": 58.63, "pred_pos": 9.88, "oracle": 70.5}, "18": {"acc": 55.62, "pred_pos": 9.93, "oracle": 85.5}}, "evalk_mean": 57.07, "evfr": {"5": {"acc": 50.0, "pred_pos": 10.1, "oracle": 50.25}, "20": {"acc": 53.75, "pred_pos": 9.95, "oracle": 53.25}, "100": {"acc": 65.13, "pred_pos": 9.93, "oracle": 63.75}}}
+
+### exp84/scan_0.v_proj.log
+VALIDATION best_val_acc=61.85 at_epoch=37/375 final_val_acc=60.85 (Model-J validation accuracy, evaluated every 25 epochs)
+[0.v_proj] pool P: 800 leaves, scale 0.89
+[0.v_proj] pool K: 1925 leaves, scale 0.89
+[0.v_proj] pool F: 400 leaves, scale 0.89
+[0.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 0.v_proj R400 {"n": 400, "test": 60.58, "val": 61.85, "ep": 37, "evalk": {"2": {"acc": 54.0, "pred_pos": 9.5, "oracle": 84.0}, "5": {"acc": 58.13, "pred_pos": 8.98, "oracle": 66.25}, "10": {"acc": 59.25, "pred_pos": 9.25, "oracle": 61.5}, "15": {"acc": 57.13, "pred_pos": 9.32, "oracle": 69.25}, "18": {"acc": 51.25, "pred_pos": 9.6, "oracle": 84.0}}, "evalk_mean": 55.95, "evfr": {"5": {"acc": 51.75, "pred_pos": 9.15, "oracle": 52.75}, "20": {"acc": 52.88, "pred_pos": 9.32, "oracle": 52.0}, "100": {"acc": 62.63, "pred_pos": 9.02, "oracle": 61.75}}}
+
+### exp84/scan_1.k_proj.log
+VALIDATION best_val_acc=58.75 at_epoch=235/375 final_val_acc=58.3 (Model-J validation accuracy, evaluated every 25 epochs)
+[1.k_proj] pool P: 800 leaves, scale 0.88
+[1.k_proj] pool K: 1925 leaves, scale 0.87
+[1.k_proj] pool F: 400 leaves, scale 0.87
+[1.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 1.k_proj R400 {"n": 400, "test": 55.65, "val": 58.75, "ep": 235, "evalk": {"2": {"acc": 60.87, "pred_pos": 8.18, "oracle": 83.75}, "5": {"acc": 63.38, "pred_pos": 8.23, "oracle": 68.75}, "10": {"acc": 56.0, "pred_pos": 9.3, "oracle": 56.25}, "15": {"acc": 52.88, "pred_pos": 9.32, "oracle": 66.0}, "18": {"acc": 49.38, "pred_pos": 9.12, "oracle": 83.75}}, "evalk_mean": 56.5, "evfr": {"5": {"acc": 53.37, "pred_pos": 8.38, "oracle": 53.0}, "20": {"acc": 54.25, "pred_pos": 7.85, "oracle": 52.5}, "100": {"acc": 53.12, "pred_pos": 8.82, "oracle": 52.75}}}
+
+### exp84/scan_1.v_proj.log
+VALIDATION best_val_acc=63.15 at_epoch=375/375 final_val_acc=63.15 (Model-J validation accuracy, evaluated every 25 epochs)
+[1.v_proj] pool P: 800 leaves, scale 0.89
+[1.v_proj] pool K: 1925 leaves, scale 0.89
+[1.v_proj] pool F: 400 leaves, scale 0.89
+[1.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 1.v_proj R400 {"n": 400, "test": 60.55, "val": 63.15, "ep": 361, "evalk": {"2": {"acc": 53.37, "pred_pos": 9.77, "oracle": 82.75}, "5": {"acc": 56.25, "pred_pos": 9.8, "oracle": 70.25}, "10": {"acc": 57.88, "pred_pos": 9.98, "oracle": 57.75}, "15": {"acc": 56.38, "pred_pos": 9.77, "oracle": 69.5}, "18": {"acc": 54.62, "pred_pos": 10.27, "oracle": 83.5}}, "evalk_mean": 55.7, "evfr": {"5": {"acc": 52.88, "pred_pos": 9.77, "oracle": 53.25}, "20": {"acc": 53.25, "pred_pos": 9.95, "oracle": 52.0}, "100": {"acc": 59.38, "pred_pos": 10.27, "oracle": 59.0}}}
+
+### exp84/scan_10.k_proj.log
+VALIDATION best_val_acc=61.3 at_epoch=91/375 final_val_acc=57.9 (Model-J validation accuracy, evaluated every 25 epochs)
+[10.k_proj] pool P: 800 leaves, scale 0.90
+[10.k_proj] pool K: 2000 leaves, scale 0.90
+[10.k_proj] pool F: 400 leaves, scale 0.89
+[10.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 10.k_proj R400 {"n": 400, "test": 59.33, "val": 61.3, "ep": 91, "evalk": {"2": {"acc": 51.13, "pred_pos": 10.07, "oracle": 84.0}, "5": {"acc": 53.87, "pred_pos": 10.27, "oracle": 68.0}, "10": {"acc": 59.75, "pred_pos": 10.05, "oracle": 60.0}, "15": {"acc": 58.38, "pred_pos": 10.07, "oracle": 69.0}, "18": {"acc": 53.37, "pred_pos": 10.43, "oracle": 83.0}}, "evalk_mean": 55.3, "evfr": {"5": {"acc": 52.88, "pred_pos": 9.98, "oracle": 52.5}, "20": {"acc": 53.25, "pred_pos": 10.15, "oracle": 53.75}, "100": {"acc": 61.0, "pred_pos": 10.1, "oracle": 61.25}}}
+
+### exp84/scan_10.v_proj.log
+VALIDATION best_val_acc=71.0 at_epoch=361/375 final_val_acc=70.85 (Model-J validation accuracy, evaluated every 25 epochs)
+[10.v_proj] pool P: 800 leaves, scale 0.92
+[10.v_proj] pool K: 1975 leaves, scale 0.91
+[10.v_proj] pool F: 400 leaves, scale 0.91
+[10.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 10.v_proj R400 {"n": 400, "test": 68.85, "val": 71.0, "ep": 361, "evalk": {"2": {"acc": 51.5, "pred_pos": 10.4, "oracle": 83.5}, "5": {"acc": 59.62, "pred_pos": 10.18, "oracle": 73.0}, "10": {"acc": 69.13, "pred_pos": 9.98, "oracle": 69.25}, "15": {"acc": 66.5, "pred_pos": 10.25, "oracle": 76.5}, "18": {"acc": 55.87, "pred_pos": 10.02, "oracle": 87.0}}, "evalk_mean": 60.52, "evfr": {"5": {"acc": 54.87, "pred_pos": 10.68, "oracle": 53.25}, "20": {"acc": 52.63, "pred_pos": 10.48, "oracle": 53.25}, "100": {"acc": 68.5, "pred_pos": 9.95, "oracle": 70.5}}}
+
+### exp84/scan_11.k_proj.log
+VALIDATION best_val_acc=57.4 at_epoch=307/375 final_val_acc=57.05 (Model-J validation accuracy, evaluated every 25 epochs)
+[11.k_proj] pool P: 800 leaves, scale 0.88
+[11.k_proj] pool K: 2000 leaves, scale 0.88
+[11.k_proj] pool F: 400 leaves, scale 0.88
+[11.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 11.k_proj R400 {"n": 400, "test": 56.98, "val": 57.4, "ep": 307, "evalk": {"2": {"acc": 49.5, "pred_pos": 10.05, "oracle": 83.25}, "5": {"acc": 53.62, "pred_pos": 9.77, "oracle": 64.5}, "10": {"acc": 54.25, "pred_pos": 9.6, "oracle": 55.5}, "15": {"acc": 58.25, "pred_pos": 9.85, "oracle": 68.75}, "18": {"acc": 51.13, "pred_pos": 9.98, "oracle": 83.5}}, "evalk_mean": 53.35, "evfr": {"5": {"acc": 53.5, "pred_pos": 10.3, "oracle": 52.75}, "20": {"acc": 52.0, "pred_pos": 10.3, "oracle": 52.25}, "100": {"acc": 53.87, "pred_pos": 10.12, "oracle": 53.5}}}
+
+### exp84/scan_11.v_proj.log
+VALIDATION best_val_acc=75.8 at_epoch=199/375 final_val_acc=75.45 (Model-J validation accuracy, evaluated every 25 epochs)
+[11.v_proj] pool P: 800 leaves, scale 0.91
+[11.v_proj] pool K: 400 leaves, scale 0.91
+[11.v_proj] pool F: 400 leaves, scale 0.91
+[11.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 11.v_proj R400 {"n": 400, "test": 72.22, "val": 75.8, "ep": 199, "evalk": {"2": {"acc": 51.25, "pred_pos": 10.45, "oracle": 85.0}, "5": {"acc": 62.5, "pred_pos": 9.7, "oracle": 73.0}, "10": {"acc": 72.62, "pred_pos": 10.18, "oracle": 72.75}, "15": {"acc": 69.5, "pred_pos": 10.15, "oracle": 80.5}, "18": {"acc": 60.37, "pred_pos": 10.82, "oracle": 87.25}}, "evalk_mean": 63.25, "evfr": {"5": {"acc": 51.38, "pred_pos": 11.02, "oracle": 51.25}, "20": {"acc": 54.37, "pred_pos": 10.32, "oracle": 54.5}, "100": {"acc": 68.62, "pred_pos": 10.27, "oracle": 70.5}}}
+
+### exp84/scan_12.k_proj.log
+VALIDATION best_val_acc=58.75 at_epoch=253/375 final_val_acc=58.45 (Model-J validation accuracy, evaluated every 25 epochs)
+[12.k_proj] pool P: 800 leaves, scale 0.88
+[12.k_proj] pool K: 2000 leaves, scale 0.87
+[12.k_proj] pool F: 400 leaves, scale 0.87
+[12.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 12.k_proj R400 {"n": 400, "test": 57.3, "val": 58.75, "ep": 145, "evalk": {"2": {"acc": 53.12, "pred_pos": 9.62, "oracle": 82.25}, "5": {"acc": 55.12, "pred_pos": 10.32, "oracle": 68.25}, "10": {"acc": 57.63, "pred_pos": 10.02, "oracle": 57.75}, "15": {"acc": 54.5, "pred_pos": 10.0, "oracle": 67.5}, "18": {"acc": 51.75, "pred_pos": 9.8, "oracle": 85.0}}, "evalk_mean": 54.42, "evfr": {"5": {"acc": 53.5, "pred_pos": 9.75, "oracle": 53.5}, "20": {"acc": 53.25, "pred_pos": 10.15, "oracle": 52.0}, "100": {"acc": 56.88, "pred_pos": 9.68, "oracle": 57.25}}}
+
+### exp84/scan_12.v_proj.log
+VALIDATION best_val_acc=77.2 at_epoch=375/375 final_val_acc=77.2 (Model-J validation accuracy, evaluated every 25 epochs)
+[12.v_proj] pool P: 800 leaves, scale 0.91
+[12.v_proj] pool K: 2000 leaves, scale 0.90
+[12.v_proj] pool F: 400 leaves, scale 0.89
+[12.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 12.v_proj R400 {"n": 400, "test": 74.12, "val": 77.2, "ep": 361, "evalk": {"2": {"acc": 52.38, "pred_pos": 10.48, "oracle": 86.0}, "5": {"acc": 63.5, "pred_pos": 9.85, "oracle": 75.0}, "10": {"acc": 72.12, "pred_pos": 10.07, "oracle": 72.75}, "15": {"acc": 66.75, "pred_pos": 10.0, "oracle": 80.0}, "18": {"acc": 59.75, "pred_pos": 10.3, "oracle": 88.0}}, "evalk_mean": 62.9, "evfr": {"5": {"acc": 54.12, "pred_pos": 10.82, "oracle": 53.75}, "20": {"acc": 55.62, "pred_pos": 10.57, "oracle": 57.0}, "100": {"acc": 70.5, "pred_pos": 10.05, "oracle": 70.75}}}
+
+### exp84/scan_13.k_proj.log
+VALIDATION best_val_acc=60.45 at_epoch=181/375 final_val_acc=59.8 (Model-J validation accuracy, evaluated every 25 epochs)
+[13.k_proj] pool P: 800 leaves, scale 0.92
+[13.k_proj] pool K: 2000 leaves, scale 0.92
+[13.k_proj] pool F: 400 leaves, scale 0.91
+[13.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 13.k_proj R400 {"n": 400, "test": 58.73, "val": 60.45, "ep": 181, "evalk": {"2": {"acc": 49.38, "pred_pos": 10.18, "oracle": 81.75}, "5": {"acc": 54.37, "pred_pos": 10.18, "oracle": 69.25}, "10": {"acc": 55.62, "pred_pos": 9.88, "oracle": 57.75}, "15": {"acc": 57.25, "pred_pos": 9.95, "oracle": 68.25}, "18": {"acc": 56.5, "pred_pos": 10.3, "oracle": 84.75}}, "evalk_mean": 54.62, "evfr": {"5": {"acc": 53.12, "pred_pos": 10.07, "oracle": 52.75}, "20": {"acc": 49.75, "pred_pos": 10.35, "oracle": 49.5}, "100": {"acc": 59.13, "pred_pos": 9.88, "oracle": 59.25}}}
+
+### exp84/scan_13.v_proj.log
+VALIDATION best_val_acc=81.65 at_epoch=361/375 final_val_acc=81.6 (Model-J validation accuracy, evaluated every 25 epochs)
+[13.v_proj] pool P: 800 leaves, scale 0.92
+[13.v_proj] pool K: 2000 leaves, scale 0.91
+[13.v_proj] pool F: 400 leaves, scale 0.91
+[13.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 13.v_proj R400 {"n": 400, "test": 78.7, "val": 81.65, "ep": 361, "evalk": {"2": {"acc": 54.12, "pred_pos": 9.93, "oracle": 86.25}, "5": {"acc": 66.62, "pred_pos": 9.62, "oracle": 77.75}, "10": {"acc": 77.38, "pred_pos": 9.98, "oracle": 76.75}, "15": {"acc": 73.87, "pred_pos": 10.73, "oracle": 85.25}, "18": {"acc": 61.62, "pred_pos": 10.77, "oracle": 90.0}}, "evalk_mean": 66.72, "evfr": {"5": {"acc": 52.88, "pred_pos": 10.38, "oracle": 53.25}, "20": {"acc": 58.5, "pred_pos": 10.0, "oracle": 58.0}, "100": {"acc": 80.37, "pred_pos": 10.07, "oracle": 80.25}}}
+
+### exp84/scan_14.k_proj.log
+VALIDATION best_val_acc=58.3 at_epoch=253/375 final_val_acc=57.9 (Model-J validation accuracy, evaluated every 25 epochs)
+[14.k_proj] pool P: 800 leaves, scale 0.89
+[14.k_proj] pool K: 2000 leaves, scale 0.89
+[14.k_proj] pool F: 400 leaves, scale 0.88
+[14.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 14.k_proj R400 {"n": 400, "test": 56.8, "val": 58.3, "ep": 253, "evalk": {"2": {"acc": 48.75, "pred_pos": 10.4, "oracle": 82.0}, "5": {"acc": 53.75, "pred_pos": 10.45, "oracle": 64.25}, "10": {"acc": 56.63, "pred_pos": 10.02, "oracle": 56.75}, "15": {"acc": 56.25, "pred_pos": 10.25, "oracle": 67.75}, "18": {"acc": 51.25, "pred_pos": 9.8, "oracle": 83.75}}, "evalk_mean": 53.33, "evfr": {"5": {"acc": 54.62, "pred_pos": 11.18, "oracle": 54.75}, "20": {"acc": 53.37, "pred_pos": 10.57, "oracle": 54.75}, "100": {"acc": 57.75, "pred_pos": 10.05, "oracle": 55.25}}}
+
+### exp84/scan_14.v_proj.log
+VALIDATION best_val_acc=74.5 at_epoch=375/375 final_val_acc=74.5 (Model-J validation accuracy, evaluated every 25 epochs)
+[14.v_proj] pool P: 800 leaves, scale 0.90
+[14.v_proj] pool K: 2000 leaves, scale 0.89
+[14.v_proj] pool F: 400 leaves, scale 0.90
+[14.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 14.v_proj R400 {"n": 400, "test": 71.65, "val": 74.5, "ep": 375, "evalk": {"2": {"acc": 53.25, "pred_pos": 10.0, "oracle": 84.75}, "5": {"acc": 63.0, "pred_pos": 9.5, "oracle": 73.25}, "10": {"acc": 74.25, "pred_pos": 10.0, "oracle": 74.75}, "15": {"acc": 64.5, "pred_pos": 10.0, "oracle": 77.0}, "18": {"acc": 57.75, "pred_pos": 10.25, "oracle": 88.0}}, "evalk_mean": 62.55, "evfr": {"5": {"acc": 52.25, "pred_pos": 10.55, "oracle": 51.75}, "20": {"acc": 57.38, "pred_pos": 10.12, "oracle": 56.75}, "100": {"acc": 69.88, "pred_pos": 10.12, "oracle": 69.5}}}
+
+### exp84/scan_15.k_proj.log
+VALIDATION best_val_acc=59.2 at_epoch=109/375 final_val_acc=59.1 (Model-J validation accuracy, evaluated every 25 epochs)
+[15.k_proj] pool P: 800 leaves, scale 0.92
+[15.k_proj] pool K: 400 leaves, scale 0.90
+[15.k_proj] pool F: 400 leaves, scale 0.90
+[15.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 15.k_proj R400 {"n": 400, "test": 58.23, "val": 59.2, "ep": 109, "evalk": {"2": {"acc": 47.5, "pred_pos": 10.4, "oracle": 81.0}, "5": {"acc": 52.88, "pred_pos": 9.93, "oracle": 64.5}, "10": {"acc": 56.88, "pred_pos": 10.18, "oracle": 55.0}, "15": {"acc": 54.62, "pred_pos": 10.02, "oracle": 67.25}, "18": {"acc": 53.12, "pred_pos": 10.12, "oracle": 83.25}}, "evalk_mean": 53.0, "evfr": {"5": {"acc": 52.5, "pred_pos": 10.1, "oracle": 52.75}, "20": {"acc": 50.88, "pred_pos": 10.07, "oracle": 52.25}, "100": {"acc": 53.75, "pred_pos": 10.0, "oracle": 53.75}}}
+
+### exp84/scan_15.v_proj.log
+VALIDATION best_val_acc=74.65 at_epoch=361/375 final_val_acc=74.55 (Model-J validation accuracy, evaluated every 25 epochs)
+[15.v_proj] pool P: 800 leaves, scale 0.90
+[15.v_proj] pool K: 400 leaves, scale 0.90
+[15.v_proj] pool F: 400 leaves, scale 0.89
+[15.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 15.v_proj R400 {"n": 400, "test": 73.3, "val": 74.65, "ep": 361, "evalk": {"2": {"acc": 52.63, "pred_pos": 10.12, "oracle": 85.0}, "5": {"acc": 66.37, "pred_pos": 9.57, "oracle": 76.25}, "10": {"acc": 74.25, "pred_pos": 9.85, "oracle": 74.5}, "15": {"acc": 72.25, "pred_pos": 10.85, "oracle": 81.0}, "18": {"acc": 59.62, "pred_pos": 10.52, "oracle": 88.25}}, "evalk_mean": 65.02, "evfr": {"5": {"acc": 54.75, "pred_pos": 10.75, "oracle": 54.75}, "20": {"acc": 55.25, "pred_pos": 10.5, "oracle": 54.75}, "100": {"acc": 70.13, "pred_pos": 10.12, "oracle": 70.25}}}
+
+### exp84/scan_16.k_proj.log
+VALIDATION best_val_acc=59.8 at_epoch=55/375 final_val_acc=59.4 (Model-J validation accuracy, evaluated every 25 epochs)
+[16.k_proj] pool P: 800 leaves, scale 0.93
+[16.k_proj] pool K: 2000 leaves, scale 0.92
+[16.k_proj] pool F: 400 leaves, scale 0.91
+[16.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 16.k_proj R400 {"n": 400, "test": 58.08, "val": 59.8, "ep": 55, "evalk": {"2": {"acc": 44.87, "pred_pos": 11.32, "oracle": 83.25}, "5": {"acc": 51.88, "pred_pos": 10.48, "oracle": 66.25}, "10": {"acc": 57.63, "pred_pos": 10.57, "oracle": 58.0}, "15": {"acc": 55.12, "pred_pos": 9.77, "oracle": 66.75}, "18": {"acc": 49.63, "pred_pos": 9.93, "oracle": 83.5}}, "evalk_mean": 51.83, "evfr": {"5": {"acc": 49.63, "pred_pos": 11.77, "oracle": 47.25}, "20": {"acc": 52.63, "pred_pos": 11.12, "oracle": 53.25}, "100": {"acc": 58.0, "pred_pos": 10.4, "oracle": 57.25}}}
+
+### exp84/scan_16.v_proj.log
+VALIDATION best_val_acc=78.05 at_epoch=375/375 final_val_acc=78.05 (Model-J validation accuracy, evaluated every 25 epochs)
+[16.v_proj] pool P: 800 leaves, scale 0.92
+[16.v_proj] pool K: 2000 leaves, scale 0.92
+[16.v_proj] pool F: 400 leaves, scale 0.91
+[16.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 16.v_proj R400 {"n": 400, "test": 73.5, "val": 78.05, "ep": 289, "evalk": {"2": {"acc": 53.62, "pred_pos": 9.73, "oracle": 84.75}, "5": {"acc": 64.25, "pred_pos": 9.55, "oracle": 75.75}, "10": {"acc": 77.25, "pred_pos": 9.65, "oracle": 77.5}, "15": {"acc": 69.88, "pred_pos": 10.62, "oracle": 80.25}, "18": {"acc": 60.0, "pred_pos": 10.45, "oracle": 88.75}}, "evalk_mean": 65.0, "evfr": {"5": {"acc": 52.25, "pred_pos": 9.55, "oracle": 52.75}, "20": {"acc": 53.5, "pred_pos": 9.9, "oracle": 53.75}, "100": {"acc": 73.75, "pred_pos": 10.05, "oracle": 72.25}}}
+
+### exp84/scan_17.k_proj.log
+VALIDATION best_val_acc=60.45 at_epoch=199/375 final_val_acc=59.8 (Model-J validation accuracy, evaluated every 25 epochs)
+[17.k_proj] pool P: 800 leaves, scale 0.88
+[17.k_proj] pool K: 2000 leaves, scale 0.87
+[17.k_proj] pool F: 400 leaves, scale 0.86
+[17.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 17.k_proj R400 {"n": 400, "test": 60.85, "val": 60.45, "ep": 199, "evalk": {"2": {"acc": 52.0, "pred_pos": 10.05, "oracle": 83.5}, "5": {"acc": 59.25, "pred_pos": 10.25, "oracle": 70.75}, "10": {"acc": 60.62, "pred_pos": 9.88, "oracle": 60.25}, "15": {"acc": 58.38, "pred_pos": 9.93, "oracle": 68.25}, "18": {"acc": 51.5, "pred_pos": 9.45, "oracle": 83.5}}, "evalk_mean": 56.35, "evfr": {"5": {"acc": 51.38, "pred_pos": 9.88, "oracle": 51.0}, "20": {"acc": 54.0, "pred_pos": 10.4, "oracle": 52.75}, "100": {"acc": 57.63, "pred_pos": 10.07, "oracle": 58.75}}}
+
+### exp84/scan_17.v_proj.log
+VALIDATION best_val_acc=75.55 at_epoch=343/375 final_val_acc=74.95 (Model-J validation accuracy, evaluated every 25 epochs)
+[17.v_proj] pool P: 800 leaves, scale 0.93
+[17.v_proj] pool K: 2000 leaves, scale 0.92
+[17.v_proj] pool F: 400 leaves, scale 0.92
+[17.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 17.v_proj R400 {"n": 400, "test": 73.75, "val": 75.55, "ep": 343, "evalk": {"2": {"acc": 52.63, "pred_pos": 10.12, "oracle": 84.25}, "5": {"acc": 65.13, "pred_pos": 9.73, "oracle": 78.0}, "10": {"acc": 72.0, "pred_pos": 10.2, "oracle": 71.75}, "15": {"acc": 67.5, "pred_pos": 10.45, "oracle": 79.5}, "18": {"acc": 59.25, "pred_pos": 10.6, "oracle": 88.5}}, "evalk_mean": 63.3, "evfr": {"5": {"acc": 54.5, "pred_pos": 10.15, "oracle": 53.75}, "20": {"acc": 56.88, "pred_pos": 10.02, "oracle": 56.25}, "100": {"acc": 71.38, "pred_pos": 10.57, "oracle": 71.0}}}
+
+### exp84/scan_18.k_proj.log
+VALIDATION best_val_acc=70.15 at_epoch=325/375 final_val_acc=70.0 (Model-J validation accuracy, evaluated every 25 epochs)
+[18.k_proj] pool P: 800 leaves, scale 0.89
+[18.k_proj] pool K: 2000 leaves, scale 0.89
+[18.k_proj] pool F: 400 leaves, scale 0.88
+[18.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 18.k_proj R400 {"n": 400, "test": 67.92, "val": 70.15, "ep": 325, "evalk": {"2": {"acc": 51.88, "pred_pos": 10.07, "oracle": 85.25}, "5": {"acc": 61.0, "pred_pos": 10.05, "oracle": 74.75}, "10": {"acc": 65.62, "pred_pos": 10.07, "oracle": 65.5}, "15": {"acc": 64.88, "pred_pos": 10.32, "oracle": 74.5}, "18": {"acc": 55.5, "pred_pos": 10.05, "oracle": 86.75}}, "evalk_mean": 59.78, "evfr": {"5": {"acc": 54.12, "pred_pos": 11.27, "oracle": 54.75}, "20": {"acc": 56.25, "pred_pos": 10.5, "oracle": 55.75}, "100": {"acc": 69.63, "pred_pos": 9.57, "oracle": 68.75}}}
+
+### exp84/scan_18.v_proj.log
+VALIDATION best_val_acc=84.45 at_epoch=325/375 final_val_acc=84.4 (Model-J validation accuracy, evaluated every 25 epochs)
+[18.v_proj] pool P: 800 leaves, scale 0.95
+[18.v_proj] pool K: 2000 leaves, scale 0.95
+[18.v_proj] pool F: 400 leaves, scale 0.95
+[18.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 18.v_proj R400 {"n": 400, "test": 81.58, "val": 84.45, "ep": 325, "evalk": {"2": {"acc": 53.5, "pred_pos": 9.75, "oracle": 84.75}, "5": {"acc": 66.62, "pred_pos": 9.38, "oracle": 79.5}, "10": {"acc": 79.87, "pred_pos": 10.23, "oracle": 80.25}, "15": {"acc": 72.62, "pred_pos": 10.52, "oracle": 87.0}, "18": {"acc": 61.5, "pred_pos": 10.7, "oracle": 91.0}}, "evalk_mean": 66.82, "evfr": {"5": {"acc": 53.75, "pred_pos": 9.4, "oracle": 53.75}, "20": {"acc": 60.25, "pred_pos": 10.05, "oracle": 60.0}, "100": {"acc": 79.87, "pred_pos": 10.12, "oracle": 80.25}}}
+
+### exp84/scan_19.k_proj.log
+VALIDATION best_val_acc=65.15 at_epoch=181/375 final_val_acc=64.85 (Model-J validation accuracy, evaluated every 25 epochs)
+[19.k_proj] pool P: 800 leaves, scale 0.92
+[19.k_proj] pool K: 2000 leaves, scale 0.91
+[19.k_proj] pool F: 400 leaves, scale 0.90
+[19.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 19.k_proj R400 {"n": 400, "test": 64.62, "val": 65.15, "ep": 181, "evalk": {"2": {"acc": 51.75, "pred_pos": 10.1, "oracle": 84.0}, "5": {"acc": 59.13, "pred_pos": 9.82, "oracle": 72.0}, "10": {"acc": 64.38, "pred_pos": 10.12, "oracle": 63.75}, "15": {"acc": 60.75, "pred_pos": 9.6, "oracle": 74.25}, "18": {"acc": 54.75, "pred_pos": 9.95, "oracle": 84.75}}, "evalk_mean": 58.15, "evfr": {"5": {"acc": 51.13, "pred_pos": 11.27, "oracle": 51.75}, "20": {"acc": 56.63, "pred_pos": 10.07, "oracle": 56.25}, "100": {"acc": 65.38, "pred_pos": 10.18, "oracle": 65.0}}}
+
+### exp84/scan_19.v_proj.log
+VALIDATION best_val_acc=87.8 at_epoch=343/375 final_val_acc=87.55 (Model-J validation accuracy, evaluated every 25 epochs)
+[19.v_proj] pool P: 800 leaves, scale 0.96
+[19.v_proj] pool K: 400 leaves, scale 0.96
+[19.v_proj] pool F: 400 leaves, scale 0.95
+[19.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 19.v_proj R400 {"n": 400, "test": 85.5, "val": 87.8, "ep": 343, "evalk": {"2": {"acc": 56.38, "pred_pos": 9.52, "oracle": 87.5}, "5": {"acc": 70.0, "pred_pos": 9.05, "oracle": 81.25}, "10": {"acc": 86.12, "pred_pos": 10.18, "oracle": 86.25}, "15": {"acc": 80.25, "pred_pos": 11.6, "oracle": 91.5}, "18": {"acc": 65.0, "pred_pos": 11.25, "oracle": 93.75}}, "evalk_mean": 71.55, "evfr": {"5": {"acc": 53.12, "pred_pos": 9.77, "oracle": 51.75}, "20": {"acc": 58.88, "pred_pos": 10.12, "oracle": 59.25}, "100": {"acc": 83.38, "pred_pos": 10.23, "oracle": 83.0}}}
+
+### exp84/scan_2.k_proj.log
+VALIDATION best_val_acc=55.9 at_epoch=289/375 final_val_acc=55.35 (Model-J validation accuracy, evaluated every 25 epochs)
+[2.k_proj] pool P: 800 leaves, scale 0.87
+[2.k_proj] pool K: 1950 leaves, scale 0.87
+[2.k_proj] pool F: 400 leaves, scale 0.87
+[2.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 2.k_proj R400 {"n": 400, "test": 55.95, "val": 55.9, "ep": 289, "evalk": {"2": {"acc": 53.62, "pred_pos": 9.48, "oracle": 82.75}, "5": {"acc": 52.38, "pred_pos": 9.98, "oracle": 65.0}, "10": {"acc": 55.12, "pred_pos": 10.27, "oracle": 55.0}, "15": {"acc": 51.0, "pred_pos": 9.9, "oracle": 64.0}, "18": {"acc": 51.13, "pred_pos": 9.93, "oracle": 82.0}}, "evalk_mean": 52.65, "evfr": {"5": {"acc": 51.5, "pred_pos": 8.85, "oracle": 51.5}, "20": {"acc": 49.13, "pred_pos": 9.23, "oracle": 50.0}, "100": {"acc": 57.25, "pred_pos": 10.15, "oracle": 56.75}}}
+
+### exp84/scan_2.v_proj.log
+VALIDATION best_val_acc=62.9 at_epoch=163/375 final_val_acc=62.4 (Model-J validation accuracy, evaluated every 25 epochs)
+[2.v_proj] pool P: 800 leaves, scale 0.88
+[2.v_proj] pool K: 1925 leaves, scale 0.88
+[2.v_proj] pool F: 400 leaves, scale 0.88
+[2.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 2.v_proj R400 {"n": 400, "test": 59.17, "val": 62.9, "ep": 163, "evalk": {"2": {"acc": 51.75, "pred_pos": 9.8, "oracle": 82.5}, "5": {"acc": 55.0, "pred_pos": 10.05, "oracle": 67.75}, "10": {"acc": 62.12, "pred_pos": 9.93, "oracle": 62.75}, "15": {"acc": 58.25, "pred_pos": 10.0, "oracle": 70.25}, "18": {"acc": 53.75, "pred_pos": 10.0, "oracle": 84.0}}, "evalk_mean": 56.17, "evfr": {"5": {"acc": 52.88, "pred_pos": 9.48, "oracle": 54.5}, "20": {"acc": 53.62, "pred_pos": 9.77, "oracle": 53.5}, "100": {"acc": 63.5, "pred_pos": 9.8, "oracle": 63.5}}}
+
+### exp84/scan_20.k_proj.log
+VALIDATION best_val_acc=67.55 at_epoch=19/375 final_val_acc=66.7 (Model-J validation accuracy, evaluated every 25 epochs)
+[20.k_proj] pool P: 800 leaves, scale 0.93
+[20.k_proj] pool K: 2000 leaves, scale 0.93
+[20.k_proj] pool F: 400 leaves, scale 0.92
+[20.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 20.k_proj R400 {"n": 400, "test": 64.53, "val": 67.55, "ep": 19, "evalk": {"2": {"acc": 51.38, "pred_pos": 10.38, "oracle": 82.5}, "5": {"acc": 57.88, "pred_pos": 10.27, "oracle": 68.5}, "10": {"acc": 63.0, "pred_pos": 10.25, "oracle": 62.0}, "15": {"acc": 64.88, "pred_pos": 10.38, "oracle": 74.25}, "18": {"acc": 57.38, "pred_pos": 10.57, "oracle": 83.5}}, "evalk_mean": 58.9, "evfr": {"5": {"acc": 53.12, "pred_pos": 10.32, "oracle": 52.75}, "20": {"acc": 53.75, "pred_pos": 10.8, "oracle": 53.25}, "100": {"acc": 70.0, "pred_pos": 10.3, "oracle": 69.25}}}
+
+### exp84/scan_20.v_proj.log
+VALIDATION best_val_acc=82.5 at_epoch=325/375 final_val_acc=82.4 (Model-J validation accuracy, evaluated every 25 epochs)
+[20.v_proj] pool P: 800 leaves, scale 0.96
+[20.v_proj] pool K: 2000 leaves, scale 0.95
+[20.v_proj] pool F: 400 leaves, scale 0.95
+[20.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 20.v_proj R400 {"n": 400, "test": 80.38, "val": 82.5, "ep": 325, "evalk": {"2": {"acc": 53.37, "pred_pos": 10.12, "oracle": 86.75}, "5": {"acc": 68.37, "pred_pos": 9.32, "oracle": 80.75}, "10": {"acc": 79.5, "pred_pos": 10.1, "oracle": 80.0}, "15": {"acc": 75.63, "pred_pos": 10.93, "oracle": 88.0}, "18": {"acc": 60.62, "pred_pos": 10.48, "oracle": 91.0}}, "evalk_mean": 67.5, "evfr": {"5": {"acc": 55.25, "pred_pos": 10.6, "oracle": 54.0}, "20": {"acc": 58.0, "pred_pos": 10.1, "oracle": 58.5}, "100": {"acc": 80.0, "pred_pos": 10.2, "oracle": 79.75}}}
+
+### exp84/scan_21.k_proj.log
+VALIDATION best_val_acc=68.15 at_epoch=375/375 final_val_acc=68.15 (Model-J validation accuracy, evaluated every 25 epochs)
+[21.k_proj] pool P: 800 leaves, scale 0.94
+[21.k_proj] pool K: 2000 leaves, scale 0.94
+[21.k_proj] pool F: 400 leaves, scale 0.92
+[21.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 21.k_proj R400 {"n": 400, "test": 65.97, "val": 68.15, "ep": 375, "evalk": {"2": {"acc": 53.75, "pred_pos": 9.65, "oracle": 83.5}, "5": {"acc": 60.12, "pred_pos": 9.68, "oracle": 73.0}, "10": {"acc": 64.88, "pred_pos": 10.23, "oracle": 65.25}, "15": {"acc": 61.5, "pred_pos": 10.45, "oracle": 73.0}, "18": {"acc": 53.87, "pred_pos": 9.98, "oracle": 85.5}}, "evalk_mean": 58.82, "evfr": {"5": {"acc": 52.5, "pred_pos": 9.3, "oracle": 53.25}, "20": {"acc": 56.12, "pred_pos": 9.93, "oracle": 55.0}, "100": {"acc": 66.12, "pred_pos": 10.02, "oracle": 66.75}}}
+
+### exp84/scan_21.v_proj.log
+VALIDATION best_val_acc=89.85 at_epoch=217/375 final_val_acc=89.8 (Model-J validation accuracy, evaluated every 25 epochs)
+[21.v_proj] pool P: 800 leaves, scale 0.97
+[21.v_proj] pool K: 2000 leaves, scale 0.97
+[21.v_proj] pool F: 400 leaves, scale 0.96
+[21.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 21.v_proj R400 {"n": 400, "test": 86.05, "val": 89.85, "ep": 217, "evalk": {"2": {"acc": 61.12, "pred_pos": 8.62, "oracle": 87.75}, "5": {"acc": 72.37, "pred_pos": 9.12, "oracle": 83.5}, "10": {"acc": 84.75, "pred_pos": 10.1, "oracle": 86.25}, "15": {"acc": 81.0, "pred_pos": 11.65, "oracle": 93.75}, "18": {"acc": 63.38, "pred_pos": 10.82, "oracle": 95.25}}, "evalk_mean": 72.52, "evfr": {"5": {"acc": 52.13, "pred_pos": 8.52, "oracle": 53.75}, "20": {"acc": 60.62, "pred_pos": 9.43, "oracle": 60.75}, "100": {"acc": 86.37, "pred_pos": 9.98, "oracle": 87.0}}}
+
+### exp84/scan_22.k_proj.log
+VALIDATION best_val_acc=65.0 at_epoch=361/375 final_val_acc=64.6 (Model-J validation accuracy, evaluated every 25 epochs)
+[22.k_proj] pool P: 800 leaves, scale 0.88
+[22.k_proj] pool K: 2000 leaves, scale 0.88
+[22.k_proj] pool F: 400 leaves, scale 0.88
+[22.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 22.k_proj R400 {"n": 400, "test": 64.55, "val": 65.0, "ep": 361, "evalk": {"2": {"acc": 48.88, "pred_pos": 10.88, "oracle": 84.5}, "5": {"acc": 60.12, "pred_pos": 9.93, "oracle": 71.25}, "10": {"acc": 61.5, "pred_pos": 9.95, "oracle": 62.0}, "15": {"acc": 59.5, "pred_pos": 10.3, "oracle": 71.0}, "18": {"acc": 55.0, "pred_pos": 10.25, "oracle": 84.0}}, "evalk_mean": 57.0, "evfr": {"5": {"acc": 52.63, "pred_pos": 11.27, "oracle": 52.25}, "20": {"acc": 56.5, "pred_pos": 10.6, "oracle": 55.5}, "100": {"acc": 66.5, "pred_pos": 10.15, "oracle": 65.5}}}
+
+### exp84/scan_22.v_proj.log
+VALIDATION best_val_acc=94.65 at_epoch=375/375 final_val_acc=94.65 (Model-J validation accuracy, evaluated every 25 epochs)
+[22.v_proj] pool P: 800 leaves, scale 0.98
+[22.v_proj] pool K: 2000 leaves, scale 0.98
+[22.v_proj] pool F: 400 leaves, scale 0.98
+[22.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 22.v_proj R400 {"n": 400, "test": 93.17, "val": 94.65, "ep": 253, "evalk": {"2": {"acc": 55.25, "pred_pos": 10.1, "oracle": 90.0}, "5": {"acc": 77.0, "pred_pos": 8.85, "oracle": 90.0}, "10": {"acc": 91.5, "pred_pos": 10.15, "oracle": 93.0}, "15": {"acc": 86.0, "pred_pos": 12.4, "oracle": 97.75}, "18": {"acc": 67.37, "pred_pos": 11.57, "oracle": 98.0}}, "evalk_mean": 75.42, "evfr": {"5": {"acc": 57.38, "pred_pos": 11.93, "oracle": 56.25}, "20": {"acc": 68.0, "pred_pos": 10.5, "oracle": 69.25}, "100": {"acc": 92.5, "pred_pos": 9.95, "oracle": 93.0}}}
+
+### exp84/scan_23.k_proj.log
+VALIDATION best_val_acc=73.75 at_epoch=375/375 final_val_acc=73.75 (Model-J validation accuracy, evaluated every 25 epochs)
+[23.k_proj] pool P: 800 leaves, scale 0.96
+[23.k_proj] pool K: 400 leaves, scale 0.95
+[23.k_proj] pool F: 400 leaves, scale 0.94
+[23.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 23.k_proj R400 {"n": 400, "test": 73.05, "val": 73.75, "ep": 361, "evalk": {"2": {"acc": 52.0, "pred_pos": 10.25, "oracle": 85.75}, "5": {"acc": 64.88, "pred_pos": 9.82, "oracle": 75.5}, "10": {"acc": 75.13, "pred_pos": 9.62, "oracle": 75.0}, "15": {"acc": 66.5, "pred_pos": 10.25, "oracle": 78.0}, "18": {"acc": 57.5, "pred_pos": 10.2, "oracle": 86.5}}, "evalk_mean": 63.2, "evfr": {"5": {"acc": 52.88, "pred_pos": 11.07, "oracle": 52.75}, "20": {"acc": 56.25, "pred_pos": 10.45, "oracle": 56.0}, "100": {"acc": 74.75, "pred_pos": 10.0, "oracle": 74.75}}}
+
+### exp84/scan_23.v_proj.log
+VALIDATION best_val_acc=90.5 at_epoch=343/375 final_val_acc=90.35 (Model-J validation accuracy, evaluated every 25 epochs)
+[23.v_proj] pool P: 800 leaves, scale 1.01
+[23.v_proj] pool K: 400 leaves, scale 1.01
+[23.v_proj] pool F: 400 leaves, scale 1.00
+[23.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 23.v_proj R400 {"n": 400, "test": 89.25, "val": 90.5, "ep": 343, "evalk": {"2": {"acc": 57.25, "pred_pos": 9.25, "oracle": 86.5}, "5": {"acc": 71.38, "pred_pos": 8.98, "oracle": 84.75}, "10": {"acc": 87.0, "pred_pos": 10.1, "oracle": 87.75}, "15": {"acc": 82.13, "pred_pos": 11.77, "oracle": 93.5}, "18": {"acc": 66.5, "pred_pos": 11.35, "oracle": 96.75}}, "evalk_mean": 72.85, "evfr": {"5": {"acc": 54.87, "pred_pos": 9.57, "oracle": 54.25}, "20": {"acc": 61.75, "pred_pos": 10.05, "oracle": 60.5}, "100": {"acc": 87.75, "pred_pos": 9.75, "oracle": 88.5}}}
+
+### exp84/scan_24.k_proj.log
+VALIDATION best_val_acc=73.15 at_epoch=375/375 final_val_acc=73.15 (Model-J validation accuracy, evaluated every 25 epochs)
+[24.k_proj] pool P: 800 leaves, scale 0.94
+[24.k_proj] pool K: 2000 leaves, scale 0.92
+[24.k_proj] pool F: 400 leaves, scale 0.91
+[24.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 24.k_proj R400 {"n": 400, "test": 73.08, "val": 73.15, "ep": 343, "evalk": {"2": {"acc": 54.87, "pred_pos": 9.98, "oracle": 86.25}, "5": {"acc": 67.62, "pred_pos": 9.38, "oracle": 77.0}, "10": {"acc": 74.25, "pred_pos": 9.7, "oracle": 74.75}, "15": {"acc": 68.37, "pred_pos": 10.52, "oracle": 80.75}, "18": {"acc": 60.62, "pred_pos": 10.68, "oracle": 88.0}}, "evalk_mean": 65.15, "evfr": {"5": {"acc": 54.75, "pred_pos": 9.85, "oracle": 54.75}, "20": {"acc": 57.63, "pred_pos": 9.93, "oracle": 58.25}, "100": {"acc": 72.62, "pred_pos": 9.82, "oracle": 73.0}}}
+
+### exp84/scan_24.v_proj.log
+VALIDATION best_val_acc=89.35 at_epoch=361/375 final_val_acc=89.3 (Model-J validation accuracy, evaluated every 25 epochs)
+[24.v_proj] pool P: 800 leaves, scale 0.98
+[24.v_proj] pool K: 2000 leaves, scale 0.99
+[24.v_proj] pool F: 400 leaves, scale 0.99
+[24.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 24.v_proj R400 {"n": 400, "test": 87.62, "val": 89.35, "ep": 361, "evalk": {"2": {"acc": 55.25, "pred_pos": 9.8, "oracle": 86.0}, "5": {"acc": 72.62, "pred_pos": 8.57, "oracle": 83.75}, "10": {"acc": 87.0, "pred_pos": 9.95, "oracle": 88.25}, "15": {"acc": 80.62, "pred_pos": 11.52, "oracle": 93.5}, "18": {"acc": 65.87, "pred_pos": 11.32, "oracle": 92.75}}, "evalk_mean": 72.27, "evfr": {"5": {"acc": 55.0, "pred_pos": 10.7, "oracle": 56.0}, "20": {"acc": 62.0, "pred_pos": 10.4, "oracle": 60.75}, "100": {"acc": 86.12, "pred_pos": 9.93, "oracle": 85.75}}}
+
+### exp84/scan_25.k_proj.log
+VALIDATION best_val_acc=64.25 at_epoch=181/375 final_val_acc=63.65 (Model-J validation accuracy, evaluated every 25 epochs)
+[25.k_proj] pool P: 800 leaves, scale 0.90
+[25.k_proj] pool K: 2000 leaves, scale 0.89
+[25.k_proj] pool F: 400 leaves, scale 0.89
+[25.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 25.k_proj R400 {"n": 400, "test": 61.67, "val": 64.25, "ep": 181, "evalk": {"2": {"acc": 47.5, "pred_pos": 11.05, "oracle": 83.75}, "5": {"acc": 57.13, "pred_pos": 9.88, "oracle": 70.25}, "10": {"acc": 58.25, "pred_pos": 10.0, "oracle": 60.0}, "15": {"acc": 58.88, "pred_pos": 9.82, "oracle": 69.5}, "18": {"acc": 52.13, "pred_pos": 9.62, "oracle": 83.75}}, "evalk_mean": 54.78, "evfr": {"5": {"acc": 54.5, "pred_pos": 11.6, "oracle": 53.75}, "20": {"acc": 51.75, "pred_pos": 10.35, "oracle": 51.5}, "100": {"acc": 62.88, "pred_pos": 9.73, "oracle": 62.5}}}
+
+### exp84/scan_25.v_proj.log
+VALIDATION best_val_acc=89.05 at_epoch=343/375 final_val_acc=88.7 (Model-J validation accuracy, evaluated every 25 epochs)
+[25.v_proj] pool P: 800 leaves, scale 0.98
+[25.v_proj] pool K: 2000 leaves, scale 0.97
+[25.v_proj] pool F: 400 leaves, scale 0.97
+[25.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 25.v_proj R400 {"n": 400, "test": 86.3, "val": 89.05, "ep": 343, "evalk": {"2": {"acc": 57.25, "pred_pos": 9.45, "oracle": 88.0}, "5": {"acc": 73.37, "pred_pos": 8.77, "oracle": 86.0}, "10": {"acc": 85.0, "pred_pos": 10.15, "oracle": 84.5}, "15": {"acc": 82.25, "pred_pos": 11.85, "oracle": 92.75}, "18": {"acc": 66.5, "pred_pos": 11.6, "oracle": 94.5}}, "evalk_mean": 72.87, "evfr": {"5": {"acc": 56.88, "pred_pos": 9.82, "oracle": 56.0}, "20": {"acc": 60.25, "pred_pos": 10.0, "oracle": 58.75}, "100": {"acc": 84.5, "pred_pos": 10.15, "oracle": 84.75}}}
+
+### exp84/scan_26.k_proj.log
+VALIDATION best_val_acc=74.5 at_epoch=289/375 final_val_acc=74.25 (Model-J validation accuracy, evaluated every 25 epochs)
+[26.k_proj] pool P: 800 leaves, scale 0.92
+[26.k_proj] pool K: 2000 leaves, scale 0.93
+[26.k_proj] pool F: 400 leaves, scale 0.92
+[26.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 26.k_proj R400 {"n": 400, "test": 73.0, "val": 74.5, "ep": 271, "evalk": {"2": {"acc": 52.75, "pred_pos": 10.2, "oracle": 84.5}, "5": {"acc": 63.88, "pred_pos": 10.18, "oracle": 76.25}, "10": {"acc": 70.5, "pred_pos": 9.7, "oracle": 71.25}, "15": {"acc": 67.62, "pred_pos": 10.43, "oracle": 78.25}, "18": {"acc": 56.88, "pred_pos": 9.98, "oracle": 88.0}}, "evalk_mean": 62.33, "evfr": {"5": {"acc": 54.0, "pred_pos": 10.65, "oracle": 53.75}, "20": {"acc": 57.25, "pred_pos": 10.4, "oracle": 56.75}, "100": {"acc": 71.5, "pred_pos": 10.15, "oracle": 71.75}}}
+
+### exp84/scan_26.v_proj.log
+VALIDATION best_val_acc=90.9 at_epoch=91/375 final_val_acc=89.75 (Model-J validation accuracy, evaluated every 25 epochs)
+[26.v_proj] pool P: 800 leaves, scale 0.98
+[26.v_proj] pool K: 2000 leaves, scale 0.98
+[26.v_proj] pool F: 400 leaves, scale 0.98
+[26.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 26.v_proj R400 {"n": 400, "test": 88.75, "val": 90.9, "ep": 91, "evalk": {"2": {"acc": 59.62, "pred_pos": 8.82, "oracle": 89.25}, "5": {"acc": 72.0, "pred_pos": 8.65, "oracle": 84.25}, "10": {"acc": 88.25, "pred_pos": 10.25, "oracle": 88.25}, "15": {"acc": 82.25, "pred_pos": 11.7, "oracle": 94.75}, "18": {"acc": 64.25, "pred_pos": 11.05, "oracle": 94.25}}, "evalk_mean": 73.27, "evfr": {"5": {"acc": 51.38, "pred_pos": 9.12, "oracle": 51.5}, "20": {"acc": 64.38, "pred_pos": 9.68, "oracle": 65.25}, "100": {"acc": 89.0, "pred_pos": 9.8, "oracle": 88.5}}}
+
+### exp84/scan_27.k_proj.log
+VALIDATION best_val_acc=72.8 at_epoch=55/375 final_val_acc=72.4 (Model-J validation accuracy, evaluated every 25 epochs)
+[27.k_proj] pool P: 800 leaves, scale 0.93
+[27.k_proj] pool K: 400 leaves, scale 0.94
+[27.k_proj] pool F: 400 leaves, scale 0.92
+[27.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 27.k_proj R400 {"n": 400, "test": 68.75, "val": 72.8, "ep": 55, "evalk": {"2": {"acc": 54.75, "pred_pos": 9.55, "oracle": 85.0}, "5": {"acc": 60.87, "pred_pos": 9.77, "oracle": 74.25}, "10": {"acc": 67.87, "pred_pos": 10.27, "oracle": 68.0}, "15": {"acc": 65.13, "pred_pos": 10.23, "oracle": 76.75}, "18": {"acc": 56.38, "pred_pos": 10.07, "oracle": 87.0}}, "evalk_mean": 61.0, "evfr": {"5": {"acc": 51.25, "pred_pos": 9.15, "oracle": 51.0}, "20": {"acc": 53.5, "pred_pos": 9.95, "oracle": 52.25}, "100": {"acc": 71.13, "pred_pos": 10.32, "oracle": 71.5}}}
+
+### exp84/scan_27.v_proj.log
+VALIDATION best_val_acc=89.95 at_epoch=361/375 final_val_acc=89.75 (Model-J validation accuracy, evaluated every 25 epochs)
+[27.v_proj] pool P: 800 leaves, scale 0.98
+[27.v_proj] pool K: 400 leaves, scale 0.98
+[27.v_proj] pool F: 400 leaves, scale 0.97
+[27.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 27.v_proj R400 {"n": 400, "test": 88.9, "val": 89.95, "ep": 361, "evalk": {"2": {"acc": 54.25, "pred_pos": 10.35, "oracle": 87.75}, "5": {"acc": 73.87, "pred_pos": 8.77, "oracle": 85.0}, "10": {"acc": 86.87, "pred_pos": 10.32, "oracle": 87.5}, "15": {"acc": 82.13, "pred_pos": 11.68, "oracle": 93.75}, "18": {"acc": 67.5, "pred_pos": 11.6, "oracle": 96.0}}, "evalk_mean": 72.92, "evfr": {"5": {"acc": 55.5, "pred_pos": 10.75, "oracle": 54.75}, "20": {"acc": 62.5, "pred_pos": 10.15, "oracle": 61.75}, "100": {"acc": 86.87, "pred_pos": 10.27, "oracle": 87.75}}}
+
+### exp84/scan_3.k_proj.log
+VALIDATION best_val_acc=56.8 at_epoch=127/375 final_val_acc=56.0 (Model-J validation accuracy, evaluated every 25 epochs)
+[3.k_proj] pool P: 800 leaves, scale 0.86
+[3.k_proj] pool K: 1975 leaves, scale 0.86
+[3.k_proj] pool F: 400 leaves, scale 0.85
+[3.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 3.k_proj R400 {"n": 400, "test": 56.27, "val": 56.8, "ep": 127, "evalk": {"2": {"acc": 47.37, "pred_pos": 10.38, "oracle": 82.0}, "5": {"acc": 50.88, "pred_pos": 10.52, "oracle": 66.5}, "10": {"acc": 53.62, "pred_pos": 10.32, "oracle": 54.0}, "15": {"acc": 53.5, "pred_pos": 10.2, "oracle": 67.5}, "18": {"acc": 52.38, "pred_pos": 10.38, "oracle": 82.5}}, "evalk_mean": 51.55, "evfr": {"5": {"acc": 52.0, "pred_pos": 11.0, "oracle": 51.75}, "20": {"acc": 53.5, "pred_pos": 10.75, "oracle": 53.25}, "100": {"acc": 53.87, "pred_pos": 9.98, "oracle": 54.25}}}
+
+### exp84/scan_3.v_proj.log
+VALIDATION best_val_acc=64.4 at_epoch=361/375 final_val_acc=64.05 (Model-J validation accuracy, evaluated every 25 epochs)
+[3.v_proj] pool P: 800 leaves, scale 0.89
+[3.v_proj] pool K: 400 leaves, scale 0.89
+[3.v_proj] pool F: 400 leaves, scale 0.89
+[3.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 3.v_proj R400 {"n": 400, "test": 63.3, "val": 64.4, "ep": 361, "evalk": {"2": {"acc": 53.25, "pred_pos": 9.7, "oracle": 82.75}, "5": {"acc": 60.75, "pred_pos": 10.0, "oracle": 70.5}, "10": {"acc": 60.5, "pred_pos": 10.35, "oracle": 61.25}, "15": {"acc": 59.13, "pred_pos": 10.07, "oracle": 70.5}, "18": {"acc": 52.0, "pred_pos": 9.65, "oracle": 83.75}}, "evalk_mean": 57.13, "evfr": {"5": {"acc": 54.5, "pred_pos": 9.95, "oracle": 54.75}, "20": {"acc": 53.5, "pred_pos": 10.1, "oracle": 52.75}, "100": {"acc": 62.0, "pred_pos": 10.25, "oracle": 62.75}}}
+
+### exp84/scan_4.k_proj.log
+VALIDATION best_val_acc=58.9 at_epoch=325/375 final_val_acc=58.35 (Model-J validation accuracy, evaluated every 25 epochs)
+[4.k_proj] pool P: 800 leaves, scale 0.88
+[4.k_proj] pool K: 1975 leaves, scale 0.88
+[4.k_proj] pool F: 400 leaves, scale 0.88
+[4.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 4.k_proj R400 {"n": 400, "test": 56.2, "val": 58.9, "ep": 325, "evalk": {"2": {"acc": 51.0, "pred_pos": 9.9, "oracle": 83.0}, "5": {"acc": 57.63, "pred_pos": 10.07, "oracle": 67.0}, "10": {"acc": 55.25, "pred_pos": 10.1, "oracle": 55.0}, "15": {"acc": 52.13, "pred_pos": 10.27, "oracle": 62.25}, "18": {"acc": 51.0, "pred_pos": 10.0, "oracle": 82.25}}, "evalk_mean": 53.4, "evfr": {"5": {"acc": 53.5, "pred_pos": 9.75, "oracle": 54.0}, "20": {"acc": 53.25, "pred_pos": 10.05, "oracle": 53.25}, "100": {"acc": 58.13, "pred_pos": 10.02, "oracle": 57.0}}}
+
+### exp84/scan_4.v_proj.log
+VALIDATION best_val_acc=67.85 at_epoch=325/375 final_val_acc=67.65 (Model-J validation accuracy, evaluated every 25 epochs)
+[4.v_proj] pool P: 800 leaves, scale 0.89
+[4.v_proj] pool K: 1975 leaves, scale 0.89
+[4.v_proj] pool F: 400 leaves, scale 0.89
+[4.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 4.v_proj R400 {"n": 400, "test": 65.3, "val": 67.85, "ep": 325, "evalk": {"2": {"acc": 50.13, "pred_pos": 10.27, "oracle": 83.0}, "5": {"acc": 58.63, "pred_pos": 9.88, "oracle": 71.25}, "10": {"acc": 63.88, "pred_pos": 10.18, "oracle": 63.5}, "15": {"acc": 64.88, "pred_pos": 10.18, "oracle": 75.5}, "18": {"acc": 56.0, "pred_pos": 10.2, "oracle": 85.5}}, "evalk_mean": 58.7, "evfr": {"5": {"acc": 51.0, "pred_pos": 11.25, "oracle": 51.5}, "20": {"acc": 52.25, "pred_pos": 10.15, "oracle": 51.75}, "100": {"acc": 63.88, "pred_pos": 10.02, "oracle": 63.5}}}
+
+### exp84/scan_5.k_proj.log
+VALIDATION best_val_acc=59.05 at_epoch=73/375 final_val_acc=57.95 (Model-J validation accuracy, evaluated every 25 epochs)
+[5.k_proj] pool P: 800 leaves, scale 0.88
+[5.k_proj] pool K: 1975 leaves, scale 0.88
+[5.k_proj] pool F: 400 leaves, scale 0.87
+[5.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 5.k_proj R400 {"n": 400, "test": 56.4, "val": 59.05, "ep": 73, "evalk": {"2": {"acc": 48.88, "pred_pos": 10.68, "oracle": 83.25}, "5": {"acc": 50.5, "pred_pos": 10.7, "oracle": 65.5}, "10": {"acc": 55.87, "pred_pos": 10.82, "oracle": 55.75}, "15": {"acc": 58.38, "pred_pos": 11.02, "oracle": 66.0}, "18": {"acc": 57.25, "pred_pos": 11.15, "oracle": 82.5}}, "evalk_mean": 54.18, "evfr": {"5": {"acc": 55.75, "pred_pos": 10.55, "oracle": 54.5}, "20": {"acc": 52.88, "pred_pos": 10.88, "oracle": 53.25}, "100": {"acc": 55.5, "pred_pos": 10.55, "oracle": 56.0}}}
+
+### exp84/scan_5.v_proj.log
+VALIDATION best_val_acc=71.55 at_epoch=375/375 final_val_acc=71.55 (Model-J validation accuracy, evaluated every 25 epochs)
+[5.v_proj] pool P: 800 leaves, scale 0.90
+[5.v_proj] pool K: 1975 leaves, scale 0.90
+[5.v_proj] pool F: 400 leaves, scale 0.89
+[5.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 5.v_proj R400 {"n": 400, "test": 68.22, "val": 71.55, "ep": 375, "evalk": {"2": {"acc": 54.12, "pred_pos": 9.73, "oracle": 84.25}, "5": {"acc": 62.12, "pred_pos": 9.73, "oracle": 72.0}, "10": {"acc": 67.62, "pred_pos": 10.27, "oracle": 67.5}, "15": {"acc": 64.25, "pred_pos": 10.25, "oracle": 73.75}, "18": {"acc": 54.25, "pred_pos": 9.8, "oracle": 86.25}}, "evalk_mean": 60.47, "evfr": {"5": {"acc": 54.5, "pred_pos": 9.85, "oracle": 54.25}, "20": {"acc": 54.12, "pred_pos": 9.82, "oracle": 54.25}, "100": {"acc": 64.25, "pred_pos": 9.55, "oracle": 64.25}}}
+
+### exp84/scan_6.k_proj.log
+VALIDATION best_val_acc=62.55 at_epoch=217/375 final_val_acc=62.15 (Model-J validation accuracy, evaluated every 25 epochs)
+[6.k_proj] pool P: 800 leaves, scale 0.88
+[6.k_proj] pool K: 1975 leaves, scale 0.89
+[6.k_proj] pool F: 400 leaves, scale 0.88
+[6.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 6.k_proj R400 {"n": 400, "test": 58.8, "val": 62.55, "ep": 145, "evalk": {"2": {"acc": 53.25, "pred_pos": 9.1, "oracle": 82.0}, "5": {"acc": 56.88, "pred_pos": 9.73, "oracle": 68.75}, "10": {"acc": 59.62, "pred_pos": 9.73, "oracle": 59.75}, "15": {"acc": 58.0, "pred_pos": 10.0, "oracle": 68.5}, "18": {"acc": 54.0, "pred_pos": 10.15, "oracle": 85.25}}, "evalk_mean": 56.35, "evfr": {"5": {"acc": 50.63, "pred_pos": 8.57, "oracle": 49.75}, "20": {"acc": 55.12, "pred_pos": 9.12, "oracle": 55.75}, "100": {"acc": 59.75, "pred_pos": 10.25, "oracle": 59.75}}}
+
+### exp84/scan_6.v_proj.log
+VALIDATION best_val_acc=73.25 at_epoch=289/375 final_val_acc=73.1 (Model-J validation accuracy, evaluated every 25 epochs)
+[6.v_proj] pool P: 800 leaves, scale 0.92
+[6.v_proj] pool K: 1975 leaves, scale 0.92
+[6.v_proj] pool F: 400 leaves, scale 0.92
+[6.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 6.v_proj R400 {"n": 400, "test": 71.1, "val": 73.25, "ep": 289, "evalk": {"2": {"acc": 52.88, "pred_pos": 10.12, "oracle": 86.0}, "5": {"acc": 63.38, "pred_pos": 9.73, "oracle": 75.0}, "10": {"acc": 73.5, "pred_pos": 9.95, "oracle": 72.25}, "15": {"acc": 65.87, "pred_pos": 10.23, "oracle": 75.75}, "18": {"acc": 54.0, "pred_pos": 9.5, "oracle": 86.5}}, "evalk_mean": 61.93, "evfr": {"5": {"acc": 56.38, "pred_pos": 10.38, "oracle": 56.25}, "20": {"acc": 58.0, "pred_pos": 10.0, "oracle": 56.5}, "100": {"acc": 64.63, "pred_pos": 10.18, "oracle": 65.0}}}
+
+### exp84/scan_7.k_proj.log
+VALIDATION best_val_acc=58.25 at_epoch=37/375 final_val_acc=57.55 (Model-J validation accuracy, evaluated every 25 epochs)
+[7.k_proj] pool P: 800 leaves, scale 0.86
+[7.k_proj] pool K: 400 leaves, scale 0.86
+[7.k_proj] pool F: 400 leaves, scale 0.85
+[7.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 7.k_proj R400 {"n": 400, "test": 57.75, "val": 58.25, "ep": 37, "evalk": {"2": {"acc": 47.5, "pred_pos": 11.15, "oracle": 82.5}, "5": {"acc": 50.25, "pred_pos": 11.15, "oracle": 66.75}, "10": {"acc": 58.0, "pred_pos": 11.5, "oracle": 58.75}, "15": {"acc": 59.25, "pred_pos": 11.35, "oracle": 67.0}, "18": {"acc": 57.75, "pred_pos": 11.45, "oracle": 83.75}}, "evalk_mean": 54.55, "evfr": {"5": {"acc": 51.13, "pred_pos": 11.18, "oracle": 50.0}, "20": {"acc": 50.63, "pred_pos": 11.12, "oracle": 51.25}, "100": {"acc": 52.5, "pred_pos": 11.35, "oracle": 53.25}}}
+
+### exp84/scan_7.v_proj.log
+VALIDATION best_val_acc=77.05 at_epoch=343/375 final_val_acc=76.9 (Model-J validation accuracy, evaluated every 25 epochs)
+[7.v_proj] pool P: 800 leaves, scale 0.91
+[7.v_proj] pool K: 400 leaves, scale 0.91
+[7.v_proj] pool F: 400 leaves, scale 0.91
+[7.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 7.v_proj R400 {"n": 400, "test": 74.8, "val": 77.05, "ep": 343, "evalk": {"2": {"acc": 50.88, "pred_pos": 10.62, "oracle": 85.5}, "5": {"acc": 65.38, "pred_pos": 9.52, "oracle": 73.75}, "10": {"acc": 72.62, "pred_pos": 9.98, "oracle": 74.0}, "15": {"acc": 67.62, "pred_pos": 10.27, "oracle": 80.0}, "18": {"acc": 58.88, "pred_pos": 10.38, "oracle": 89.0}}, "evalk_mean": 63.08, "evfr": {"5": {"acc": 52.75, "pred_pos": 11.5, "oracle": 54.75}, "20": {"acc": 58.5, "pred_pos": 10.35, "oracle": 57.25}, "100": {"acc": 73.5, "pred_pos": 10.45, "oracle": 73.5}}}
+
+### exp84/scan_8.k_proj.log
+VALIDATION best_val_acc=61.35 at_epoch=289/375 final_val_acc=61.3 (Model-J validation accuracy, evaluated every 25 epochs)
+[8.k_proj] pool P: 800 leaves, scale 0.87
+[8.k_proj] pool K: 1975 leaves, scale 0.87
+[8.k_proj] pool F: 400 leaves, scale 0.86
+[8.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 8.k_proj R400 {"n": 400, "test": 58.95, "val": 61.35, "ep": 289, "evalk": {"2": {"acc": 50.75, "pred_pos": 10.55, "oracle": 83.25}, "5": {"acc": 57.5, "pred_pos": 10.05, "oracle": 68.25}, "10": {"acc": 57.5, "pred_pos": 9.9, "oracle": 58.75}, "15": {"acc": 53.25, "pred_pos": 9.7, "oracle": 65.25}, "18": {"acc": 52.5, "pred_pos": 10.0, "oracle": 83.0}}, "evalk_mean": 54.3, "evfr": {"5": {"acc": 52.38, "pred_pos": 11.07, "oracle": 53.5}, "20": {"acc": 52.63, "pred_pos": 10.32, "oracle": 53.0}, "100": {"acc": 57.38, "pred_pos": 10.18, "oracle": 58.0}}}
+
+### exp84/scan_8.v_proj.log
+VALIDATION best_val_acc=71.9 at_epoch=91/375 final_val_acc=69.15 (Model-J validation accuracy, evaluated every 25 epochs)
+[8.v_proj] pool P: 800 leaves, scale 0.90
+[8.v_proj] pool K: 1975 leaves, scale 0.90
+[8.v_proj] pool F: 400 leaves, scale 0.90
+[8.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 8.v_proj R400 {"n": 400, "test": 67.65, "val": 71.9, "ep": 91, "evalk": {"2": {"acc": 54.12, "pred_pos": 9.57, "oracle": 83.5}, "5": {"acc": 61.87, "pred_pos": 9.57, "oracle": 72.75}, "10": {"acc": 70.13, "pred_pos": 10.07, "oracle": 70.0}, "15": {"acc": 64.63, "pred_pos": 10.07, "oracle": 77.0}, "18": {"acc": 56.5, "pred_pos": 10.05, "oracle": 87.25}}, "evalk_mean": 61.45, "evfr": {"5": {"acc": 54.37, "pred_pos": 9.77, "oracle": 53.5}, "20": {"acc": 56.88, "pred_pos": 9.77, "oracle": 57.5}, "100": {"acc": 66.37, "pred_pos": 10.52, "oracle": 66.0}}}
+
+### exp84/scan_9.k_proj.log
+VALIDATION best_val_acc=57.15 at_epoch=253/375 final_val_acc=56.45 (Model-J validation accuracy, evaluated every 25 epochs)
+[9.k_proj] pool P: 800 leaves, scale 0.87
+[9.k_proj] pool K: 1975 leaves, scale 0.87
+[9.k_proj] pool F: 400 leaves, scale 0.86
+[9.k_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 9.k_proj R400 {"n": 400, "test": 57.9, "val": 57.15, "ep": 235, "evalk": {"2": {"acc": 47.25, "pred_pos": 10.3, "oracle": 82.25}, "5": {"acc": 52.63, "pred_pos": 10.07, "oracle": 64.75}, "10": {"acc": 54.12, "pred_pos": 10.12, "oracle": 54.0}, "15": {"acc": 54.62, "pred_pos": 9.88, "oracle": 68.25}, "18": {"acc": 51.88, "pred_pos": 10.02, "oracle": 82.25}}, "evalk_mean": 52.1, "evfr": {"5": {"acc": 53.37, "pred_pos": 10.27, "oracle": 54.25}, "20": {"acc": 52.38, "pred_pos": 10.23, "oracle": 51.75}, "100": {"acc": 54.37, "pred_pos": 9.88, "oracle": 54.25}}}
+
+### exp84/scan_9.v_proj.log
+VALIDATION best_val_acc=68.1 at_epoch=19/375 final_val_acc=66.65 (Model-J validation accuracy, evaluated every 25 epochs)
+[9.v_proj] pool P: 800 leaves, scale 0.90
+[9.v_proj] pool K: 1975 leaves, scale 0.90
+[9.v_proj] pool F: 400 leaves, scale 0.90
+[9.v_proj] real 700 (train 400 val 100 test 200) evalk 200 evfr 120
+RESULT 9.v_proj R400 {"n": 400, "test": 65.38, "val": 68.1, "ep": 19, "evalk": {"2": {"acc": 54.0, "pred_pos": 10.0, "oracle": 84.25}, "5": {"acc": 58.75, "pred_pos": 9.85, "oracle": 70.5}, "10": {"acc": 61.0, "pred_pos": 10.2, "oracle": 61.5}, "15": {"acc": 60.37, "pred_pos": 10.23, "oracle": 71.25}, "18": {"acc": 57.63, "pred_pos": 10.88, "oracle": 84.5}}, "evalk_mean": 58.35, "evfr": {"5": {"acc": 45.63, "pred_pos": 10.27, "oracle": 45.25}, "20": {"acc": 52.63, "pred_pos": 10.12, "oracle": 52.25}, "100": {"acc": 67.0, "pred_pos": 10.6, "oracle": 65.75}}}
+
+### exp84/status.log
+RESULT 0.k_proj R400 {"n": 400, "test": 62.8, "val": 62.3, "ep": 235, "evalk": {"2": {"acc": 53.5, "pred_pos": 9.9, "ora
+RESULT 0.v_proj R400 {"n": 400, "test": 60.58, "val": 61.85, "ep": 37, "evalk": {"2": {"acc": 54.0, "pred_pos": 9.5, "or
+RESULT 1.k_proj R400 {"n": 400, "test": 55.65, "val": 58.75, "ep": 235, "evalk": {"2": {"acc": 60.87, "pred_pos": 8.18, 
+RESULT 1.v_proj R400 {"n": 400, "test": 60.55, "val": 63.15, "ep": 361, "evalk": {"2": {"acc": 53.37, "pred_pos": 9.77, 
+RESULT 10.k_proj R400 {"n": 400, "test": 59.33, "val": 61.3, "ep": 91, "evalk": {"2": {"acc": 51.13, "pred_pos": 10.07, 
+RESULT 10.v_proj R400 {"n": 400, "test": 68.85, "val": 71.0, "ep": 361, "evalk": {"2": {"acc": 51.5, "pred_pos": 10.4, "
+RESULT 11.k_proj R400 {"n": 400, "test": 56.98, "val": 57.4, "ep": 307, "evalk": {"2": {"acc": 49.5, "pred_pos": 10.05, 
+RESULT 11.v_proj R400 {"n": 400, "test": 72.22, "val": 75.8, "ep": 199, "evalk": {"2": {"acc": 51.25, "pred_pos": 10.45,
+RESULT 12.k_proj R400 {"n": 400, "test": 57.3, "val": 58.75, "ep": 145, "evalk": {"2": {"acc": 53.12, "pred_pos": 9.62, 
+RESULT 12.v_proj R400 {"n": 400, "test": 74.12, "val": 77.2, "ep": 361, "evalk": {"2": {"acc": 52.38, "pred_pos": 10.48,
+RESULT 13.k_proj R400 {"n": 400, "test": 58.73, "val": 60.45, "ep": 181, "evalk": {"2": {"acc": 49.38, "pred_pos": 10.18
+RESULT 13.v_proj R400 {"n": 400, "test": 78.7, "val": 81.65, "ep": 361, "evalk": {"2": {"acc": 54.12, "pred_pos": 9.93, 
+RESULT 14.k_proj R400 {"n": 400, "test": 56.8, "val": 58.3, "ep": 253, "evalk": {"2": {"acc": 48.75, "pred_pos": 10.4, "
+RESULT 14.v_proj R400 {"n": 400, "test": 71.65, "val": 74.5, "ep": 375, "evalk": {"2": {"acc": 53.25, "pred_pos": 10.0, 
+RESULT 15.k_proj R400 {"n": 400, "test": 58.23, "val": 59.2, "ep": 109, "evalk": {"2": {"acc": 47.5, "pred_pos": 10.4, "
+RESULT 15.v_proj R400 {"n": 400, "test": 73.3, "val": 74.65, "ep": 361, "evalk": {"2": {"acc": 52.63, "pred_pos": 10.12,
+RESULT 16.k_proj R400 {"n": 400, "test": 58.08, "val": 59.8, "ep": 55, "evalk": {"2": {"acc": 44.87, "pred_pos": 11.32, 
+RESULT 16.v_proj R400 {"n": 400, "test": 73.5, "val": 78.05, "ep": 289, "evalk": {"2": {"acc": 53.62, "pred_pos": 9.73, 
+RESULT 17.k_proj R400 {"n": 400, "test": 60.85, "val": 60.45, "ep": 199, "evalk": {"2": {"acc": 52.0, "pred_pos": 10.05,
+RESULT 17.v_proj R400 {"n": 400, "test": 73.75, "val": 75.55, "ep": 343, "evalk": {"2": {"acc": 52.63, "pred_pos": 10.12
+RESULT 18.k_proj R400 {"n": 400, "test": 67.92, "val": 70.15, "ep": 325, "evalk": {"2": {"acc": 51.88, "pred_pos": 10.07
+RESULT 18.v_proj R400 {"n": 400, "test": 81.58, "val": 84.45, "ep": 325, "evalk": {"2": {"acc": 53.5, "pred_pos": 9.75, 
+RESULT 19.k_proj R400 {"n": 400, "test": 64.62, "val": 65.15, "ep": 181, "evalk": {"2": {"acc": 51.75, "pred_pos": 10.1,
+RESULT 19.v_proj R400 {"n": 400, "test": 85.5, "val": 87.8, "ep": 343, "evalk": {"2": {"acc": 56.38, "pred_pos": 9.52, "
+RESULT 2.k_proj R400 {"n": 400, "test": 55.95, "val": 55.9, "ep": 289, "evalk": {"2": {"acc": 53.62, "pred_pos": 9.48, "
+RESULT 2.v_proj R400 {"n": 400, "test": 59.17, "val": 62.9, "ep": 163, "evalk": {"2": {"acc": 51.75, "pred_pos": 9.8, "o
+RESULT 20.k_proj R400 {"n": 400, "test": 64.53, "val": 67.55, "ep": 19, "evalk": {"2": {"acc": 51.38, "pred_pos": 10.38,
+RESULT 20.v_proj R400 {"n": 400, "test": 80.38, "val": 82.5, "ep": 325, "evalk": {"2": {"acc": 53.37, "pred_pos": 10.12,
+RESULT 21.k_proj R400 {"n": 400, "test": 65.97, "val": 68.15, "ep": 375, "evalk": {"2": {"acc": 53.75, "pred_pos": 9.65,
+RESULT 21.v_proj R400 {"n": 400, "test": 86.05, "val": 89.85, "ep": 217, "evalk": {"2": {"acc": 61.12, "pred_pos": 8.62,
+RESULT 22.k_proj R400 {"n": 400, "test": 64.55, "val": 65.0, "ep": 361, "evalk": {"2": {"acc": 48.88, "pred_pos": 10.88,
+RESULT 22.v_proj R400 {"n": 400, "test": 93.17, "val": 94.65, "ep": 253, "evalk": {"2": {"acc": 55.25, "pred_pos": 10.1,
+RESULT 23.k_proj R400 {"n": 400, "test": 73.05, "val": 73.75, "ep": 361, "evalk": {"2": {"acc": 52.0, "pred_pos": 10.25,
+RESULT 23.v_proj R400 {"n": 400, "test": 89.25, "val": 90.5, "ep": 343, "evalk": {"2": {"acc": 57.25, "pred_pos": 9.25, 
+RESULT 24.k_proj R400 {"n": 400, "test": 73.08, "val": 73.15, "ep": 343, "evalk": {"2": {"acc": 54.87, "pred_pos": 9.98,
+RESULT 24.v_proj R400 {"n": 400, "test": 87.62, "val": 89.35, "ep": 361, "evalk": {"2": {"acc": 55.25, "pred_pos": 9.8, 
+RESULT 25.k_proj R400 {"n": 400, "test": 61.67, "val": 64.25, "ep": 181, "evalk": {"2": {"acc": 47.5, "pred_pos": 11.05,
+RESULT 25.v_proj R400 {"n": 400, "test": 86.3, "val": 89.05, "ep": 343, "evalk": {"2": {"acc": 57.25, "pred_pos": 9.45, 
+RESULT 26.k_proj R400 {"n": 400, "test": 73.0, "val": 74.5, "ep": 271, "evalk": {"2": {"acc": 52.75, "pred_pos": 10.2, "
+RESULT 26.v_proj R400 {"n": 400, "test": 88.75, "val": 90.9, "ep": 91, "evalk": {"2": {"acc": 59.62, "pred_pos": 8.82, "
+RESULT 27.k_proj R400 {"n": 400, "test": 68.75, "val": 72.8, "ep": 55, "evalk": {"2": {"acc": 54.75, "pred_pos": 9.55, "
+RESULT 27.v_proj R400 {"n": 400, "test": 88.9, "val": 89.95, "ep": 361, "evalk": {"2": {"acc": 54.25, "pred_pos": 10.35,
+RESULT 3.k_proj R400 {"n": 400, "test": 56.27, "val": 56.8, "ep": 127, "evalk": {"2": {"acc": 47.37, "pred_pos": 10.38, 
+RESULT 3.v_proj R400 {"n": 400, "test": 63.3, "val": 64.4, "ep": 361, "evalk": {"2": {"acc": 53.25, "pred_pos": 9.7, "or
+RESULT 4.k_proj R400 {"n": 400, "test": 56.2, "val": 58.9, "ep": 325, "evalk": {"2": {"acc": 51.0, "pred_pos": 9.9, "ora
+RESULT 4.v_proj R400 {"n": 400, "test": 65.3, "val": 67.85, "ep": 325, "evalk": {"2": {"acc": 50.13, "pred_pos": 10.27, 
+RESULT 5.k_proj R400 {"n": 400, "test": 56.4, "val": 59.05, "ep": 73, "evalk": {"2": {"acc": 48.88, "pred_pos": 10.68, "
+RESULT 5.v_proj R400 {"n": 400, "test": 68.22, "val": 71.55, "ep": 375, "evalk": {"2": {"acc": 54.12, "pred_pos": 9.73, 
+RESULT 6.k_proj R400 {"n": 400, "test": 58.8, "val": 62.55, "ep": 145, "evalk": {"2": {"acc": 53.25, "pred_pos": 9.1, "o
+RESULT 6.v_proj R400 {"n": 400, "test": 71.1, "val": 73.25, "ep": 289, "evalk": {"2": {"acc": 52.88, "pred_pos": 10.12, 
+RESULT 7.k_proj R400 {"n": 400, "test": 57.75, "val": 58.25, "ep": 37, "evalk": {"2": {"acc": 47.5, "pred_pos": 11.15, "
+RESULT 7.v_proj R400 {"n": 400, "test": 74.8, "val": 77.05, "ep": 343, "evalk": {"2": {"acc": 50.88, "pred_pos": 10.62, 
+RESULT 8.k_proj R400 {"n": 400, "test": 58.95, "val": 61.35, "ep": 289, "evalk": {"2": {"acc": 50.75, "pred_pos": 10.55,
+RESULT 8.v_proj R400 {"n": 400, "test": 67.65, "val": 71.9, "ep": 91, "evalk": {"2": {"acc": 54.12, "pred_pos": 9.57, "o
+RESULT 9.k_proj R400 {"n": 400, "test": 57.9, "val": 57.15, "ep": 235, "evalk": {"2": {"acc": 47.25, "pred_pos": 10.3, "
+RESULT 9.v_proj R400 {"n": 400, "test": 65.38, "val": 68.1, "ep": 19, "evalk": {"2": {"acc": 54.0, "pred_pos": 10.0, "or

@@ -1,0 +1,115 @@
+# exp74: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp74/build.log
+combined MAE_skA 1600
+combined MAE_skB 2400
+combined DINO_skA 2400
+combined DINO_skB 3200
+combined ResNet_skA 1200
+combined ResNet_skB 1600
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 800, "scale": 3.2052207367812997, "real_norm": 3.1419453401993076, "proxy_norm": 0.9802586461968502}
+    R = torch.stack([ds[i][0] for i in idx]).double().to(dev).flatten(1) - Wpre.flatten()
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 10.95 GiB. GPU 1 has a total capacity of 79.25 GiB of which 858.81 MiB is free. Process 4093336 has 35.18 GiB memory in use. Including non-PyTorch memory, this process has 11.37 GiB memory in use. Process 4097021 has 25.17 GiB memory in use. Process 4097168 has 6.65 GiB memory in use. Of the allocated memory 10.97 GiB is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 1600, "scale": 3.2024010447536737, "real_norm": 3.1419453401993076, "proxy_norm": 0.9811217571723543}
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 2400, "scale": 4.118620742612104, "real_norm": 3.1419453401993076, "proxy_norm": 0.7628634770111483}
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 3200, "scale": 3.8426821617417657, "real_norm": 3.1419453401993076, "proxy_norm": 0.8176438247953257}
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 800, "scale": 4.227444815274901, "real_norm": 4.0037673153490845, "proxy_norm": 0.9470891969736401}
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 1200, "scale": 1.2452708560752919, "real_norm": 11.406810524248737, "proxy_norm": 9.16010397946634}
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 1600, "scale": 4.227306251633662, "real_norm": 4.0037673153490845, "proxy_norm": 0.94712024088669}
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 1600, "scale": 6.128263573488087, "real_norm": 4.0037673153490845, "proxy_norm": 0.6533281846215075}
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 2400, "scale": 5.329337632029977, "real_norm": 4.0037673153490845, "proxy_norm": 0.7512692180142517}
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 1200, "scale": 1.408640577208936, "real_norm": 11.406810524248737, "proxy_norm": 8.097743816843654}
+    P = torch.stack([r["disp"][STEP].double().reshape(-1) for r in recs]).to(dev); Y = torch.stack([r["label"] for r in recs])
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 25.00 GiB. GPU 1 has a total capacity of 79.25 GiB of which 11.46 GiB is free. Process 4162206 has 19.29 GiB memory in use. Process 4163410 has 19.02 GiB memory in use. Including non-PyTorch memory, this process has 11.45 GiB memory in use. Process 4163830 has 18.00 GiB memory in use. Of the allocated memory 10.97 GiB is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+### exp74/build_fix.log
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 800, "scale": 1.2439389602397029, "real_norm": 11.406810524246767, "proxy_norm": 9.169911779311674}
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 1600, "scale": 1.3647073173002844, "real_norm": 11.406810524246767, "proxy_norm": 8.358429957576655}
+
+### exp74/eval_DINO.log
+RESULT realall+proxy800_DINO_pkmixL_s300 {"modelj_test": 83.33830845771145, "n_train": 1500, "n_eval": 200, "k10": {"acc": 98.92500042915344, "pred_pos": 9.524999618530273, "oracle_k_acc": 98.94999861717224}, "k30": {"acc": 96.27500176429749, "pred_pos": 31.475000381469727, "oracle_k_acc": 96.8500018119812}, "k50": {"acc": 92.04999804496765, "pred_pos": 55.70000076293945, "oracle_k_acc": 95.09999752044678}, "k70": {"acc": 90.52500128746033, "pred_pos": 78.9749984741211, "oracle_k_acc": 95.3000009059906}, "k90": {"acc": 94.0999984741211, "pred_pos": 95.75, "oracle_k_acc": 96.14999890327454}}
+RESULT realall+proxy1600_DINO_pkmixL_s300 {"modelj_test": 85.5223880597015, "n_train": 2300, "n_eval": 200, "k10": {"acc": 99.40000176429749, "pred_pos": 9.699999809265137, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 98.1000006198883, "pred_pos": 30.649999618530273, "oracle_k_acc": 98.4000027179718}, "k50": {"acc": 95.49999833106995, "pred_pos": 53.900001525878906, "oracle_k_acc": 97.85000085830688}, "k70": {"acc": 92.67500042915344, "pred_pos": 77.07499694824219, "oracle_k_acc": 97.50000238418579}, "k90": {"acc": 94.9999988079071, "pred_pos": 94.9000015258789, "oracle_k_acc": 98.15000295639038}}
+RESULT realall+proxy2400_DINO_skA {"modelj_test": 86.06965174129353, "n_train": 3100, "n_eval": 200, "k10": {"acc": 99.22500252723694, "pred_pos": 10.225000381469727, "oracle_k_acc": 99.55000281333923}, "k30": {"acc": 98.19999933242798, "pred_pos": 29.549999237060547, "oracle_k_acc": 98.19999933242798}, "k50": {"acc": 96.875, "pred_pos": 48.875, "oracle_k_acc": 97.25000262260437}, "k70": {"acc": 96.42500281333923, "pred_pos": 68.2249984741211, "oracle_k_acc": 97.29999899864197}, "k90": {"acc": 96.07499837875366, "pred_pos": 87.7249984741211, "oracle_k_acc": 97.50000238418579}}
+RESULT realall+proxy3200_DINO_skB {"modelj_test": 86.71641791044776, "n_train": 3900, "n_eval": 200, "k10": {"acc": 99.59999918937683, "pred_pos": 9.949999809265137, "oracle_k_acc": 99.84999895095825}, "k30": {"acc": 99.02499914169312, "pred_pos": 29.125, "oracle_k_acc": 99.59999918937683}, "k50": {"acc": 97.85000085830688, "pred_pos": 48.599998474121094, "oracle_k_acc": 98.4000027179718}, "k70": {"acc": 96.8999981880188, "pred_pos": 68.4000015258789, "oracle_k_acc": 97.79999852180481}, "k90": {"acc": 97.50000238418579, "pred_pos": 89.4000015258789, "oracle_k_acc": 98.1000006198883}}
+
+### exp74/eval_MAE.log
+RESULT realall+proxy800_MAE_plkmix_s300 {"modelj_test": 86.375, "n_train": 1499, "n_eval": 200, "k10": {"acc": 97.1750020980835, "pred_pos": 11.074999809265137, "oracle_k_acc": 98.00000190734863}, "k30": {"acc": 90.2999997138977, "pred_pos": 32.54999923706055, "oracle_k_acc": 91.8500006198883}, "k50": {"acc": 83.1250011920929, "pred_pos": 53.375, "oracle_k_acc": 84.20000076293945}, "k70": {"acc": 79.7249972820282, "pred_pos": 73.2750015258789, "oracle_k_acc": 80.0499975681305}, "k90": {"acc": 84.50000286102295, "pred_pos": 84.1500015258789, "oracle_k_acc": 88.49999904632568}}
+RESULT realall+proxy1600_MAE_plkmix_s300 {"modelj_test": 87.205, "n_train": 2299, "n_eval": 200, "k10": {"acc": 98.1249988079071, "pred_pos": 11.225000381469727, "oracle_k_acc": 99.09999966621399}, "k30": {"acc": 94.57499980926514, "pred_pos": 31.375, "oracle_k_acc": 95.6499993801117}, "k50": {"acc": 89.32499885559082, "pred_pos": 52.224998474121094, "oracle_k_acc": 90.6000018119812}, "k70": {"acc": 85.29999852180481, "pred_pos": 72.80000305175781, "oracle_k_acc": 85.69999933242798}, "k90": {"acc": 87.1500015258789, "pred_pos": 86.19999694824219, "oracle_k_acc": 89.70000147819519}}
+RESULT realall+proxy1600_MAE_skA {"modelj_test": 87.025, "n_train": 2299, "n_eval": 200, "k10": {"acc": 90.82499742507935, "pred_pos": 18.875, "oracle_k_acc": 98.60000014305115}, "k30": {"acc": 91.52500033378601, "pred_pos": 35.525001525878906, "oracle_k_acc": 94.9500024318695}, "k50": {"acc": 88.09999823570251, "pred_pos": 52.95000076293945, "oracle_k_acc": 88.80000114440918}, "k70": {"acc": 84.375, "pred_pos": 68.9749984741211, "oracle_k_acc": 84.64999794960022}, "k90": {"acc": 82.87500143051147, "pred_pos": 79.7249984741211, "oracle_k_acc": 89.30000066757202}}
+RESULT realall+proxy2400_MAE_skB {"modelj_test": 88.255, "n_train": 3099, "n_eval": 200, "k10": {"acc": 95.92499732971191, "pred_pos": 13.625, "oracle_k_acc": 99.19999837875366}, "k30": {"acc": 95.02500295639038, "pred_pos": 31.975000381469727, "oracle_k_acc": 96.24999761581421}, "k50": {"acc": 90.72499871253967, "pred_pos": 52.125, "oracle_k_acc": 91.79999828338623}, "k70": {"acc": 86.42500042915344, "pred_pos": 70.875, "oracle_k_acc": 87.09999918937683}, "k90": {"acc": 87.07500100135803, "pred_pos": 85.2750015258789, "oracle_k_acc": 90.14999866485596}}
+
+### exp74/eval_ResNet.log
+    st = torch.load(SD / f"state_{TREE}_{cond}{SFX}.pt", weights_only=False)
+    with _open_file_like(f, "rb") as opened_file:
+    return _open_file(name_or_buffer, mode)
+    super().__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '$RP_WORK/results/exp44/state_ResNet_realall+proxy800_ResNet_lfkmix_s350.pt'
+
+### exp74/eval_ResNet_fix.log
+RESULT realall+proxy800_ResNet_lfkmix_s350 {"modelj_test": 98.72, "n_train": 1501, "n_eval": 200, "k10": {"acc": 97.2249984741211, "pred_pos": 12.774999618530273, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 99.00000095367432, "pred_pos": 30.799999237060547, "oracle_k_acc": 99.6999979019165}, "k50": {"acc": 99.04999732971191, "pred_pos": 50.29999923706055, "oracle_k_acc": 99.29999709129333}, "k70": {"acc": 98.82500171661377, "pred_pos": 69.9749984741211, "oracle_k_acc": 99.04999732971191}, "k90": {"acc": 99.25000071525574, "pred_pos": 89.9000015258789, "oracle_k_acc": 99.44999814033508}}
+RESULT realall+proxy1200_ResNet_lfkmix_s350 {"modelj_test": 98.955, "n_train": 1901, "n_eval": 200, "k10": {"acc": 97.75000214576721, "pred_pos": 12.25, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.42499995231628, "pred_pos": 30.375, "oracle_k_acc": 99.84999895095825}, "k50": {"acc": 99.22500252723694, "pred_pos": 50.125, "oracle_k_acc": 99.75000023841858}, "k70": {"acc": 99.00000095367432, "pred_pos": 69.94999694824219, "oracle_k_acc": 99.29999709129333}, "k90": {"acc": 99.44999814033508, "pred_pos": 90.0, "oracle_k_acc": 99.59999918937683}}
+RESULT realall+proxy1200_ResNet_skA {"modelj_test": 98.88, "n_train": 1901, "n_eval": 200, "k10": {"acc": 98.4000027179718, "pred_pos": 11.600000381469727, "oracle_k_acc": 99.84999895095825}, "k30": {"acc": 99.59999918937683, "pred_pos": 30.049999237060547, "oracle_k_acc": 99.80000257492065}, "k50": {"acc": 99.04999732971191, "pred_pos": 49.54999923706055, "oracle_k_acc": 99.6500015258789}, "k70": {"acc": 98.54999780654907, "pred_pos": 69.44999694824219, "oracle_k_acc": 99.00000095367432}, "k90": {"acc": 99.02499914169312, "pred_pos": 89.4749984741211, "oracle_k_acc": 99.55000281333923}}
+RESULT realall+proxy1600_ResNet_skB {"modelj_test": 99.165, "n_train": 2301, "n_eval": 200, "k10": {"acc": 99.40000176429749, "pred_pos": 10.600000381469727, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.75000023841858, "pred_pos": 30.0, "oracle_k_acc": 99.84999895095825}, "k50": {"acc": 99.42499995231628, "pred_pos": 49.67499923706055, "oracle_k_acc": 99.80000257492065}, "k70": {"acc": 99.12499785423279, "pred_pos": 69.4749984741211, "oracle_k_acc": 99.44999814033508}, "k90": {"acc": 99.52499866485596, "pred_pos": 89.875, "oracle_k_acc": 99.6999979019165}}
+
+### exp74/status.log
+DINO evalk RESULT realall+proxy800_DINO_pkmixL_s300 {"modelj_test": 83.33830845771145, "n_train": 1500, "n_eval": 200, "k10": {"acc": 98.92500042915344, "pred_pos": 9.524999618530273, "oracle_k_acc": 98.94999861717224}, "k30": {"acc": 96.27500176429749, "pred_pos": 31.475000381469727, "oracle_k_acc": 96.8500018119812}, "k50": {"acc": 92.04999804496765, "pred_pos": 55.70000076293945, "oracle_k_acc": 95.09999752044678}, "k70": {"acc": 90.52500128746033, "pred_pos": 78.9749984741211, "oracle_k_acc": 95.3000009059906}, "k90": {"acc": 94.0999984741211, "pred_pos": 95.75, "oracle_k_acc": 96.14999890327454}}
+DINO evalk RESULT realall+proxy1600_DINO_pkmixL_s300 {"modelj_test": 85.5223880597015, "n_train": 2300, "n_eval": 200, "k10": {"acc": 99.40000176429749, "pred_pos": 9.699999809265137, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 98.1000006198883, "pred_pos": 30.649999618530273, "oracle_k_acc": 98.4000027179718}, "k50": {"acc": 95.49999833106995, "pred_pos": 53.900001525878906, "oracle_k_acc": 97.85000085830688}, "k70": {"acc": 92.67500042915344, "pred_pos": 77.07499694824219, "oracle_k_acc": 97.50000238418579}, "k90": {"acc": 94.9999988079071, "pred_pos": 94.9000015258789, "oracle_k_acc": 98.15000295639038}}
+DINO evalk RESULT realall+proxy2400_DINO_skA {"modelj_test": 86.06965174129353, "n_train": 3100, "n_eval": 200, "k10": {"acc": 99.22500252723694, "pred_pos": 10.225000381469727, "oracle_k_acc": 99.55000281333923}, "k30": {"acc": 98.19999933242798, "pred_pos": 29.549999237060547, "oracle_k_acc": 98.19999933242798}, "k50": {"acc": 96.875, "pred_pos": 48.875, "oracle_k_acc": 97.25000262260437}, "k70": {"acc": 96.42500281333923, "pred_pos": 68.2249984741211, "oracle_k_acc": 97.29999899864197}, "k90": {"acc": 96.07499837875366, "pred_pos": 87.7249984741211, "oracle_k_acc": 97.50000238418579}}
+DINO evalk RESULT realall+proxy3200_DINO_skB {"modelj_test": 86.71641791044776, "n_train": 3900, "n_eval": 200, "k10": {"acc": 99.59999918937683, "pred_pos": 9.949999809265137, "oracle_k_acc": 99.84999895095825}, "k30": {"acc": 99.02499914169312, "pred_pos": 29.125, "oracle_k_acc": 99.59999918937683}, "k50": {"acc": 97.85000085830688, "pred_pos": 48.599998474121094, "oracle_k_acc": 98.4000027179718}, "k70": {"acc": 96.8999981880188, "pred_pos": 68.4000015258789, "oracle_k_acc": 97.79999852180481}, "k90": {"acc": 97.50000238418579, "pred_pos": 89.4000015258789, "oracle_k_acc": 98.1000006198883}}
+MAE evalk RESULT realall+proxy800_MAE_plkmix_s300 {"modelj_test": 86.375, "n_train": 1499, "n_eval": 200, "k10": {"acc": 97.1750020980835, "pred_pos": 11.074999809265137, "oracle_k_acc": 98.00000190734863}, "k30": {"acc": 90.2999997138977, "pred_pos": 32.54999923706055, "oracle_k_acc": 91.8500006198883}, "k50": {"acc": 83.1250011920929, "pred_pos": 53.375, "oracle_k_acc": 84.20000076293945}, "k70": {"acc": 79.7249972820282, "pred_pos": 73.2750015258789, "oracle_k_acc": 80.0499975681305}, "k90": {"acc": 84.50000286102295, "pred_pos": 84.1500015258789, "oracle_k_acc": 88.49999904632568}}
+MAE evalk RESULT realall+proxy1600_MAE_plkmix_s300 {"modelj_test": 87.205, "n_train": 2299, "n_eval": 200, "k10": {"acc": 98.1249988079071, "pred_pos": 11.225000381469727, "oracle_k_acc": 99.09999966621399}, "k30": {"acc": 94.57499980926514, "pred_pos": 31.375, "oracle_k_acc": 95.6499993801117}, "k50": {"acc": 89.32499885559082, "pred_pos": 52.224998474121094, "oracle_k_acc": 90.6000018119812}, "k70": {"acc": 85.29999852180481, "pred_pos": 72.80000305175781, "oracle_k_acc": 85.69999933242798}, "k90": {"acc": 87.1500015258789, "pred_pos": 86.19999694824219, "oracle_k_acc": 89.70000147819519}}
+MAE evalk RESULT realall+proxy1600_MAE_skA {"modelj_test": 87.025, "n_train": 2299, "n_eval": 200, "k10": {"acc": 90.82499742507935, "pred_pos": 18.875, "oracle_k_acc": 98.60000014305115}, "k30": {"acc": 91.52500033378601, "pred_pos": 35.525001525878906, "oracle_k_acc": 94.9500024318695}, "k50": {"acc": 88.09999823570251, "pred_pos": 52.95000076293945, "oracle_k_acc": 88.80000114440918}, "k70": {"acc": 84.375, "pred_pos": 68.9749984741211, "oracle_k_acc": 84.64999794960022}, "k90": {"acc": 82.87500143051147, "pred_pos": 79.7249984741211, "oracle_k_acc": 89.30000066757202}}
+MAE evalk RESULT realall+proxy2400_MAE_skB {"modelj_test": 88.255, "n_train": 3099, "n_eval": 200, "k10": {"acc": 95.92499732971191, "pred_pos": 13.625, "oracle_k_acc": 99.19999837875366}, "k30": {"acc": 95.02500295639038, "pred_pos": 31.975000381469727, "oracle_k_acc": 96.24999761581421}, "k50": {"acc": 90.72499871253967, "pred_pos": 52.125, "oracle_k_acc": 91.79999828338623}, "k70": {"acc": 86.42500042915344, "pred_pos": 70.875, "oracle_k_acc": 87.09999918937683}, "k90": {"acc": 87.07500100135803, "pred_pos": 85.2750015258789, "oracle_k_acc": 90.14999866485596}}
+ResNet evalk RESULT realall+proxy800_ResNet_lfkmix_s350 {"modelj_test": 98.72, "n_train": 1501, "n_eval": 200, "k10": {"acc": 97.2249984741211, "pred_pos": 12.774999618530273, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 99.00000095367432, "pred_pos": 30.799999237060547, "oracle_k_acc": 99.6999979019165}, "k50": {"acc": 99.04999732971191, "pred_pos": 50.29999923706055, "oracle_k_acc": 99.29999709129333}, "k70": {"acc": 98.82500171661377, "pred_pos": 69.9749984741211, "oracle_k_acc": 99.04999732971191}, "k90": {"acc": 99.25000071525574, "pred_pos": 89.9000015258789, "oracle_k_acc": 99.44999814033508}}
+ResNet evalk RESULT realall+proxy1200_ResNet_lfkmix_s350 {"modelj_test": 98.955, "n_train": 1901, "n_eval": 200, "k10": {"acc": 97.75000214576721, "pred_pos": 12.25, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.42499995231628, "pred_pos": 30.375, "oracle_k_acc": 99.84999895095825}, "k50": {"acc": 99.22500252723694, "pred_pos": 50.125, "oracle_k_acc": 99.75000023841858}, "k70": {"acc": 99.00000095367432, "pred_pos": 69.94999694824219, "oracle_k_acc": 99.29999709129333}, "k90": {"acc": 99.44999814033508, "pred_pos": 90.0, "oracle_k_acc": 99.59999918937683}}
+ResNet evalk RESULT realall+proxy1200_ResNet_skA {"modelj_test": 98.88, "n_train": 1901, "n_eval": 200, "k10": {"acc": 98.4000027179718, "pred_pos": 11.600000381469727, "oracle_k_acc": 99.84999895095825}, "k30": {"acc": 99.59999918937683, "pred_pos": 30.049999237060547, "oracle_k_acc": 99.80000257492065}, "k50": {"acc": 99.04999732971191, "pred_pos": 49.54999923706055, "oracle_k_acc": 99.6500015258789}, "k70": {"acc": 98.54999780654907, "pred_pos": 69.44999694824219, "oracle_k_acc": 99.00000095367432}, "k90": {"acc": 99.02499914169312, "pred_pos": 89.4749984741211, "oracle_k_acc": 99.55000281333923}}
+ResNet evalk RESULT realall+proxy1600_ResNet_skB {"modelj_test": 99.165, "n_train": 2301, "n_eval": 200, "k10": {"acc": 99.40000176429749, "pred_pos": 10.600000381469727, "oracle_k_acc": 99.90000128746033}, "k30": {"acc": 99.75000023841858, "pred_pos": 30.0, "oracle_k_acc": 99.84999895095825}, "k50": {"acc": 99.42499995231628, "pred_pos": 49.67499923706055, "oracle_k_acc": 99.80000257492065}, "k70": {"acc": 99.12499785423279, "pred_pos": 69.4749984741211, "oracle_k_acc": 99.44999814033508}, "k90": {"acc": 99.52499866485596, "pred_pos": 89.875, "oracle_k_acc": 99.6999979019165}}
+
+### exp74/train_realall+proxy1200_ResNet_lfkmix_s350.log
+VALIDATION best_val_acc=98.24 at_epoch=51/500 final_val_acc=94.07 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1200_ResNet_lfkmix_s350 modelj_test 98.955
+
+### exp74/train_realall+proxy1200_ResNet_skA.log
+VALIDATION best_val_acc=98.24 at_epoch=26/500 final_val_acc=92.27 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1200_ResNet_skA modelj_test 98.88
+
+### exp74/train_realall+proxy1600_DINO_pkmixL_s300.log
+VALIDATION best_val_acc=84.4 at_epoch=76/500 final_val_acc=81.74 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1600_DINO_pkmixL_s300 modelj_test 85.5223880597015
+
+### exp74/train_realall+proxy1600_MAE_plkmix_s300.log
+VALIDATION best_val_acc=84.788 at_epoch=251/500 final_val_acc=84.566 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1600_MAE_plkmix_s300 modelj_test 87.205
+
+### exp74/train_realall+proxy1600_MAE_skA.log
+VALIDATION best_val_acc=84.798 at_epoch=401/500 final_val_acc=84.333 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1600_MAE_skA modelj_test 87.025
+
+### exp74/train_realall+proxy1600_ResNet_skB.log
+VALIDATION best_val_acc=98.53 at_epoch=26/500 final_val_acc=97.76 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1600_ResNet_skB modelj_test 99.165
+
+### exp74/train_realall+proxy2400_DINO_skA.log
+VALIDATION best_val_acc=84.4 at_epoch=101/500 final_val_acc=83.89 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy2400_DINO_skA modelj_test 86.06965174129353
+
+### exp74/train_realall+proxy2400_MAE_skB.log
+VALIDATION best_val_acc=85.848 at_epoch=226/500 final_val_acc=85.505 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy2400_MAE_skB modelj_test 88.255
+
+### exp74/train_realall+proxy3200_DINO_skB.log
+VALIDATION best_val_acc=85.04 at_epoch=26/500 final_val_acc=84.3 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy3200_DINO_skB modelj_test 86.71641791044776
+
+### exp74/train_realall+proxy800_DINO_pkmixL_s300.log
+VALIDATION best_val_acc=82.53 at_epoch=126/500 final_val_acc=80.78 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy800_DINO_pkmixL_s300 modelj_test 83.33830845771145
+
+### exp74/train_realall+proxy800_MAE_plkmix_s300.log
+VALIDATION best_val_acc=84.111 at_epoch=201/500 final_val_acc=83.475 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy800_MAE_plkmix_s300 modelj_test 86.375
+
+### exp74/train_realall+proxy800_ResNet_lfkmix_s350.log
+VALIDATION best_val_acc=97.91 at_epoch=51/500 final_val_acc=96.47 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy800_ResNet_lfkmix_s350 modelj_test 98.72

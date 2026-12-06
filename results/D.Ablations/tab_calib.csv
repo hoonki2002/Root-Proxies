@@ -1,0 +1,5 @@
+Calibration,Model-J test,k-shift,k-shift-MJ,k-extreme
+"full, eq:calib",96.67,96.24,95.46,98.15
+none,96.37,95.71,95.07,98.30
+mean only,95.96,95.68,95.15,97.85
+scale only,97.06,95.35,96.27,96.38

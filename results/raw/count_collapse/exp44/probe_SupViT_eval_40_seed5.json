@@ -1,0 +1,78 @@
+{
+ "_eval": {
+  "n": 40,
+  "k_counts": {
+   "50": 40
+  }
+ },
+ "real": {
+  "modelj_test": 96.3,
+  "n_train": 694,
+  "n_eval": 40,
+  "k50": {
+   "acc": 94.72500085830688,
+   "pred_pos": 49.525001525878906,
+   "oracle_k_acc": 94.70000267028809
+  }
+ },
+ "realall+proxy400_SupViT_lpft15new": {
+  "modelj_test": 97.2,
+  "n_train": 1094,
+  "n_eval": 40,
+  "k50": {
+   "acc": 96.77500128746033,
+   "pred_pos": 49.375,
+   "oracle_k_acc": 96.5499997138977
+  }
+ },
+ "realall+proxy1600_SupViT_qA1600": {
+  "modelj_test": 99.125,
+  "n_train": 2294,
+  "n_eval": 40,
+  "k50": {
+   "acc": 99.22500252723694,
+   "pred_pos": 49.625,
+   "oracle_k_acc": 99.44999814033508
+  }
+ },
+ "realall+proxy400_SupViT_plainkmixL_s400": {
+  "modelj_test": 97.805,
+  "n_train": 1094,
+  "n_eval": 40,
+  "k50": {
+   "acc": 97.32499718666077,
+   "pred_pos": 49.57500076293945,
+   "oracle_k_acc": 97.50000238418579
+  }
+ },
+ "realall+proxy2000_SupViT_qB2000": {
+  "modelj_test": 98.93,
+  "n_train": 2694,
+  "n_eval": 40,
+  "k50": {
+   "acc": 99.09999966621399,
+   "pred_pos": 49.79999923706055,
+   "oracle_k_acc": 99.40000176429749
+  }
+ },
+ "realall+proxy2400_SupViT_qC2400": {
+  "modelj_test": 99.215,
+  "n_train": 3094,
+  "n_eval": 40,
+  "k50": {
+   "acc": 99.40000176429749,
+   "pred_pos": 49.95000076293945,
+   "oracle_k_acc": 99.6500015258789
+  }
+ },
+ "realall+proxy2400_SupViT_qD2400": {
+  "modelj_test": 99.155,
+  "n_train": 3094,
+  "n_eval": 40,
+  "k50": {
+   "acc": 99.47500228881836,
+   "pred_pos": 50.025001525878906,
+   "oracle_k_acc": 99.80000257492065
+  }
+ }
+}

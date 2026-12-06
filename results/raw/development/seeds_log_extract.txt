@@ -1,0 +1,37 @@
+# seeds: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### seeds/DINO_realall+proxy600.log
+VALIDATION best_val_acc=80.04 at_epoch=151/500 final_val_acc=77.46 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/r_dsprobe/seed_2
+running: DINO/layer_47/r_dsprobe/seed_3
+running: DINO/layer_47/r_dsprobe/seed_4
+running: DINO/layer_47/r_dsprobe/seed_5
+
+### seeds/MAE_realall+lpft400.log
+VALIDATION best_val_acc=84.121 at_epoch=226/500 final_val_acc=82.242 (Model-J validation accuracy, evaluated every 25 epochs)
+running: MAE/layer_65/r_dsprobe/seed_2
+running: MAE/layer_65/r_dsprobe/seed_3
+running: MAE/layer_65/r_dsprobe/seed_4
+running: MAE/layer_65/r_dsprobe/seed_5
+
+### seeds/ResNet_realall+lpft5_400.log
+VALIDATION best_val_acc=97.95 at_epoch=51/500 final_val_acc=95.83 (Model-J validation accuracy, evaluated every 25 epochs)
+running: ResNet/layer_98/r_dsprobe/seed_2
+running: ResNet/layer_98/r_dsprobe/seed_3
+running: ResNet/layer_98/r_dsprobe/seed_4
+running: ResNet/layer_98/r_dsprobe/seed_5
+
+### seeds/ResNet_realonly.log
+VALIDATION best_val_acc=96.63 at_epoch=76/500 final_val_acc=95.64 (Model-J validation accuracy, evaluated every 25 epochs)
+running: ResNet/layer_98/r_dsprobe/seed_2
+running: ResNet/layer_98/r_dsprobe/seed_3
+running: ResNet/layer_98/r_dsprobe/seed_4
+running: ResNet/layer_98/r_dsprobe/seed_5
+
+### seeds/SupViT_real694+proxy400.log
+VALIDATION best_val_acc=97.547 at_epoch=326/500 final_val_acc=50.158 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+running: SupViT/layer_53/r_dsprobe/seed_4
+running: SupViT/layer_53/r_dsprobe/seed_5

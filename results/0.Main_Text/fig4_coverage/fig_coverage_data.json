@@ -1,0 +1,161 @@
+{
+ "_note": "Figure 3 (fig:coverage), SupViT, R-DSProbe, mean over probe seeds 1-3. (a) k-shift-MJ accuracy per true k; (b) predicted positives per true k; (c) predicted positives / accuracy on k=50 frac leaves per data fraction (%). Source: coverage_supvit_seeds123_results.txt (RESULT lines; bank names in results/README.md).",
+ "panels": {
+  "no proxies": {
+   "n_seeds_kshift_mj": 3,
+   "kshift_mj_acc": {
+    "10": 73.51,
+    "30": 93.52,
+    "50": 95.82,
+    "70": 90.07,
+    "90": 69.12
+   },
+   "kshift_mj_pred_pos": {
+    "10": 36.46,
+    "30": 35.4,
+    "50": 49.54,
+    "70": 60.58,
+    "90": 59.2
+   },
+   "frac_k50": {
+    "2": {
+     "acc": 63.93,
+     "pred_pos": 50.57
+    },
+    "5": {
+     "acc": 77.68,
+     "pred_pos": 49.78
+    },
+    "10": {
+     "acc": 84.92,
+     "pred_pos": 49.78
+    },
+    "25": {
+     "acc": 91.23,
+     "pred_pos": 49.89
+    },
+    "100": {
+     "acc": 94.62,
+     "pred_pos": 49.52
+    }
+   }
+  },
+  "+ matched proxies (1600)": {
+   "n_seeds_kshift_mj": 3,
+   "kshift_mj_acc": {
+    "10": 81.06,
+    "30": 97.72,
+    "50": 99.01,
+    "70": 94.98,
+    "90": 74.27
+   },
+   "kshift_mj_pred_pos": {
+    "10": 28.94,
+    "30": 32.17,
+    "50": 49.69,
+    "70": 65.06,
+    "90": 64.27
+   },
+   "frac_k50": {
+    "2": {
+     "acc": 73.89,
+     "pred_pos": 47.83
+    },
+    "5": {
+     "acc": 89.17,
+     "pred_pos": 48.72
+    },
+    "10": {
+     "acc": 95.33,
+     "pred_pos": 49.2
+    },
+    "25": {
+     "acc": 98.03,
+     "pred_pos": 49.48
+    },
+    "100": {
+     "acc": 99.1,
+     "pred_pos": 49.65
+    }
+   }
+  },
+  "+ matched + mixed-k (2000)": {
+   "n_seeds_kshift_mj": 3,
+   "kshift_mj_acc": {
+    "10": 98.64,
+    "30": 98.79,
+    "50": 98.92,
+    "70": 98.04,
+    "90": 96.13
+   },
+   "kshift_mj_pred_pos": {
+    "10": 11.04,
+    "30": 30.54,
+    "50": 49.6,
+    "70": 68.32,
+    "90": 86.28
+   },
+   "frac_k50": {
+    "2": {
+     "acc": 54.95,
+     "pred_pos": 5.12
+    },
+    "5": {
+     "acc": 77.91,
+     "pred_pos": 28.44
+    },
+    "10": {
+     "acc": 92.15,
+     "pred_pos": 42.98
+    },
+    "25": {
+     "acc": 97.84,
+     "pred_pos": 48.81
+    },
+    "100": {
+     "acc": 99.12,
+     "pred_pos": 49.95
+    }
+   }
+  },
+  "+ main pool (2400)": {
+   "n_seeds_kshift_mj": 3,
+   "kshift_mj_acc": {
+    "10": 98.85,
+    "30": 99.17,
+    "50": 99.18,
+    "70": 98.25,
+    "90": 96.26
+   },
+   "kshift_mj_pred_pos": {
+    "10": 10.97,
+    "30": 30.28,
+    "50": 49.69,
+    "70": 68.62,
+    "90": 86.36
+   },
+   "frac_k50": {
+    "2": {
+     "acc": 71.13,
+     "pred_pos": 25.7
+    },
+    "5": {
+     "acc": 90.4,
+     "pred_pos": 46.8
+    },
+    "10": {
+     "acc": 95.46,
+     "pred_pos": 50.19
+    },
+    "25": {
+     "acc": 98.31,
+     "pred_pos": 50.41
+    },
+    "100": {
+     "acc": 99.41,
+     "pred_pos": 50.01
+    }
+   }
+  }
+ }
+}

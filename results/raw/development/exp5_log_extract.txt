@@ -1,0 +1,30 @@
+# exp5: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp5/build.log
+{"N": 100, "M": 400, "rank": 100, "lambda": 14.409221902017292, "teacher_vs_condition_agreement": 0.7178500294685364, "teacher_train_fit": 1.0, "syn_disp_norm": 3.110861607710499, "real_disp_norm": 2.889256752047343, "banks": {"cond": 500, "teacher": 500}}
+{"N": 200, "M": 800, "rank": 200, "lambda": 28.818443804034583, "teacher_vs_condition_agreement": 0.7278749942779541, "teacher_train_fit": 1.0, "syn_disp_norm": 3.5247967659169728, "real_disp_norm": 2.9635032328192383, "banks": {"cond": 1000, "teacher": 1000}}
+
+### exp5/real100+gen4x_cond_d0.log
+VALIDATION best_val_acc=66.516 at_epoch=38/750 final_val_acc=56.811 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp5/real100+gen4x_teacher_d0.log
+VALIDATION best_val_acc=65.295 at_epoch=75/750 final_val_acc=63.095 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp5/real200+gen4x_cond_d0.log
+VALIDATION best_val_acc=76.168 at_epoch=37/375 final_val_acc=50.179 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp5/real200+gen4x_teacher_d0.log
+VALIDATION best_val_acc=76.389 at_epoch=91/375 final_val_acc=72.579 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp5/teacher_real100_d0.log
+VALIDATION best_val_acc=68.126 at_epoch=1501/3000 final_val_acc=59.147 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp5/teacher_real200_d0.log
+VALIDATION best_val_acc=78.989 at_epoch=751/1500 final_val_acc=63.2 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1

@@ -1,0 +1,280 @@
+# exp108: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp108/DINO_evalk_s1.log
+RESULT DINO evalk s1 real {"default": 76.86, "globthr_oracle": 77.15, "zthr_oracle": 77.04, "gap": 66.15, "kmeans2": 85.16, "oracle_k": 91.64}
+RESULT DINO evalk s1 realall+proxy140_DINO_eqc {"default": 91.5, "globthr_oracle": 92.06, "zthr_oracle": 79.61, "gap": 68.93, "kmeans2": 88.69, "oracle_k": 93.89}
+RESULT DINO evalk s1 realall+proxy2000_DINO_dcombo {"default": 95.87, "globthr_oracle": 96.09, "zthr_oracle": 84.09, "gap": 66.46, "kmeans2": 94.3, "oracle_k": 97.2}
+RESULT DINO evalk s1 realall+proxy4800_DINO_skC {"default": 99.13, "globthr_oracle": 99.37, "zthr_oracle": 88.15, "gap": 84.8, "kmeans2": 98.39, "oracle_k": 99.55}
+
+### exp108/DINO_evalk_s2.log
+RESULT DINO evalk s2 real {"default": 77.03, "globthr_oracle": 77.07, "zthr_oracle": 77.16, "gap": 67.44, "kmeans2": 85.02, "oracle_k": 91.55}
+RESULT DINO evalk s2 realall+proxy140_DINO_eqc {"default": 91.29, "globthr_oracle": 91.71, "zthr_oracle": 79.54, "gap": 70.29, "kmeans2": 88.84, "oracle_k": 93.74}
+RESULT DINO evalk s2 realall+proxy2000_DINO_dcombo {"default": 95.79, "globthr_oracle": 96.05, "zthr_oracle": 84.28, "gap": 65.27, "kmeans2": 94.46, "oracle_k": 97.48}
+RESULT DINO evalk s2 realall+proxy4800_DINO_skC {"default": 99.06, "globthr_oracle": 99.07, "zthr_oracle": 87.28, "gap": 79.72, "kmeans2": 97.8, "oracle_k": 99.39}
+
+### exp108/DINO_evalk_s3.log
+RESULT DINO evalk s3 real {"default": 76.91, "globthr_oracle": 77.17, "zthr_oracle": 77.19, "gap": 65.66, "kmeans2": 84.94, "oracle_k": 91.83}
+RESULT DINO evalk s3 realall+proxy140_DINO_eqc {"default": 91.56, "globthr_oracle": 91.89, "zthr_oracle": 79.69, "gap": 72.32, "kmeans2": 89.05, "oracle_k": 93.79}
+RESULT DINO evalk s3 realall+proxy2000_DINO_dcombo {"default": 95.54, "globthr_oracle": 95.84, "zthr_oracle": 83.75, "gap": 61.82, "kmeans2": 93.48, "oracle_k": 97.22}
+RESULT DINO evalk s3 realall+proxy4800_DINO_skC {"default": 99.0, "globthr_oracle": 99.16, "zthr_oracle": 86.84, "gap": 76.97, "kmeans2": 97.86, "oracle_k": 99.43}
+
+### exp108/DINO_mjk_s1.log
+RESULT DINO mjk s1 real {"default": 69.7, "globthr_oracle": 69.87, "zthr_oracle": 69.75, "gap": 59.55, "kmeans2": 74.45, "oracle_k": 84.48}
+RESULT DINO mjk s1 realall+proxy140_DINO_eqc {"default": 79.23, "globthr_oracle": 79.22, "zthr_oracle": 71.55, "gap": 61.76, "kmeans2": 76.71, "oracle_k": 86.09}
+RESULT DINO mjk s1 realall+proxy2000_DINO_dcombo {"default": 84.39, "globthr_oracle": 84.43, "zthr_oracle": 75.76, "gap": 62.62, "kmeans2": 82.32, "oracle_k": 90.06}
+RESULT DINO mjk s1 realall+proxy4800_DINO_skC {"default": 88.04, "globthr_oracle": 88.25, "zthr_oracle": 78.44, "gap": 74.75, "kmeans2": 85.65, "oracle_k": 91.81}
+
+### exp108/DINO_mjk_s2.log
+RESULT DINO mjk s2 real {"default": 69.65, "globthr_oracle": 69.74, "zthr_oracle": 69.63, "gap": 61.06, "kmeans2": 73.7, "oracle_k": 84.58}
+RESULT DINO mjk s2 realall+proxy140_DINO_eqc {"default": 78.77, "globthr_oracle": 78.81, "zthr_oracle": 71.41, "gap": 60.78, "kmeans2": 76.79, "oracle_k": 86.42}
+RESULT DINO mjk s2 realall+proxy2000_DINO_dcombo {"default": 84.2, "globthr_oracle": 84.42, "zthr_oracle": 75.57, "gap": 58.75, "kmeans2": 82.35, "oracle_k": 89.95}
+RESULT DINO mjk s2 realall+proxy4800_DINO_skC {"default": 87.89, "globthr_oracle": 88.05, "zthr_oracle": 78.0, "gap": 69.31, "kmeans2": 85.67, "oracle_k": 91.62}
+
+### exp108/DINO_mjk_s3.log
+RESULT DINO mjk s3 real {"default": 69.35, "globthr_oracle": 69.74, "zthr_oracle": 69.4, "gap": 57.91, "kmeans2": 73.44, "oracle_k": 84.64}
+RESULT DINO mjk s3 realall+proxy140_DINO_eqc {"default": 79.43, "globthr_oracle": 79.46, "zthr_oracle": 71.72, "gap": 62.09, "kmeans2": 76.67, "oracle_k": 86.46}
+RESULT DINO mjk s3 realall+proxy2000_DINO_dcombo {"default": 84.46, "globthr_oracle": 84.69, "zthr_oracle": 75.34, "gap": 59.21, "kmeans2": 80.86, "oracle_k": 89.63}
+RESULT DINO mjk s3 realall+proxy4800_DINO_skC {"default": 87.8, "globthr_oracle": 87.8, "zthr_oracle": 77.47, "gap": 68.02, "kmeans2": 84.26, "oracle_k": 91.67}
+
+### exp108/MAE_evalk_s1.log
+RESULT MAE evalk s1 real {"default": 68.23, "globthr_oracle": 68.36, "zthr_oracle": 68.91, "gap": 57.78, "kmeans2": 72.63, "oracle_k": 83.48}
+RESULT MAE evalk s1 realall+proxy468_MAE_eqh {"default": 83.18, "globthr_oracle": 83.68, "zthr_oracle": 72.97, "gap": 61.0, "kmeans2": 78.48, "oracle_k": 87.26}
+RESULT MAE evalk s1 realall+proxy360_MAE_eqc {"default": 81.23, "globthr_oracle": 81.99, "zthr_oracle": 72.09, "gap": 60.54, "kmeans2": 77.02, "oracle_k": 86.47}
+RESULT MAE evalk s1 realall+proxy1200_MAE_mcombo {"default": 79.58, "globthr_oracle": 79.67, "zthr_oracle": 75.39, "gap": 62.71, "kmeans2": 80.66, "oracle_k": 88.89}
+RESULT MAE evalk s1 realall+proxy4000_MAE_skC {"default": 92.55, "globthr_oracle": 92.58, "zthr_oracle": 81.19, "gap": 61.57, "kmeans2": 86.19, "oracle_k": 94.14}
+
+### exp108/MAE_evalk_s2.log
+RESULT MAE evalk s2 real {"default": 68.8, "globthr_oracle": 69.08, "zthr_oracle": 69.13, "gap": 57.66, "kmeans2": 73.3, "oracle_k": 83.82}
+RESULT MAE evalk s2 realall+proxy468_MAE_eqh {"default": 83.13, "globthr_oracle": 83.95, "zthr_oracle": 73.12, "gap": 59.86, "kmeans2": 78.9, "oracle_k": 87.62}
+RESULT MAE evalk s2 realall+proxy360_MAE_eqc {"default": 81.98, "globthr_oracle": 82.59, "zthr_oracle": 72.74, "gap": 58.05, "kmeans2": 78.38, "oracle_k": 86.98}
+RESULT MAE evalk s2 realall+proxy1200_MAE_mcombo {"default": 78.8, "globthr_oracle": 78.87, "zthr_oracle": 74.68, "gap": 62.67, "kmeans2": 79.74, "oracle_k": 88.61}
+RESULT MAE evalk s2 realall+proxy4000_MAE_skC {"default": 92.76, "globthr_oracle": 92.81, "zthr_oracle": 81.13, "gap": 62.31, "kmeans2": 86.23, "oracle_k": 94.09}
+
+### exp108/MAE_evalk_s3.log
+RESULT MAE evalk s3 real {"default": 69.29, "globthr_oracle": 69.31, "zthr_oracle": 69.54, "gap": 57.42, "kmeans2": 73.85, "oracle_k": 83.83}
+RESULT MAE evalk s3 realall+proxy468_MAE_eqh {"default": 82.76, "globthr_oracle": 83.79, "zthr_oracle": 72.73, "gap": 60.75, "kmeans2": 78.05, "oracle_k": 87.27}
+RESULT MAE evalk s3 realall+proxy360_MAE_eqc {"default": 81.83, "globthr_oracle": 82.75, "zthr_oracle": 72.67, "gap": 60.91, "kmeans2": 77.44, "oracle_k": 86.85}
+RESULT MAE evalk s3 realall+proxy1200_MAE_mcombo {"default": 79.69, "globthr_oracle": 79.69, "zthr_oracle": 75.18, "gap": 59.55, "kmeans2": 80.53, "oracle_k": 88.77}
+RESULT MAE evalk s3 realall+proxy4000_MAE_skC {"default": 92.52, "globthr_oracle": 92.57, "zthr_oracle": 81.03, "gap": 67.38, "kmeans2": 86.23, "oracle_k": 94.31}
+
+### exp108/MAE_mjk_s1.log
+RESULT MAE mjk s1 real {"default": 76.46, "globthr_oracle": 76.69, "zthr_oracle": 76.64, "gap": 68.55, "kmeans2": 85.02, "oracle_k": 90.31}
+RESULT MAE mjk s1 realall+proxy468_MAE_eqh {"default": 83.56, "globthr_oracle": 84.02, "zthr_oracle": 78.41, "gap": 67.75, "kmeans2": 86.58, "oracle_k": 91.55}
+RESULT MAE mjk s1 realall+proxy360_MAE_eqc {"default": 83.08, "globthr_oracle": 83.69, "zthr_oracle": 78.12, "gap": 67.9, "kmeans2": 86.21, "oracle_k": 91.32}
+RESULT MAE mjk s1 realall+proxy1200_MAE_mcombo {"default": 83.86, "globthr_oracle": 84.21, "zthr_oracle": 80.34, "gap": 72.01, "kmeans2": 88.09, "oracle_k": 92.59}
+RESULT MAE mjk s1 realall+proxy4000_MAE_skC {"default": 86.5, "globthr_oracle": 87.04, "zthr_oracle": 81.3, "gap": 70.28, "kmeans2": 89.41, "oracle_k": 93.75}
+
+### exp108/MAE_mjk_s2.log
+RESULT MAE mjk s2 real {"default": 76.92, "globthr_oracle": 77.04, "zthr_oracle": 76.89, "gap": 67.68, "kmeans2": 85.17, "oracle_k": 90.5}
+RESULT MAE mjk s2 realall+proxy468_MAE_eqh {"default": 83.62, "globthr_oracle": 84.03, "zthr_oracle": 78.08, "gap": 70.39, "kmeans2": 86.08, "oracle_k": 91.41}
+RESULT MAE mjk s2 realall+proxy360_MAE_eqc {"default": 83.55, "globthr_oracle": 83.99, "zthr_oracle": 78.1, "gap": 68.9, "kmeans2": 86.66, "oracle_k": 91.59}
+RESULT MAE mjk s2 realall+proxy1200_MAE_mcombo {"default": 83.77, "globthr_oracle": 84.23, "zthr_oracle": 80.06, "gap": 71.73, "kmeans2": 88.08, "oracle_k": 92.49}
+RESULT MAE mjk s2 realall+proxy4000_MAE_skC {"default": 86.64, "globthr_oracle": 87.34, "zthr_oracle": 81.22, "gap": 68.73, "kmeans2": 89.35, "oracle_k": 93.89}
+
+### exp108/MAE_mjk_s3.log
+RESULT MAE mjk s3 real {"default": 76.84, "globthr_oracle": 77.09, "zthr_oracle": 77.08, "gap": 68.5, "kmeans2": 84.87, "oracle_k": 90.48}
+RESULT MAE mjk s3 realall+proxy468_MAE_eqh {"default": 83.62, "globthr_oracle": 84.33, "zthr_oracle": 78.25, "gap": 68.58, "kmeans2": 86.78, "oracle_k": 91.64}
+RESULT MAE mjk s3 realall+proxy360_MAE_eqc {"default": 83.26, "globthr_oracle": 83.71, "zthr_oracle": 78.08, "gap": 68.98, "kmeans2": 86.39, "oracle_k": 91.51}
+RESULT MAE mjk s3 realall+proxy1200_MAE_mcombo {"default": 83.83, "globthr_oracle": 84.32, "zthr_oracle": 80.28, "gap": 69.16, "kmeans2": 88.52, "oracle_k": 92.69}
+RESULT MAE mjk s3 realall+proxy4000_MAE_skC {"default": 86.3, "globthr_oracle": 86.74, "zthr_oracle": 81.03, "gap": 68.04, "kmeans2": 89.46, "oracle_k": 93.5}
+
+### exp108/ResNet_evalk_s1.log
+RESULT ResNet evalk s1 real {"default": 85.33, "globthr_oracle": 85.69, "zthr_oracle": 85.58, "gap": 75.85, "kmeans2": 97.52, "oracle_k": 98.46}
+RESULT ResNet evalk s1 realall+proxy101_ResNet_eqh {"default": 95.68, "globthr_oracle": 95.79, "zthr_oracle": 85.87, "gap": 74.87, "kmeans2": 97.71, "oracle_k": 98.6}
+RESULT ResNet evalk s1 realall+proxy80_ResNet_eqc {"default": 95.11, "globthr_oracle": 95.25, "zthr_oracle": 85.7, "gap": 68.01, "kmeans2": 97.88, "oracle_k": 98.74}
+RESULT ResNet evalk s1 realall+proxy800_ResNet_rcombo {"default": 98.27, "globthr_oracle": 98.29, "zthr_oracle": 87.63, "gap": 56.88, "kmeans2": 97.63, "oracle_k": 99.26}
+RESULT ResNet evalk s1 realall+proxy1600_ResNet_skB {"default": 99.44, "globthr_oracle": 99.46, "zthr_oracle": 88.77, "gap": 83.44, "kmeans2": 99.38, "oracle_k": 99.74}
+
+### exp108/ResNet_evalk_s2.log
+RESULT ResNet evalk s2 real {"default": 85.38, "globthr_oracle": 85.72, "zthr_oracle": 85.35, "gap": 81.76, "kmeans2": 97.14, "oracle_k": 98.29}
+RESULT ResNet evalk s2 realall+proxy101_ResNet_eqh {"default": 95.77, "globthr_oracle": 95.92, "zthr_oracle": 86.26, "gap": 59.46, "kmeans2": 97.47, "oracle_k": 98.89}
+RESULT ResNet evalk s2 realall+proxy80_ResNet_eqc {"default": 95.44, "globthr_oracle": 95.55, "zthr_oracle": 86.19, "gap": 52.24, "kmeans2": 92.94, "oracle_k": 98.87}
+RESULT ResNet evalk s2 realall+proxy800_ResNet_rcombo {"default": 98.01, "globthr_oracle": 98.05, "zthr_oracle": 87.55, "gap": 71.48, "kmeans2": 98.23, "oracle_k": 99.23}
+RESULT ResNet evalk s2 realall+proxy1600_ResNet_skB {"default": 99.15, "globthr_oracle": 99.12, "zthr_oracle": 88.52, "gap": 75.83, "kmeans2": 98.73, "oracle_k": 99.6}
+
+### exp108/ResNet_evalk_s3.log
+RESULT ResNet evalk s3 real {"default": 85.54, "globthr_oracle": 85.73, "zthr_oracle": 85.47, "gap": 76.41, "kmeans2": 97.23, "oracle_k": 98.28}
+RESULT ResNet evalk s3 realall+proxy101_ResNet_eqh {"default": 96.02, "globthr_oracle": 96.16, "zthr_oracle": 86.74, "gap": 71.14, "kmeans2": 98.03, "oracle_k": 98.8}
+RESULT ResNet evalk s3 realall+proxy80_ResNet_eqc {"default": 95.3, "globthr_oracle": 95.44, "zthr_oracle": 86.58, "gap": 80.58, "kmeans2": 98.16, "oracle_k": 98.85}
+RESULT ResNet evalk s3 realall+proxy800_ResNet_rcombo {"default": 98.13, "globthr_oracle": 98.12, "zthr_oracle": 87.22, "gap": 57.39, "kmeans2": 97.72, "oracle_k": 99.21}
+RESULT ResNet evalk s3 realall+proxy1600_ResNet_skB {"default": 99.06, "globthr_oracle": 99.06, "zthr_oracle": 88.59, "gap": 81.03, "kmeans2": 98.96, "oracle_k": 99.61}
+
+### exp108/ResNet_mjk_s1.log
+RESULT ResNet mjk s1 real {"default": 84.48, "globthr_oracle": 85.04, "zthr_oracle": 84.59, "gap": 81.15, "kmeans2": 95.6, "oracle_k": 97.57}
+RESULT ResNet mjk s1 realall+proxy101_ResNet_eqh {"default": 92.15, "globthr_oracle": 92.18, "zthr_oracle": 85.04, "gap": 75.19, "kmeans2": 95.73, "oracle_k": 97.75}
+RESULT ResNet mjk s1 realall+proxy80_ResNet_eqc {"default": 91.69, "globthr_oracle": 91.74, "zthr_oracle": 85.28, "gap": 71.3, "kmeans2": 95.99, "oracle_k": 97.75}
+RESULT ResNet mjk s1 realall+proxy800_ResNet_rcombo {"default": 96.26, "globthr_oracle": 96.46, "zthr_oracle": 86.8, "gap": 60.22, "kmeans2": 96.04, "oracle_k": 98.53}
+RESULT ResNet mjk s1 realall+proxy1600_ResNet_skB {"default": 97.4, "globthr_oracle": 97.76, "zthr_oracle": 88.33, "gap": 83.59, "kmeans2": 97.44, "oracle_k": 98.95}
+
+### exp108/ResNet_mjk_s2.log
+RESULT ResNet mjk s2 real {"default": 84.7, "globthr_oracle": 84.86, "zthr_oracle": 84.67, "gap": 77.62, "kmeans2": 95.59, "oracle_k": 97.62}
+RESULT ResNet mjk s2 realall+proxy101_ResNet_eqh {"default": 92.47, "globthr_oracle": 92.47, "zthr_oracle": 85.0, "gap": 60.86, "kmeans2": 95.3, "oracle_k": 97.94}
+RESULT ResNet mjk s2 realall+proxy80_ResNet_eqc {"default": 92.09, "globthr_oracle": 92.1, "zthr_oracle": 85.15, "gap": 59.41, "kmeans2": 92.64, "oracle_k": 97.96}
+RESULT ResNet mjk s2 realall+proxy800_ResNet_rcombo {"default": 95.86, "globthr_oracle": 96.0, "zthr_oracle": 87.17, "gap": 75.17, "kmeans2": 96.76, "oracle_k": 98.61}
+RESULT ResNet mjk s2 realall+proxy1600_ResNet_skB {"default": 97.15, "globthr_oracle": 97.29, "zthr_oracle": 88.22, "gap": 76.77, "kmeans2": 97.32, "oracle_k": 98.91}
+
+### exp108/ResNet_mjk_s3.log
+RESULT ResNet mjk s3 real {"default": 84.74, "globthr_oracle": 84.9, "zthr_oracle": 84.72, "gap": 73.8, "kmeans2": 95.28, "oracle_k": 97.49}
+RESULT ResNet mjk s3 realall+proxy101_ResNet_eqh {"default": 92.35, "globthr_oracle": 92.42, "zthr_oracle": 85.78, "gap": 71.49, "kmeans2": 96.16, "oracle_k": 98.0}
+RESULT ResNet mjk s3 realall+proxy80_ResNet_eqc {"default": 91.71, "globthr_oracle": 91.7, "zthr_oracle": 85.4, "gap": 79.06, "kmeans2": 95.85, "oracle_k": 97.89}
+RESULT ResNet mjk s3 realall+proxy800_ResNet_rcombo {"default": 96.09, "globthr_oracle": 96.13, "zthr_oracle": 87.09, "gap": 61.97, "kmeans2": 96.23, "oracle_k": 98.63}
+RESULT ResNet mjk s3 realall+proxy1600_ResNet_skB {"default": 97.12, "globthr_oracle": 97.2, "zthr_oracle": 88.2, "gap": 78.83, "kmeans2": 97.32, "oracle_k": 98.95}
+
+### exp108/SupViT_evalk_s1.log
+RESULT SupViT evalk s1 real {"default": 82.24, "globthr_oracle": 82.46, "zthr_oracle": 82.17, "gap": 70.22, "kmeans2": 91.4, "oracle_k": 96.02}
+RESULT SupViT evalk s1 realall+proxy840_SupViT_eqc {"default": 98.85, "globthr_oracle": 98.94, "zthr_oracle": 87.92, "gap": 84.59, "kmeans2": 97.24, "oracle_k": 99.13}
+RESULT SupViT evalk s1 realall+proxy2400_SupViT_qC2400 {"default": 99.24, "globthr_oracle": 99.36, "zthr_oracle": 88.83, "gap": 90.41, "kmeans2": 98.09, "oracle_k": 99.61}
+
+### exp108/SupViT_evalk_s2.log
+RESULT SupViT evalk s2 real {"default": 82.39, "globthr_oracle": 82.66, "zthr_oracle": 82.4, "gap": 69.19, "kmeans2": 91.73, "oracle_k": 96.1}
+RESULT SupViT evalk s2 realall+proxy840_SupViT_eqc {"default": 98.8, "globthr_oracle": 98.94, "zthr_oracle": 88.27, "gap": 87.48, "kmeans2": 97.5, "oracle_k": 99.18}
+RESULT SupViT evalk s2 realall+proxy2400_SupViT_qC2400 {"default": 99.28, "globthr_oracle": 99.32, "zthr_oracle": 89.16, "gap": 88.04, "kmeans2": 98.26, "oracle_k": 99.58}
+
+### exp108/SupViT_evalk_s3.log
+RESULT SupViT evalk s3 real {"default": 82.0, "globthr_oracle": 82.36, "zthr_oracle": 82.22, "gap": 69.98, "kmeans2": 91.66, "oracle_k": 95.89}
+RESULT SupViT evalk s3 realall+proxy840_SupViT_eqc {"default": 98.9, "globthr_oracle": 98.95, "zthr_oracle": 87.96, "gap": 86.73, "kmeans2": 97.21, "oracle_k": 99.11}
+RESULT SupViT evalk s3 realall+proxy2400_SupViT_qC2400 {"default": 99.22, "globthr_oracle": 99.33, "zthr_oracle": 89.42, "gap": 89.95, "kmeans2": 98.29, "oracle_k": 99.5}
+
+### exp108/SupViT_extk_s1.log
+RESULT SupViT extk s1 real {"default": 59.67, "globthr_oracle": 60.1, "zthr_oracle": 61.35, "gap": 85.83, "kmeans2": 81.17, "oracle_k": 98.2}
+RESULT SupViT extk s1 realall+proxy840_SupViT_eqc {"default": 98.9, "globthr_oracle": 99.4, "zthr_oracle": 67.1, "gap": 89.2, "kmeans2": 87.83, "oracle_k": 99.45}
+RESULT SupViT extk s1 realall+proxy2400_SupViT_qC2400 {"default": 98.97, "globthr_oracle": 99.05, "zthr_oracle": 68.7, "gap": 91.47, "kmeans2": 89.32, "oracle_k": 99.55}
+
+### exp108/SupViT_extk_s2.log
+RESULT SupViT extk s2 real {"default": 60.05, "globthr_oracle": 60.55, "zthr_oracle": 61.8, "gap": 83.53, "kmeans2": 82.12, "oracle_k": 98.15}
+RESULT SupViT extk s2 realall+proxy840_SupViT_eqc {"default": 98.75, "globthr_oracle": 99.3, "zthr_oracle": 68.35, "gap": 93.67, "kmeans2": 89.93, "oracle_k": 99.4}
+RESULT SupViT extk s2 realall+proxy2400_SupViT_qC2400 {"default": 99.13, "globthr_oracle": 99.3, "zthr_oracle": 68.1, "gap": 93.87, "kmeans2": 91.4, "oracle_k": 99.6}
+
+### exp108/SupViT_extk_s3.log
+RESULT SupViT extk s3 real {"default": 60.07, "globthr_oracle": 60.25, "zthr_oracle": 61.5, "gap": 83.68, "kmeans2": 82.2, "oracle_k": 97.45}
+RESULT SupViT extk s3 realall+proxy840_SupViT_eqc {"default": 99.1, "globthr_oracle": 99.3, "zthr_oracle": 67.6, "gap": 91.28, "kmeans2": 88.32, "oracle_k": 99.5}
+RESULT SupViT extk s3 realall+proxy2400_SupViT_qC2400 {"default": 98.95, "globthr_oracle": 99.25, "zthr_oracle": 68.5, "gap": 94.15, "kmeans2": 89.58, "oracle_k": 99.5}
+
+### exp108/SupViT_mjk_s1.log
+RESULT SupViT mjk s1 real {"default": 84.45, "globthr_oracle": 84.61, "zthr_oracle": 84.34, "gap": 76.6, "kmeans2": 95.26, "oracle_k": 97.16}
+RESULT SupViT mjk s1 realall+proxy840_SupViT_eqc {"default": 98.06, "globthr_oracle": 98.28, "zthr_oracle": 89.16, "gap": 91.09, "kmeans2": 98.32, "oracle_k": 99.31}
+RESULT SupViT mjk s1 realall+proxy2400_SupViT_qC2400 {"default": 98.31, "globthr_oracle": 98.38, "zthr_oracle": 89.5, "gap": 87.63, "kmeans2": 98.68, "oracle_k": 99.52}
+
+### exp108/SupViT_mjk_s2.log
+RESULT SupViT mjk s2 real {"default": 84.6, "globthr_oracle": 84.66, "zthr_oracle": 84.5, "gap": 75.6, "kmeans2": 95.2, "oracle_k": 97.29}
+RESULT SupViT mjk s2 realall+proxy840_SupViT_eqc {"default": 98.17, "globthr_oracle": 98.33, "zthr_oracle": 89.25, "gap": 90.99, "kmeans2": 98.59, "oracle_k": 99.37}
+RESULT SupViT mjk s2 realall+proxy2400_SupViT_qC2400 {"default": 98.37, "globthr_oracle": 98.5, "zthr_oracle": 89.49, "gap": 92.4, "kmeans2": 98.62, "oracle_k": 99.37}
+
+### exp108/SupViT_mjk_s3.log
+RESULT SupViT mjk s3 real {"default": 84.17, "globthr_oracle": 84.43, "zthr_oracle": 84.17, "gap": 75.48, "kmeans2": 95.07, "oracle_k": 97.22}
+RESULT SupViT mjk s3 realall+proxy840_SupViT_eqc {"default": 98.23, "globthr_oracle": 98.38, "zthr_oracle": 89.27, "gap": 90.58, "kmeans2": 98.56, "oracle_k": 99.22}
+RESULT SupViT mjk s3 realall+proxy2400_SupViT_qC2400 {"default": 98.34, "globthr_oracle": 98.51, "zthr_oracle": 89.93, "gap": 89.66, "kmeans2": 98.68, "oracle_k": 99.42}
+
+### exp108/results.log
+RESULT SupViT evalk s1 real {"default": 82.24, "globthr_oracle": 82.46, "zthr_oracle": 82.17, "gap": 70.22, "kmeans2": 91.4, "oracle_k": 96.02}
+RESULT SupViT evalk s1 realall+proxy840_SupViT_eqc {"default": 98.85, "globthr_oracle": 98.94, "zthr_oracle": 87.92, "gap": 84.59, "kmeans2": 97.24, "oracle_k": 99.13}
+RESULT SupViT evalk s1 realall+proxy2400_SupViT_qC2400 {"default": 99.24, "globthr_oracle": 99.36, "zthr_oracle": 88.83, "gap": 90.41, "kmeans2": 98.09, "oracle_k": 99.61}
+RESULT SupViT evalk s2 real {"default": 82.39, "globthr_oracle": 82.66, "zthr_oracle": 82.4, "gap": 69.19, "kmeans2": 91.73, "oracle_k": 96.1}
+RESULT SupViT evalk s2 realall+proxy840_SupViT_eqc {"default": 98.8, "globthr_oracle": 98.94, "zthr_oracle": 88.27, "gap": 87.48, "kmeans2": 97.5, "oracle_k": 99.18}
+RESULT SupViT evalk s2 realall+proxy2400_SupViT_qC2400 {"default": 99.28, "globthr_oracle": 99.32, "zthr_oracle": 89.16, "gap": 88.04, "kmeans2": 98.26, "oracle_k": 99.58}
+RESULT SupViT evalk s3 real {"default": 82.0, "globthr_oracle": 82.36, "zthr_oracle": 82.22, "gap": 69.98, "kmeans2": 91.66, "oracle_k": 95.89}
+RESULT SupViT evalk s3 realall+proxy840_SupViT_eqc {"default": 98.9, "globthr_oracle": 98.95, "zthr_oracle": 87.96, "gap": 86.73, "kmeans2": 97.21, "oracle_k": 99.11}
+RESULT SupViT evalk s3 realall+proxy2400_SupViT_qC2400 {"default": 99.22, "globthr_oracle": 99.33, "zthr_oracle": 89.42, "gap": 89.95, "kmeans2": 98.29, "oracle_k": 99.5}
+RESULT SupViT mjk s1 real {"default": 84.45, "globthr_oracle": 84.61, "zthr_oracle": 84.34, "gap": 76.6, "kmeans2": 95.26, "oracle_k": 97.16}
+RESULT SupViT mjk s1 realall+proxy840_SupViT_eqc {"default": 98.06, "globthr_oracle": 98.28, "zthr_oracle": 89.16, "gap": 91.09, "kmeans2": 98.32, "oracle_k": 99.31}
+RESULT SupViT mjk s1 realall+proxy2400_SupViT_qC2400 {"default": 98.31, "globthr_oracle": 98.38, "zthr_oracle": 89.5, "gap": 87.63, "kmeans2": 98.68, "oracle_k": 99.52}
+RESULT SupViT mjk s2 real {"default": 84.6, "globthr_oracle": 84.66, "zthr_oracle": 84.5, "gap": 75.6, "kmeans2": 95.2, "oracle_k": 97.29}
+RESULT SupViT mjk s2 realall+proxy840_SupViT_eqc {"default": 98.17, "globthr_oracle": 98.33, "zthr_oracle": 89.25, "gap": 90.99, "kmeans2": 98.59, "oracle_k": 99.37}
+RESULT SupViT mjk s2 realall+proxy2400_SupViT_qC2400 {"default": 98.37, "globthr_oracle": 98.5, "zthr_oracle": 89.49, "gap": 92.4, "kmeans2": 98.62, "oracle_k": 99.37}
+RESULT SupViT mjk s3 real {"default": 84.17, "globthr_oracle": 84.43, "zthr_oracle": 84.17, "gap": 75.48, "kmeans2": 95.07, "oracle_k": 97.22}
+RESULT SupViT mjk s3 realall+proxy840_SupViT_eqc {"default": 98.23, "globthr_oracle": 98.38, "zthr_oracle": 89.27, "gap": 90.58, "kmeans2": 98.56, "oracle_k": 99.22}
+RESULT SupViT mjk s3 realall+proxy2400_SupViT_qC2400 {"default": 98.34, "globthr_oracle": 98.51, "zthr_oracle": 89.93, "gap": 89.66, "kmeans2": 98.68, "oracle_k": 99.42}
+RESULT SupViT extk s1 real {"default": 59.67, "globthr_oracle": 60.1, "zthr_oracle": 61.35, "gap": 85.83, "kmeans2": 81.17, "oracle_k": 98.2}
+RESULT SupViT extk s1 realall+proxy840_SupViT_eqc {"default": 98.9, "globthr_oracle": 99.4, "zthr_oracle": 67.1, "gap": 89.2, "kmeans2": 87.83, "oracle_k": 99.45}
+RESULT SupViT extk s1 realall+proxy2400_SupViT_qC2400 {"default": 98.97, "globthr_oracle": 99.05, "zthr_oracle": 68.7, "gap": 91.47, "kmeans2": 89.32, "oracle_k": 99.55}
+RESULT SupViT extk s2 real {"default": 60.05, "globthr_oracle": 60.55, "zthr_oracle": 61.8, "gap": 83.53, "kmeans2": 82.12, "oracle_k": 98.15}
+RESULT SupViT extk s2 realall+proxy840_SupViT_eqc {"default": 98.75, "globthr_oracle": 99.3, "zthr_oracle": 68.35, "gap": 93.67, "kmeans2": 89.93, "oracle_k": 99.4}
+RESULT SupViT extk s2 realall+proxy2400_SupViT_qC2400 {"default": 99.13, "globthr_oracle": 99.3, "zthr_oracle": 68.1, "gap": 93.87, "kmeans2": 91.4, "oracle_k": 99.6}
+RESULT SupViT extk s3 real {"default": 60.07, "globthr_oracle": 60.25, "zthr_oracle": 61.5, "gap": 83.68, "kmeans2": 82.2, "oracle_k": 97.45}
+RESULT SupViT extk s3 realall+proxy840_SupViT_eqc {"default": 99.1, "globthr_oracle": 99.3, "zthr_oracle": 67.6, "gap": 91.28, "kmeans2": 88.32, "oracle_k": 99.5}
+RESULT SupViT extk s3 realall+proxy2400_SupViT_qC2400 {"default": 98.95, "globthr_oracle": 99.25, "zthr_oracle": 68.5, "gap": 94.15, "kmeans2": 89.58, "oracle_k": 99.5}
+RESULT DINO evalk s1 real {"default": 76.86, "globthr_oracle": 77.15, "zthr_oracle": 77.04, "gap": 66.15, "kmeans2": 85.16, "oracle_k": 91.64}
+RESULT DINO evalk s1 realall+proxy140_DINO_eqc {"default": 91.5, "globthr_oracle": 92.06, "zthr_oracle": 79.61, "gap": 68.93, "kmeans2": 88.69, "oracle_k": 93.89}
+RESULT DINO evalk s1 realall+proxy2000_DINO_dcombo {"default": 95.87, "globthr_oracle": 96.09, "zthr_oracle": 84.09, "gap": 66.46, "kmeans2": 94.3, "oracle_k": 97.2}
+RESULT DINO evalk s1 realall+proxy4800_DINO_skC {"default": 99.13, "globthr_oracle": 99.37, "zthr_oracle": 88.15, "gap": 84.8, "kmeans2": 98.39, "oracle_k": 99.55}
+RESULT DINO evalk s2 real {"default": 77.03, "globthr_oracle": 77.07, "zthr_oracle": 77.16, "gap": 67.44, "kmeans2": 85.02, "oracle_k": 91.55}
+RESULT DINO evalk s2 realall+proxy140_DINO_eqc {"default": 91.29, "globthr_oracle": 91.71, "zthr_oracle": 79.54, "gap": 70.29, "kmeans2": 88.84, "oracle_k": 93.74}
+RESULT DINO evalk s2 realall+proxy2000_DINO_dcombo {"default": 95.79, "globthr_oracle": 96.05, "zthr_oracle": 84.28, "gap": 65.27, "kmeans2": 94.46, "oracle_k": 97.48}
+RESULT DINO evalk s2 realall+proxy4800_DINO_skC {"default": 99.06, "globthr_oracle": 99.07, "zthr_oracle": 87.28, "gap": 79.72, "kmeans2": 97.8, "oracle_k": 99.39}
+RESULT DINO evalk s3 real {"default": 76.91, "globthr_oracle": 77.17, "zthr_oracle": 77.19, "gap": 65.66, "kmeans2": 84.94, "oracle_k": 91.83}
+RESULT DINO evalk s3 realall+proxy140_DINO_eqc {"default": 91.56, "globthr_oracle": 91.89, "zthr_oracle": 79.69, "gap": 72.32, "kmeans2": 89.05, "oracle_k": 93.79}
+RESULT DINO evalk s3 realall+proxy2000_DINO_dcombo {"default": 95.54, "globthr_oracle": 95.84, "zthr_oracle": 83.75, "gap": 61.82, "kmeans2": 93.48, "oracle_k": 97.22}
+RESULT DINO evalk s3 realall+proxy4800_DINO_skC {"default": 99.0, "globthr_oracle": 99.16, "zthr_oracle": 86.84, "gap": 76.97, "kmeans2": 97.86, "oracle_k": 99.43}
+RESULT DINO mjk s1 real {"default": 69.7, "globthr_oracle": 69.87, "zthr_oracle": 69.75, "gap": 59.55, "kmeans2": 74.45, "oracle_k": 84.48}
+RESULT DINO mjk s1 realall+proxy140_DINO_eqc {"default": 79.23, "globthr_oracle": 79.22, "zthr_oracle": 71.55, "gap": 61.76, "kmeans2": 76.71, "oracle_k": 86.09}
+RESULT DINO mjk s1 realall+proxy2000_DINO_dcombo {"default": 84.39, "globthr_oracle": 84.43, "zthr_oracle": 75.76, "gap": 62.62, "kmeans2": 82.32, "oracle_k": 90.06}
+RESULT DINO mjk s1 realall+proxy4800_DINO_skC {"default": 88.04, "globthr_oracle": 88.25, "zthr_oracle": 78.44, "gap": 74.75, "kmeans2": 85.65, "oracle_k": 91.81}
+RESULT DINO mjk s2 real {"default": 69.65, "globthr_oracle": 69.74, "zthr_oracle": 69.63, "gap": 61.06, "kmeans2": 73.7, "oracle_k": 84.58}
+RESULT DINO mjk s2 realall+proxy140_DINO_eqc {"default": 78.77, "globthr_oracle": 78.81, "zthr_oracle": 71.41, "gap": 60.78, "kmeans2": 76.79, "oracle_k": 86.42}
+RESULT DINO mjk s2 realall+proxy2000_DINO_dcombo {"default": 84.2, "globthr_oracle": 84.42, "zthr_oracle": 75.57, "gap": 58.75, "kmeans2": 82.35, "oracle_k": 89.95}
+RESULT DINO mjk s2 realall+proxy4800_DINO_skC {"default": 87.89, "globthr_oracle": 88.05, "zthr_oracle": 78.0, "gap": 69.31, "kmeans2": 85.67, "oracle_k": 91.62}
+RESULT DINO mjk s3 real {"default": 69.35, "globthr_oracle": 69.74, "zthr_oracle": 69.4, "gap": 57.91, "kmeans2": 73.44, "oracle_k": 84.64}
+RESULT DINO mjk s3 realall+proxy140_DINO_eqc {"default": 79.43, "globthr_oracle": 79.46, "zthr_oracle": 71.72, "gap": 62.09, "kmeans2": 76.67, "oracle_k": 86.46}
+RESULT DINO mjk s3 realall+proxy2000_DINO_dcombo {"default": 84.46, "globthr_oracle": 84.69, "zthr_oracle": 75.34, "gap": 59.21, "kmeans2": 80.86, "oracle_k": 89.63}
+RESULT DINO mjk s3 realall+proxy4800_DINO_skC {"default": 87.8, "globthr_oracle": 87.8, "zthr_oracle": 77.47, "gap": 68.02, "kmeans2": 84.26, "oracle_k": 91.67}
+RESULT MAE evalk s1 real {"default": 68.23, "globthr_oracle": 68.36, "zthr_oracle": 68.91, "gap": 57.78, "kmeans2": 72.63, "oracle_k": 83.48}
+RESULT MAE evalk s1 realall+proxy468_MAE_eqh {"default": 83.18, "globthr_oracle": 83.68, "zthr_oracle": 72.97, "gap": 61.0, "kmeans2": 78.48, "oracle_k": 87.26}
+RESULT MAE evalk s1 realall+proxy360_MAE_eqc {"default": 81.23, "globthr_oracle": 81.99, "zthr_oracle": 72.09, "gap": 60.54, "kmeans2": 77.02, "oracle_k": 86.47}
+RESULT MAE evalk s1 realall+proxy1200_MAE_mcombo {"default": 79.58, "globthr_oracle": 79.67, "zthr_oracle": 75.39, "gap": 62.71, "kmeans2": 80.66, "oracle_k": 88.89}
+RESULT MAE evalk s1 realall+proxy4000_MAE_skC {"default": 92.55, "globthr_oracle": 92.58, "zthr_oracle": 81.19, "gap": 61.57, "kmeans2": 86.19, "oracle_k": 94.14}
+RESULT MAE evalk s2 real {"default": 68.8, "globthr_oracle": 69.08, "zthr_oracle": 69.13, "gap": 57.66, "kmeans2": 73.3, "oracle_k": 83.82}
+RESULT MAE evalk s2 realall+proxy468_MAE_eqh {"default": 83.13, "globthr_oracle": 83.95, "zthr_oracle": 73.12, "gap": 59.86, "kmeans2": 78.9, "oracle_k": 87.62}
+RESULT MAE evalk s2 realall+proxy360_MAE_eqc {"default": 81.98, "globthr_oracle": 82.59, "zthr_oracle": 72.74, "gap": 58.05, "kmeans2": 78.38, "oracle_k": 86.98}
+RESULT MAE evalk s2 realall+proxy1200_MAE_mcombo {"default": 78.8, "globthr_oracle": 78.87, "zthr_oracle": 74.68, "gap": 62.67, "kmeans2": 79.74, "oracle_k": 88.61}
+RESULT MAE evalk s2 realall+proxy4000_MAE_skC {"default": 92.76, "globthr_oracle": 92.81, "zthr_oracle": 81.13, "gap": 62.31, "kmeans2": 86.23, "oracle_k": 94.09}
+RESULT MAE evalk s3 real {"default": 69.29, "globthr_oracle": 69.31, "zthr_oracle": 69.54, "gap": 57.42, "kmeans2": 73.85, "oracle_k": 83.83}
+RESULT MAE evalk s3 realall+proxy468_MAE_eqh {"default": 82.76, "globthr_oracle": 83.79, "zthr_oracle": 72.73, "gap": 60.75, "kmeans2": 78.05, "oracle_k": 87.27}
+RESULT MAE evalk s3 realall+proxy360_MAE_eqc {"default": 81.83, "globthr_oracle": 82.75, "zthr_oracle": 72.67, "gap": 60.91, "kmeans2": 77.44, "oracle_k": 86.85}
+RESULT MAE evalk s3 realall+proxy1200_MAE_mcombo {"default": 79.69, "globthr_oracle": 79.69, "zthr_oracle": 75.18, "gap": 59.55, "kmeans2": 80.53, "oracle_k": 88.77}
+RESULT MAE evalk s3 realall+proxy4000_MAE_skC {"default": 92.52, "globthr_oracle": 92.57, "zthr_oracle": 81.03, "gap": 67.38, "kmeans2": 86.23, "oracle_k": 94.31}
+RESULT MAE mjk s1 real {"default": 76.46, "globthr_oracle": 76.69, "zthr_oracle": 76.64, "gap": 68.55, "kmeans2": 85.02, "oracle_k": 90.31}
+RESULT MAE mjk s1 realall+proxy468_MAE_eqh {"default": 83.56, "globthr_oracle": 84.02, "zthr_oracle": 78.41, "gap": 67.75, "kmeans2": 86.58, "oracle_k": 91.55}
+RESULT MAE mjk s1 realall+proxy360_MAE_eqc {"default": 83.08, "globthr_oracle": 83.69, "zthr_oracle": 78.12, "gap": 67.9, "kmeans2": 86.21, "oracle_k": 91.32}
+RESULT MAE mjk s1 realall+proxy1200_MAE_mcombo {"default": 83.86, "globthr_oracle": 84.21, "zthr_oracle": 80.34, "gap": 72.01, "kmeans2": 88.09, "oracle_k": 92.59}
+RESULT MAE mjk s1 realall+proxy4000_MAE_skC {"default": 86.5, "globthr_oracle": 87.04, "zthr_oracle": 81.3, "gap": 70.28, "kmeans2": 89.41, "oracle_k": 93.75}
+RESULT MAE mjk s2 real {"default": 76.92, "globthr_oracle": 77.04, "zthr_oracle": 76.89, "gap": 67.68, "kmeans2": 85.17, "oracle_k": 90.5}
+RESULT MAE mjk s2 realall+proxy468_MAE_eqh {"default": 83.62, "globthr_oracle": 84.03, "zthr_oracle": 78.08, "gap": 70.39, "kmeans2": 86.08, "oracle_k": 91.41}
+RESULT MAE mjk s2 realall+proxy360_MAE_eqc {"default": 83.55, "globthr_oracle": 83.99, "zthr_oracle": 78.1, "gap": 68.9, "kmeans2": 86.66, "oracle_k": 91.59}
+RESULT MAE mjk s2 realall+proxy1200_MAE_mcombo {"default": 83.77, "globthr_oracle": 84.23, "zthr_oracle": 80.06, "gap": 71.73, "kmeans2": 88.08, "oracle_k": 92.49}
+RESULT MAE mjk s2 realall+proxy4000_MAE_skC {"default": 86.64, "globthr_oracle": 87.34, "zthr_oracle": 81.22, "gap": 68.73, "kmeans2": 89.35, "oracle_k": 93.89}
+RESULT MAE mjk s3 real {"default": 76.84, "globthr_oracle": 77.09, "zthr_oracle": 77.08, "gap": 68.5, "kmeans2": 84.87, "oracle_k": 90.48}
+RESULT MAE mjk s3 realall+proxy468_MAE_eqh {"default": 83.62, "globthr_oracle": 84.33, "zthr_oracle": 78.25, "gap": 68.58, "kmeans2": 86.78, "oracle_k": 91.64}
+RESULT MAE mjk s3 realall+proxy360_MAE_eqc {"default": 83.26, "globthr_oracle": 83.71, "zthr_oracle": 78.08, "gap": 68.98, "kmeans2": 86.39, "oracle_k": 91.51}
+RESULT MAE mjk s3 realall+proxy1200_MAE_mcombo {"default": 83.83, "globthr_oracle": 84.32, "zthr_oracle": 80.28, "gap": 69.16, "kmeans2": 88.52, "oracle_k": 92.69}
+RESULT MAE mjk s3 realall+proxy4000_MAE_skC {"default": 86.3, "globthr_oracle": 86.74, "zthr_oracle": 81.03, "gap": 68.04, "kmeans2": 89.46, "oracle_k": 93.5}
+RESULT ResNet evalk s1 real {"default": 85.33, "globthr_oracle": 85.69, "zthr_oracle": 85.58, "gap": 75.85, "kmeans2": 97.52, "oracle_k": 98.46}
+RESULT ResNet evalk s1 realall+proxy101_ResNet_eqh {"default": 95.68, "globthr_oracle": 95.79, "zthr_oracle": 85.87, "gap": 74.87, "kmeans2": 97.71, "oracle_k": 98.6}
+RESULT ResNet evalk s1 realall+proxy80_ResNet_eqc {"default": 95.11, "globthr_oracle": 95.25, "zthr_oracle": 85.7, "gap": 68.01, "kmeans2": 97.88, "oracle_k": 98.74}
+RESULT ResNet evalk s1 realall+proxy800_ResNet_rcombo {"default": 98.27, "globthr_oracle": 98.29, "zthr_oracle": 87.63, "gap": 56.88, "kmeans2": 97.63, "oracle_k": 99.26}
+RESULT ResNet evalk s1 realall+proxy1600_ResNet_skB {"default": 99.44, "globthr_oracle": 99.46, "zthr_oracle": 88.77, "gap": 83.44, "kmeans2": 99.38, "oracle_k": 99.74}
+RESULT ResNet evalk s2 real {"default": 85.38, "globthr_oracle": 85.72, "zthr_oracle": 85.35, "gap": 81.76, "kmeans2": 97.14, "oracle_k": 98.29}
+RESULT ResNet evalk s2 realall+proxy101_ResNet_eqh {"default": 95.77, "globthr_oracle": 95.92, "zthr_oracle": 86.26, "gap": 59.46, "kmeans2": 97.47, "oracle_k": 98.89}
+RESULT ResNet evalk s2 realall+proxy80_ResNet_eqc {"default": 95.44, "globthr_oracle": 95.55, "zthr_oracle": 86.19, "gap": 52.24, "kmeans2": 92.94, "oracle_k": 98.87}
+RESULT ResNet evalk s2 realall+proxy800_ResNet_rcombo {"default": 98.01, "globthr_oracle": 98.05, "zthr_oracle": 87.55, "gap": 71.48, "kmeans2": 98.23, "oracle_k": 99.23}
+RESULT ResNet evalk s2 realall+proxy1600_ResNet_skB {"default": 99.15, "globthr_oracle": 99.12, "zthr_oracle": 88.52, "gap": 75.83, "kmeans2": 98.73, "oracle_k": 99.6}
+RESULT ResNet evalk s3 real {"default": 85.54, "globthr_oracle": 85.73, "zthr_oracle": 85.47, "gap": 76.41, "kmeans2": 97.23, "oracle_k": 98.28}
+RESULT ResNet evalk s3 realall+proxy101_ResNet_eqh {"default": 96.02, "globthr_oracle": 96.16, "zthr_oracle": 86.74, "gap": 71.14, "kmeans2": 98.03, "oracle_k": 98.8}
+RESULT ResNet evalk s3 realall+proxy80_ResNet_eqc {"default": 95.3, "globthr_oracle": 95.44, "zthr_oracle": 86.58, "gap": 80.58, "kmeans2": 98.16, "oracle_k": 98.85}
+RESULT ResNet evalk s3 realall+proxy800_ResNet_rcombo {"default": 98.13, "globthr_oracle": 98.12, "zthr_oracle": 87.22, "gap": 57.39, "kmeans2": 97.72, "oracle_k": 99.21}
+RESULT ResNet evalk s3 realall+proxy1600_ResNet_skB {"default": 99.06, "globthr_oracle": 99.06, "zthr_oracle": 88.59, "gap": 81.03, "kmeans2": 98.96, "oracle_k": 99.61}
+RESULT ResNet mjk s1 real {"default": 84.48, "globthr_oracle": 85.04, "zthr_oracle": 84.59, "gap": 81.15, "kmeans2": 95.6, "oracle_k": 97.57}
+RESULT ResNet mjk s1 realall+proxy101_ResNet_eqh {"default": 92.15, "globthr_oracle": 92.18, "zthr_oracle": 85.04, "gap": 75.19, "kmeans2": 95.73, "oracle_k": 97.75}
+RESULT ResNet mjk s1 realall+proxy80_ResNet_eqc {"default": 91.69, "globthr_oracle": 91.74, "zthr_oracle": 85.28, "gap": 71.3, "kmeans2": 95.99, "oracle_k": 97.75}
+RESULT ResNet mjk s1 realall+proxy800_ResNet_rcombo {"default": 96.26, "globthr_oracle": 96.46, "zthr_oracle": 86.8, "gap": 60.22, "kmeans2": 96.04, "oracle_k": 98.53}
+RESULT ResNet mjk s1 realall+proxy1600_ResNet_skB {"default": 97.4, "globthr_oracle": 97.76, "zthr_oracle": 88.33, "gap": 83.59, "kmeans2": 97.44, "oracle_k": 98.95}
+RESULT ResNet mjk s2 real {"default": 84.7, "globthr_oracle": 84.86, "zthr_oracle": 84.67, "gap": 77.62, "kmeans2": 95.59, "oracle_k": 97.62}
+RESULT ResNet mjk s2 realall+proxy101_ResNet_eqh {"default": 92.47, "globthr_oracle": 92.47, "zthr_oracle": 85.0, "gap": 60.86, "kmeans2": 95.3, "oracle_k": 97.94}
+RESULT ResNet mjk s2 realall+proxy80_ResNet_eqc {"default": 92.09, "globthr_oracle": 92.1, "zthr_oracle": 85.15, "gap": 59.41, "kmeans2": 92.64, "oracle_k": 97.96}
+RESULT ResNet mjk s2 realall+proxy800_ResNet_rcombo {"default": 95.86, "globthr_oracle": 96.0, "zthr_oracle": 87.17, "gap": 75.17, "kmeans2": 96.76, "oracle_k": 98.61}
+RESULT ResNet mjk s2 realall+proxy1600_ResNet_skB {"default": 97.15, "globthr_oracle": 97.29, "zthr_oracle": 88.22, "gap": 76.77, "kmeans2": 97.32, "oracle_k": 98.91}
+RESULT ResNet mjk s3 real {"default": 84.74, "globthr_oracle": 84.9, "zthr_oracle": 84.72, "gap": 73.8, "kmeans2": 95.28, "oracle_k": 97.49}
+RESULT ResNet mjk s3 realall+proxy101_ResNet_eqh {"default": 92.35, "globthr_oracle": 92.42, "zthr_oracle": 85.78, "gap": 71.49, "kmeans2": 96.16, "oracle_k": 98.0}
+RESULT ResNet mjk s3 realall+proxy80_ResNet_eqc {"default": 91.71, "globthr_oracle": 91.7, "zthr_oracle": 85.4, "gap": 79.06, "kmeans2": 95.85, "oracle_k": 97.89}
+RESULT ResNet mjk s3 realall+proxy800_ResNet_rcombo {"default": 96.09, "globthr_oracle": 96.13, "zthr_oracle": 87.09, "gap": 61.97, "kmeans2": 96.23, "oracle_k": 98.63}
+RESULT ResNet mjk s3 realall+proxy1600_ResNet_skB {"default": 97.12, "globthr_oracle": 97.2, "zthr_oracle": 88.2, "gap": 78.83, "kmeans2": 97.32, "oracle_k": 98.95}

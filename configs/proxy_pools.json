@@ -1,0 +1,1476 @@
+{
+ "_doc": "Proxy pools and other generated models. Generate each with `python -m rootproxies.train_models --tree <tree> <train_models_args> --new a:b --tag <tag>{a:04d}-{b-1:04d}` for chunks covering `range` (or `--real a:b` where range says so). Results do not depend on the chunking: label sets and training seeds are fixed per position. Displacements are saved at every step in --save-steps (default: --steps). `steps_used`: saved lengths that enter a training set or analysis. All proxies use the tree's learning rate and weight decay at a constant learning rate (configs/trees.json) unless --cosine, --lr-mult, --mj-short or --mj-random is given.",
+ "pools": {
+  "SupViT_plain50": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --save-steps 100,200",
+   "n_models": 1600,
+   "range": "0:1600",
+   "description": "matched proxies (k=50), plain 200 steps (30% of a leaf)",
+   "used_in": [
+    "tab:main",
+    "tab:coverage",
+    "tab:selection",
+    "tab:seeds",
+    "tab:baug",
+    "tab:diag"
+   ],
+   "steps_used": [
+    100,
+    200
+   ]
+  },
+  "SupViT_plainkmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --save-steps 100,200 --k-mix 10:90",
+   "n_models": 1600,
+   "range": "0:1600",
+   "description": "mixed-k proxies, plain 200 steps (saved at 50/100/200 for positions 0-399)",
+   "used_in": [
+    "tab:budget",
+    "fig:length",
+    "tab:selection",
+    "tab:coverage (count control qD2400)",
+    "tab:baug"
+   ],
+   "steps_used": [
+    50,
+    100,
+    200
+   ],
+   "generation_chunks": [
+    {
+     "range": "0:400",
+     "train_models_args": "--steps 200 --save-steps 50,100,200 --k-mix 10:90"
+    },
+    {
+     "range": "400:1600",
+     "train_models_args": "--steps 200 --save-steps 100,200 --k-mix 10:90"
+    }
+   ]
+  },
+  "SupViT_plainkmixL": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --save-steps 200,300,400 --k-mix 10:90",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies of the main pool, plain 400 steps (60%); same label sets and seeds as SupViT_plainkmix",
+   "used_in": [
+    "tab:main",
+    "tab:coverage",
+    "tab:budget",
+    "fig:length",
+    "tab:selection",
+    "tab:lr",
+    "tab:diag"
+   ],
+   "steps_used": [
+    300,
+    400
+   ]
+  },
+  "SupViT_pfrmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-mix 10:90 --frac-mix 0.02:1",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-fraction proxies of the main pool: k~U[10,90], image fraction logU[0.02,1]; same label sets and seeds as SupViT_plainkmix 0-399",
+   "used_in": [
+    "tab:main",
+    "tab:coverage",
+    "tab:theory_shortcut",
+    "tab:baug",
+    "tab:diag"
+   ]
+  },
+  "SupViT_pimmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-mix 10:90 --imb-mix 1:100",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "imbalance-varied proxies (class-size ratio logU[1,100]) added in qE2800",
+   "used_in": [
+    "tab:imb",
+    "tab:diag23"
+   ]
+  },
+  "SupViT_lpft15new": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 100 --head-steps 200",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "matched LP-FT proxies, 200 head + 100 backbone steps",
+   "used_in": [
+    "tab:diag23",
+    "app:ablations (recipe imitation)"
+   ]
+  },
+  "SupViT_lpft5new": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 33 --head-steps 200",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "matched LP-FT proxies, 200 head + 33 backbone steps",
+   "used_in": [
+    "tab:selection (LP-FT+33)"
+   ]
+  },
+  "SupViT_lf50": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --head-steps 200 --save-steps 200",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "matched LP-FT proxies, 200 head + 200 backbone steps",
+   "used_in": [
+    "tab:selection (LP-FT+200)"
+   ]
+  },
+  "SupViT_lpft15kmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 100 --head-steps 200 --k-mix 10:90",
+   "n_models": 800,
+   "range": "0:800",
+   "description": "mixed-k LP-FT proxies, 200 head + 100 steps",
+   "used_in": [
+    "tab:calib",
+    "tab:selection (mixed-k pool size)",
+    "tab:sc",
+    "tab:diag23",
+    "app:ablations"
+   ]
+  },
+  "SupViT_lpftkmixS": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 100 --head-steps 200 --save-steps 25,50,100 --k-mix 10:90",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k LP-FT proxies saved at 25/50/100 backbone steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection (LP-FT+50/100)"
+   ],
+   "steps_used": [
+    25,
+    50,
+    100
+   ]
+  },
+  "SupViT_lfkmixL": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --head-steps 200 --save-steps 200,400 --k-mix 10:90",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k LP-FT proxies, 200 head + 200/400 steps",
+   "used_in": [
+    "fig:length",
+    "app:recipes (plain vs LP-FT)"
+   ],
+   "steps_used": [
+    200,
+    400
+   ]
+  },
+  "SupViT_lpft15k20": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 100 --head-steps 200 --k-classes 20",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "k=20-only LP-FT proxies (false-alarm probe of the diagnostic)",
+   "used_in": [
+    "tab:diag23"
+   ]
+  },
+  "SupViT_lpft15kwide": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 100 --head-steps 200 --k-mix 5:95",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k LP-FT proxies with k~U[5,95]",
+   "used_in": [
+    "app:ablations (class-count range)"
+   ]
+  },
+  "SupViT_lpft15mjkmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 100 --head-steps 200 --mj-short --k-mix 10:90",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k LP-FT proxies with per-proxy Model-J-style random lr/wd/scheduler/crop/flip",
+   "used_in": [
+    "app:ablations (recipe imitation)",
+    "tab:diag23 (mj50mjkmix)"
+   ]
+  },
+  "SupViT_lpft15mj50": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 100 --head-steps 200 --mj-short",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "matched LP-FT proxies with per-proxy Model-J-style random recipes",
+   "used_in": [
+    "app:ablations (recipe imitation: 97.41 -> 96.71)",
+    "tab:diag23 (mj50mjkmix)"
+   ]
+  },
+  "SupViT_lrm03kmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --k-mix 10:90 --lr-mult 0.3",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies at 0.3 x the tree learning rate (same label sets and seeds as SupViT_plainkmixL)",
+   "used_in": [
+    "tab:lr"
+   ]
+  },
+  "SupViT_lrm3kmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --k-mix 10:90 --lr-mult 3",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies at 3 x the tree learning rate (same label sets and seeds as SupViT_plainkmixL)",
+   "used_in": [
+    "tab:lr"
+   ]
+  },
+  "SupViT_full50": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine",
+   "n_models": 480,
+   "range": "0:480",
+   "description": "full-length fixed-recipe leaves, k=50 (equal-compute baseline)",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:joint"
+   ]
+  },
+  "SupViT_fullkmix": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-mix 10:90 --list-seed 8900 --seed-base 890000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "full-length fixed-recipe leaves, k~U[10,90]",
+   "used_in": [
+    "tab:main (eqc)",
+    "tab:budget",
+    "fig:length (square)",
+    "tab:diag23"
+   ]
+  },
+  "SupViT_fullfr": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 666 --cosine --k-mix 10:90 --frac-mix 0.02:1",
+   "n_models": 120,
+   "range": "0:120",
+   "description": "full-length fixed-recipe leaves, k~U[10,90] and fraction logU[0.02,1]",
+   "used_in": [
+    "tab:main (eqc)"
+   ]
+  },
+  "SupViT_dgfr": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-mix 10:90 --frac-mix 0.02:1 --list-seed 8891 --seed-base 889100",
+   "n_models": 100,
+   "range": "0:100",
+   "description": "diagnostic proxies, data-fraction axis (never trained on)",
+   "used_in": [
+    "tab:diag",
+    "tab:diag23",
+    "tab:diagwithin"
+   ]
+  },
+  "SupViT_dgimb": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-mix 10:90 --imb-mix 1:100 --list-seed 8890 --seed-base 889000",
+   "n_models": 100,
+   "range": "0:100",
+   "description": "diagnostic proxies, class-imbalance axis (never trained on)",
+   "used_in": [
+    "tab:diag",
+    "tab:diag23",
+    "tab:diagwithin"
+   ]
+  },
+  "SupViT_pvalk": {
+   "tree": "SupViT",
+   "train_models_args": "--mj-short --steps 200 --k-mix 10:90 --list-seed 8921 --seed-base 892100",
+   "n_models": 100,
+   "range": "0:100",
+   "description": "held-out validation proxies for recipe selection (k axis), random Model-J-style recipes",
+   "used_in": [
+    "app:recipes (choices that validation cannot make)"
+   ]
+  },
+  "SupViT_pvalf": {
+   "tree": "SupViT",
+   "train_models_args": "--mj-short --steps 200 --k-mix 10:90 --frac-mix 0.02:1 --list-seed 8922 --seed-base 892200",
+   "n_models": 100,
+   "range": "0:100",
+   "description": "held-out validation proxies (k and data-fraction axes)",
+   "used_in": [
+    "app:recipes (85.28 / 86.94 / 84.80)"
+   ]
+  },
+  "SupViT_r1m50": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-list 50 --list-seed 9113 --seed-base 913000",
+   "n_models": 1600,
+   "range": "0:1600",
+   "description": "independently regenerated main pool, replicate 1 (matched)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "SupViT_r1km": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --k-mix 10:90 --list-seed 9114 --seed-base 914000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "independently regenerated main pool, replicate 1 (mixed-k)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "SupViT_r1fr": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-mix 10:90 --frac-mix 0.02:1 --list-seed 9114 --seed-base 914000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "independently regenerated main pool, replicate 1 (mixed-fraction, same label sets and seeds as the mixed-k replicate)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "SupViT_r2m50": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-list 50 --list-seed 9123 --seed-base 923000",
+   "n_models": 1600,
+   "range": "0:1600",
+   "description": "independently regenerated main pool, replicate 2 (matched)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "SupViT_r2km": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --k-mix 10:90 --list-seed 9124 --seed-base 924000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "independently regenerated main pool, replicate 2 (mixed-k)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "SupViT_r2fr": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --k-mix 10:90 --frac-mix 0.02:1 --list-seed 9124 --seed-base 924000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "independently regenerated main pool, replicate 2 (mixed-fraction, same label sets and seeds as the mixed-k replicate)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "DINO_new": {
+   "tree": "DINO",
+   "train_models_args": "--steps 100",
+   "n_models": 2000,
+   "range": "0:2000",
+   "description": "matched proxies (k=50), plain 100 steps (5%); positions 1600-1999 only for the count control DINO_hctl",
+   "used_in": [
+    "tab:main",
+    "tab:selection",
+    "tab:scaling",
+    "tab:trees",
+    "tab:frac_trees",
+    "tab:shadow (proxies only)"
+   ]
+  },
+  "DINO_pkmixL": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --save-steps 150,300 --k-mix 10:90",
+   "n_models": 3200,
+   "range": "0:3200",
+   "description": "mixed-k proxies, plain 300 steps (15%); step 150 = the 'clean' row of tab:robust",
+   "used_in": [
+    "tab:main",
+    "tab:scaling",
+    "tab:budget_dino",
+    "tab:selection",
+    "tab:calib (text)",
+    "tab:mjeqc",
+    "tab:robust",
+    "tab:theory_shortcut"
+   ],
+   "steps_used": [
+    150,
+    300
+   ]
+  },
+  "DINO_pfrmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --k-mix 10:90 --frac-mix 0.02:1",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-fraction proxies (same label sets and seeds as DINO_pkmixL 0-399)",
+   "used_in": [
+    "tab:frac_trees",
+    "tab:diag",
+    "tab:theory_shortcut"
+   ]
+  },
+  "DINO_pfrlow": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --k-mix 10:90 --frac-mix 0.02:0.1 --seed-base 730000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "low-fraction proxies (fraction logU[0.02,0.1])",
+   "used_in": [
+    "tab:frac_trees (low-fraction)"
+   ]
+  },
+  "DINO_full50": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine",
+   "n_models": 80,
+   "range": "0:80",
+   "description": "full-length fixed-recipe leaves, k=50",
+   "used_in": [
+    "tab:main (eqc)"
+   ]
+  },
+  "DINO_fullkmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 1998 --cosine --k-mix 10:90 --list-seed 8820 --seed-base 883000",
+   "n_models": 240,
+   "range": "0:240",
+   "description": "full-length fixed-recipe leaves, k~U[10,90]",
+   "used_in": [
+    "tab:main (eqc)",
+    "tab:budget_dino"
+   ]
+  },
+  "DINO_mjfull50": {
+   "tree": "DINO",
+   "train_models_args": "--mj-random --seed-base 896000",
+   "n_models": 95,
+   "range": "0:95",
+   "description": "full-length leaves with per-leaf random Model-J-style recipes, k=50",
+   "used_in": [
+    "tab:mjeqc",
+    "tab:e4"
+   ]
+  },
+  "DINO_mjfullkm": {
+   "tree": "DINO",
+   "train_models_args": "--mj-random --k-mix 10:90 --seed-base 896500",
+   "n_models": 70,
+   "range": "0:70",
+   "description": "full-length random-recipe leaves, k~U[10,90]",
+   "used_in": [
+    "tab:mjeqc",
+    "tab:e4"
+   ]
+  },
+  "DINO_mjkmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --save-steps 150,300 --k-mix 10:90 --mj-short",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies with per-proxy random Model-J-style recipes",
+   "used_in": [
+    "tab:mjeqc"
+   ]
+  },
+  "DINO_dgfr": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --k-mix 10:90 --frac-mix 0.02:1 --list-seed 8893 --seed-base 889300",
+   "n_models": 100,
+   "range": "0:100",
+   "description": "diagnostic proxies, data-fraction axis",
+   "used_in": [
+    "tab:diag"
+   ]
+  },
+  "DINO_dgimb": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --k-mix 10:90 --imb-mix 1:100 --list-seed 8892 --seed-base 889200",
+   "n_models": 100,
+   "range": "0:100",
+   "description": "diagnostic proxies, class-imbalance axis",
+   "used_in": [
+    "tab:diag"
+   ]
+  },
+  "DINO_r1m50": {
+   "tree": "DINO",
+   "train_models_args": "--steps 100 --k-list 50 --list-seed 9111 --seed-base 911000",
+   "n_models": 1600,
+   "range": "0:1600",
+   "description": "regenerated main pool, replicate 1 (matched)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "DINO_r1km": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --k-mix 10:90 --list-seed 9112 --seed-base 912000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "regenerated main pool, replicate 1 (mixed-k)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "DINO_r2m50": {
+   "tree": "DINO",
+   "train_models_args": "--steps 100 --k-list 50 --list-seed 9121 --seed-base 921000",
+   "n_models": 1600,
+   "range": "0:1600",
+   "description": "regenerated main pool, replicate 2 (matched)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "DINO_r2km": {
+   "tree": "DINO",
+   "train_models_args": "--steps 300 --k-mix 10:90 --list-seed 9122 --seed-base 922000",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "regenerated main pool, replicate 2 (mixed-k)",
+   "used_in": [
+    "tab:regen"
+   ]
+  },
+  "DINO_stSkmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 150 --k-mix 10:90 --start SupViT",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies started from the SupViT root (wrong root)",
+   "used_in": [
+    "tab:robust"
+   ]
+  },
+  "DINO_stMkmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 150 --k-mix 10:90 --start MAE",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies started from the MAE root (wrong root)",
+   "used_in": [
+    "tab:robust"
+   ]
+  },
+  "DINO_corkmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 150 --k-mix 10:90 --corrupt gray,noise,blur",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies on corrupted images",
+   "used_in": [
+    "tab:robust"
+   ]
+  },
+  "DINO_lnkmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 150 --k-mix 10:90 --label-noise 0.3",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies with 30% wrong labels",
+   "used_in": [
+    "tab:robust"
+   ]
+  },
+  "DINO_synkmix": {
+   "tree": "DINO",
+   "train_models_args": "--steps 150 --k-mix 10:90 --image-file $RP_DATA/synth_sdturbo_500.pt",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies on SD-Turbo images generated from class names (analysis/generate_class_name_images.py)",
+   "used_in": [
+    "tab:robust"
+   ]
+  },
+  "MAE_new": {
+   "tree": "MAE",
+   "train_models_args": "--steps 100",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "matched plain 100-step proxies (rejected: carry almost no label-set signal on MAE)",
+   "used_in": [
+    "app:recipes (plain vs LP-FT)"
+   ],
+   "notes": "Retrieval figures for plain-100 vs LP-FT-100 MAE proxies (14% / 77%) come from earlier analyses; see results README."
+  },
+  "MAE_lpftnew": {
+   "tree": "MAE",
+   "train_models_args": "--steps 100 --head-steps 200",
+   "n_models": 800,
+   "range": "0:800",
+   "description": "matched LP-FT proxies, 200 head + 100 steps (15%)",
+   "used_in": [
+    "tab:main",
+    "tab:selection",
+    "tab:scaling",
+    "tab:frac_trees",
+    "tab:shadow (proxies only)"
+   ]
+  },
+  "MAE_lfkmix": {
+   "tree": "MAE",
+   "train_models_args": "--steps 400 --head-steps 200 --save-steps 200,400 --k-mix 10:90",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k LP-FT proxies of the main pool (200 head + 400 steps)",
+   "used_in": [
+    "tab:main",
+    "tab:selection",
+    "tab:trees",
+    "tab:diag"
+   ],
+   "steps_used": [
+    200,
+    400
+   ]
+  },
+  "MAE_plkmix": {
+   "tree": "MAE",
+   "train_models_args": "--steps 300 --save-steps 150,300 --k-mix 10:90",
+   "n_models": 3200,
+   "range": "0:3200",
+   "description": "mixed-k plain 300-step proxies (larger pool)",
+   "used_in": [
+    "tab:main (larger)",
+    "tab:scaling",
+    "tab:selection",
+    "tab:mjeqc",
+    "tab:trees",
+    "tab:theory_shortcut"
+   ],
+   "steps_used": [
+    150,
+    300
+   ]
+  },
+  "MAE_pfrmix": {
+   "tree": "MAE",
+   "train_models_args": "--steps 300 --k-mix 10:90 --frac-mix 0.02:1",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-fraction proxies (same label sets and seeds as MAE_plkmix 0-399)",
+   "used_in": [
+    "tab:frac_trees",
+    "tab:diag",
+    "tab:theory_shortcut"
+   ]
+  },
+  "MAE_full50": {
+   "tree": "MAE",
+   "train_models_args": "--steps 666 --cosine",
+   "n_models": 160,
+   "range": "0:160",
+   "description": "full-length fixed-recipe leaves, k=50 (156 used in eqh, 120 in eqc)",
+   "used_in": [
+    "tab:main (eqh)",
+    "tab:metrics",
+    "tab:joint"
+   ]
+  },
+  "MAE_fullkmix": {
+   "tree": "MAE",
+   "train_models_args": "--steps 666 --cosine --k-mix 10:90",
+   "n_models": 315,
+   "range": "0:315",
+   "description": "full-length fixed-recipe leaves, k~U[10,90] (312 used in eqh, 240 in eqc, 200 in fcombo)",
+   "used_in": [
+    "tab:main (eqh)",
+    "app:recipes (plain mixed-k at full length)"
+   ]
+  },
+  "MAE_lcfull": {
+   "tree": "MAE",
+   "train_models_args": "--steps 666 --cosine --head-steps 200 --k-mix 10:90",
+   "n_models": 200,
+   "range": "0:200",
+   "description": "full-length LP-FT mixed-k leaves",
+   "used_in": [
+    "app:recipes (LP-FT mutes large k even at full length)"
+   ]
+  },
+  "MAE_mjfull50": {
+   "tree": "MAE",
+   "train_models_args": "--mj-random --seed-base 896200",
+   "n_models": 50,
+   "range": "0:50",
+   "description": "full-length random-recipe leaves, k=50",
+   "used_in": [
+    "tab:mjeqc",
+    "tab:e4"
+   ]
+  },
+  "MAE_mjfullkm": {
+   "tree": "MAE",
+   "train_models_args": "--mj-random --k-mix 10:90 --seed-base 896700",
+   "n_models": 95,
+   "range": "0:95",
+   "description": "full-length random-recipe leaves, k~U[10,90]",
+   "used_in": [
+    "tab:mjeqc",
+    "tab:e4"
+   ]
+  },
+  "MAE_mjkmix": {
+   "tree": "MAE",
+   "train_models_args": "--steps 300 --save-steps 150,300 --k-mix 10:90 --mj-short",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "mixed-k proxies with per-proxy random Model-J-style recipes",
+   "used_in": [
+    "tab:mjeqc"
+   ]
+  },
+  "MAE_dgfr": {
+   "tree": "MAE",
+   "train_models_args": "--steps 300 --k-mix 10:90 --frac-mix 0.02:1 --list-seed 8894 --seed-base 889400",
+   "n_models": 100,
+   "range": "0:100",
+   "description": "diagnostic proxies, data-fraction axis",
+   "used_in": [
+    "tab:diag"
+   ]
+  },
+  "ResNet_lpft5new": {
+   "tree": "ResNet",
+   "train_models_args": "--steps 117 --head-steps 200",
+   "n_models": 400,
+   "range": "0:400",
+   "description": "matched LP-FT proxies, 200 head + 117 steps (5%)",
+   "used_in": [
+    "tab:main",
+    "tab:trees",
+    "tab:scaling"
+   ]
+  },
+  "ResNet_lfkmix": {
+   "tree": "ResNet",
+   "train_models_args": "--steps 350 --head-steps 200 --save-steps 175,350 --k-mix 10:90",
+   "n_models": 1200,
+   "range": "0:1200",
+   "description": "mixed-k LP-FT proxies, 200 head + 350 steps (15%)",
+   "used_in": [
+    "tab:main",
+    "tab:selection",
+    "tab:scaling",
+    "tab:trees"
+   ],
+   "steps_used": [
+    175,
+    350
+   ]
+  },
+  "ResNet_full50": {
+   "tree": "ResNet",
+   "train_models_args": "--steps 2331 --cosine",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "full-length fixed-recipe leaves, k=50",
+   "used_in": [
+    "tab:main (eqh)"
+   ]
+  },
+  "ResNet_fullkmix": {
+   "tree": "ResNet",
+   "train_models_args": "--steps 2331 --cosine --k-mix 10:90",
+   "n_models": 80,
+   "range": "0:80",
+   "description": "full-length fixed-recipe leaves, k~U[10,90] (76 used in eqh, 60 in eqc)",
+   "used_in": [
+    "tab:main (eqh)"
+   ]
+  },
+  "SupViT_rret": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 200 --save-steps 50,100,200",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "matched-recipe proxies on the label sets of the first 200 Model-J training leaves (seed-0 order; --real 0:200); retrieval of the real leaf",
+   "used_in": [
+    "tab:theory_size",
+    "app:trajectory (retrieval)",
+    "fig:theory"
+   ]
+  },
+  "SupViT_LP": {
+   "tree": "SupViT",
+   "train_models_args": "--head-steps 200 --steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps after training the head first (aligned head)",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_LP<TREE> for non-SupViT trees and renamed to <TREE>_LP."
+  },
+  "SupViT_RH": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps with a random head",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_RH<TREE> for non-SupViT trees and renamed to <TREE>_RH."
+  },
+  "DINO_rret": {
+   "tree": "DINO",
+   "train_models_args": "--steps 100 --save-steps 50,100",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "matched-recipe proxies on the label sets of the first 200 Model-J training leaves (seed-0 order; --real 0:200); retrieval of the real leaf",
+   "used_in": [
+    "tab:theory_size",
+    "app:trajectory (retrieval)",
+    "fig:theory"
+   ]
+  },
+  "DINO_LP": {
+   "tree": "DINO",
+   "train_models_args": "--head-steps 200 --steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps after training the head first (aligned head)",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_LP<TREE> for non-SupViT trees and renamed to <TREE>_LP."
+  },
+  "DINO_RH": {
+   "tree": "DINO",
+   "train_models_args": "--steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps with a random head",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_RH<TREE> for non-SupViT trees and renamed to <TREE>_RH."
+  },
+  "MAE_rret": {
+   "tree": "MAE",
+   "train_models_args": "--steps 100 --head-steps 200 --save-steps 50,100",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "matched-recipe proxies on the label sets of the first 200 Model-J training leaves (seed-0 order; --real 0:200); retrieval of the real leaf",
+   "used_in": [
+    "tab:theory_size",
+    "app:trajectory (retrieval)",
+    "fig:theory"
+   ]
+  },
+  "MAE_LP": {
+   "tree": "MAE",
+   "train_models_args": "--head-steps 200 --steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps after training the head first (aligned head)",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_LP<TREE> for non-SupViT trees and renamed to <TREE>_LP."
+  },
+  "MAE_RH": {
+   "tree": "MAE",
+   "train_models_args": "--steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps with a random head",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_RH<TREE> for non-SupViT trees and renamed to <TREE>_RH."
+  },
+  "ResNet_rret": {
+   "tree": "ResNet",
+   "train_models_args": "--steps 117 --head-steps 200 --save-steps 58,117",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "matched-recipe proxies on the label sets of the first 200 Model-J training leaves (seed-0 order; --real 0:200); retrieval of the real leaf",
+   "used_in": [
+    "tab:theory_size",
+    "app:trajectory (retrieval)",
+    "fig:theory"
+   ]
+  },
+  "ResNet_LP": {
+   "tree": "ResNet",
+   "train_models_args": "--head-steps 200 --steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps after training the head first (aligned head)",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_LP<TREE> for non-SupViT trees and renamed to <TREE>_LP."
+  },
+  "ResNet_RH": {
+   "tree": "ResNet",
+   "train_models_args": "--steps 20 --save-steps 1,2,5,10,20",
+   "n_models": 200,
+   "range": "--real 0:200",
+   "description": "first AdamW steps with a random head",
+   "used_in": [
+    "fig:theory (a)"
+   ],
+   "notes": "Originally generated under the tag SupViT_RH<TREE> for non-SupViT trees and renamed to <TREE>_RH."
+  },
+  "SupViT_tau05": {
+   "tree": "SupViT",
+   "train_models_args": "--lr-mult 0.5 --steps 400 --save-steps 100,200,400",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of SupViT_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "SupViT_tau2x": {
+   "tree": "SupViT",
+   "train_models_args": "--lr-mult 2 --steps 100 --save-steps 25,50,100",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of SupViT_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "SupViT_tau4x": {
+   "tree": "SupViT",
+   "train_models_args": "--lr-mult 4 --steps 50 --save-steps 12,25,50",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of SupViT_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "SupViT_tau4L": {
+   "tree": "SupViT",
+   "train_models_args": "--lr-mult 4 --steps 200 --save-steps 50,100,200",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of SupViT_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "SupViT_tau8L": {
+   "tree": "SupViT",
+   "train_models_args": "--lr-mult 8 --steps 200 --save-steps 50,100,200",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of SupViT_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "SupViT_tau16L": {
+   "tree": "SupViT",
+   "train_models_args": "--lr-mult 16 --steps 100 --save-steps 25,50,100",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of SupViT_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "DINO_tau05": {
+   "tree": "DINO",
+   "train_models_args": "--lr-mult 0.5 --steps 200 --save-steps 50,100,200",
+   "n_models": 50,
+   "range": "--real 0:50",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of DINO_rret (first 50)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "DINO_tau125": {
+   "tree": "DINO",
+   "train_models_args": "--lr-mult 1.25 --steps 100 --save-steps 25,50,100",
+   "n_models": 50,
+   "range": "--real 0:50",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of DINO_rret (first 50)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "DINO_tau150": {
+   "tree": "DINO",
+   "train_models_args": "--lr-mult 1.5 --steps 100 --save-steps 25,50,100",
+   "n_models": 50,
+   "range": "--real 0:50",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of DINO_rret (first 50)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "DINO_tau2x": {
+   "tree": "DINO",
+   "train_models_args": "--lr-mult 2 --steps 50 --save-steps 12,25,50",
+   "n_models": 50,
+   "range": "--real 0:50",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of DINO_rret (first 50)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "DINO_tau4L": {
+   "tree": "DINO",
+   "train_models_args": "--lr-mult 4 --steps 100 --save-steps 25,50,100",
+   "n_models": 50,
+   "range": "--real 0:50",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of DINO_rret (first 50)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "DINO_tau8L": {
+   "tree": "DINO",
+   "train_models_args": "--lr-mult 8 --steps 100 --save-steps 25,50,100",
+   "n_models": 50,
+   "range": "--real 0:50",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of DINO_rret (first 50)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ]
+  },
+  "MAE_tau05": {
+   "tree": "MAE",
+   "train_models_args": "--head-steps 200 --lr-mult 0.5 --steps 200 --save-steps 50,100,200",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of MAE_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ],
+   "notes": "Originally generated under the tag SupViT_tMAE<variant> and renamed to MAE_tau<variant>."
+  },
+  "MAE_tau2x": {
+   "tree": "MAE",
+   "train_models_args": "--head-steps 200 --lr-mult 2 --steps 50 --save-steps 12,25,50",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of MAE_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ],
+   "notes": "Originally generated under the tag SupViT_tMAE<variant> and renamed to MAE_tau<variant>."
+  },
+  "MAE_tau4L": {
+   "tree": "MAE",
+   "train_models_args": "--head-steps 200 --lr-mult 4 --steps 100 --save-steps 25,50,100",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of MAE_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ],
+   "notes": "Originally generated under the tag SupViT_tMAE<variant> and renamed to MAE_tau<variant>."
+  },
+  "MAE_tau8L": {
+   "tree": "MAE",
+   "train_models_args": "--head-steps 200 --lr-mult 8 --steps 100 --save-steps 25,50,100",
+   "n_models": 100,
+   "range": "--real 0:100",
+   "description": "step-budget / learning-rate variant on the label sets and seeds of MAE_rret (first 100)",
+   "used_in": [
+    "fig:theory (b,c)"
+   ],
+   "notes": "Originally generated under the tag SupViT_tMAE<variant> and renamed to MAE_tau<variant>."
+  },
+  "SupViT_sconsplainA": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --seed-base 898000",
+   "n_models": 50,
+   "range": "0:50",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "SupViT_sconsplainB": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --seed-base 898500",
+   "n_models": 50,
+   "range": "0:50",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "SupViT_sconslpftA": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --head-steps 200 --seed-base 898000",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "SupViT_sconslpftB": {
+   "tree": "SupViT",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --head-steps 200 --seed-base 898500",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "MAE_sconsplainA": {
+   "tree": "MAE",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --seed-base 898000",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "MAE_sconsplainB": {
+   "tree": "MAE",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --seed-base 898500",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "MAE_sconslpftA": {
+   "tree": "MAE",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --head-steps 200 --seed-base 898000",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "MAE_sconslpftB": {
+   "tree": "MAE",
+   "train_models_args": "--steps 400 --save-steps 50,100,200,400 --head-steps 200 --seed-base 898500",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member (same label sets, two seeds A/B)",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "DINO_sconsplainA": {
+   "tree": "DINO",
+   "train_models_args": "--steps 600 --save-steps 50,100,200,300,600 --seed-base 898000",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "DINO_sconsplainB": {
+   "tree": "DINO",
+   "train_models_args": "--steps 600 --save-steps 50,100,200,300,600 --seed-base 898500",
+   "n_models": 25,
+   "range": "0:25",
+   "description": "self-consistency pair member",
+   "used_in": [
+    "tab:e5"
+   ]
+  },
+  "SupViT_acc_prox50_0": {
+   "tree": "SupViT",
+   "train_models_args": "--eval-acc --steps 100 --head-steps 200 --save-steps 25,50,100",
+   "n_models": 10,
+   "range": "0:10",
+   "description": "LP-FT proxies with task accuracy, k=50 label sets 0-19",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "SupViT_acc_full50_0": {
+   "tree": "SupViT",
+   "train_models_args": "--eval-acc --steps 666 --cosine --save-steps 100,200,333,666",
+   "n_models": 10,
+   "range": "0:10",
+   "description": "full-length leaves with task accuracy on the same label sets",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "SupViT_acc_prox50_10": {
+   "tree": "SupViT",
+   "train_models_args": "--eval-acc --steps 100 --head-steps 200 --save-steps 25,50,100",
+   "n_models": 10,
+   "range": "10:20",
+   "description": "LP-FT proxies with task accuracy, k=50 label sets 0-19",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "SupViT_acc_full50_10": {
+   "tree": "SupViT",
+   "train_models_args": "--eval-acc --steps 666 --cosine --save-steps 100,200,333,666",
+   "n_models": 10,
+   "range": "10:20",
+   "description": "full-length leaves with task accuracy on the same label sets",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "DINO_acc_full50_0": {
+   "tree": "DINO",
+   "train_models_args": "--eval-acc --steps 1998 --cosine --save-steps 100,200,500,1000,1998",
+   "n_models": 2,
+   "range": "0:2",
+   "description": "full-length DINO leaves with task accuracy, label sets 0-9",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "DINO_acc_full50_2": {
+   "tree": "DINO",
+   "train_models_args": "--eval-acc --steps 1998 --cosine --save-steps 100,200,500,1000,1998",
+   "n_models": 2,
+   "range": "2:4",
+   "description": "full-length DINO leaves with task accuracy, label sets 0-9",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "DINO_acc_full50_4": {
+   "tree": "DINO",
+   "train_models_args": "--eval-acc --steps 1998 --cosine --save-steps 100,200,500,1000,1998",
+   "n_models": 2,
+   "range": "4:6",
+   "description": "full-length DINO leaves with task accuracy, label sets 0-9",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "DINO_acc_full50_6": {
+   "tree": "DINO",
+   "train_models_args": "--eval-acc --steps 1998 --cosine --save-steps 100,200,500,1000,1998",
+   "n_models": 2,
+   "range": "6:8",
+   "description": "full-length DINO leaves with task accuracy, label sets 0-9",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "DINO_acc_full50_8": {
+   "tree": "DINO",
+   "train_models_args": "--eval-acc --steps 1998 --cosine --save-steps 100,200,500,1000,1998",
+   "n_models": 2,
+   "range": "8:10",
+   "description": "full-length DINO leaves with task accuracy, label sets 0-9",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "DINO_acc_prox50_0": {
+   "tree": "DINO",
+   "train_models_args": "--eval-acc --steps 100 --head-steps 200 --save-steps 25,50,100",
+   "n_models": 10,
+   "range": "0:10",
+   "description": "LP-FT DINO proxies with task accuracy",
+   "used_in": [
+    "tab:traj"
+   ]
+  },
+  "DINO_acc_plain50_0": {
+   "tree": "DINO",
+   "train_models_args": "--eval-acc --steps 100 --save-steps 25,50,100",
+   "n_models": 10,
+   "range": "0:10",
+   "description": "plain DINO proxies with task accuracy",
+   "used_in": [
+    "tab:traj"
+   ]
+  }
+ },
+ "synthesised_pools": {
+  "SupViT_baugA": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT b 400 SupViT_baugA",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'b', estimated from 400 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_baugB": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT b 50 SupViT_baugB",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'b', estimated from 50 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_baugC": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT b 10 SupViT_baugC",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'b', estimated from 10 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_brandA": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT brand 400 SupViT_brandA",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'brand', estimated from 400 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_maugA": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT mult 400 SupViT_maugA",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'mult', estimated from 400 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_naugA": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT noise 400 SupViT_naugA",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'noise', estimated from 400 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_saugA": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT scale 400 SupViT_saugA",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'scale', estimated from 400 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_raugA": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT rand 400 SupViT_raugA",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'rand', estimated from 400 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_maugB": {
+   "tree": "SupViT",
+   "command": "python analysis/bdirection_augmentation.py SupViT mult 50 SupViT_maugB",
+   "n_models": 400,
+   "description": "400 copies of the full-data mixed-k proxies (SupViT_plainkmix, step 200) shifted along the data-fraction response (mode 'mult', estimated from 50 mixed-k / mixed-fraction pairs)",
+   "used_in": [
+    "tab:baug"
+   ]
+  },
+  "SupViT_augnoise": {
+   "tree": "SupViT",
+   "command": "python analysis/weightspace_augmentation.py SupViT noise 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'noise' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "SupViT_augdrop": {
+   "tree": "SupViT",
+   "command": "python analysis/weightspace_augmentation.py SupViT drop 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'drop' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "SupViT_augscale": {
+   "tree": "SupViT",
+   "command": "python analysis/weightspace_augmentation.py SupViT scale 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'scale' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "SupViT_augunion": {
+   "tree": "SupViT",
+   "command": "python analysis/weightspace_augmentation.py SupViT union 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'union' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "SupViT_augmixup": {
+   "tree": "SupViT",
+   "command": "python analysis/weightspace_augmentation.py SupViT mixup 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'mixup' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "DINO_augnoise": {
+   "tree": "DINO",
+   "command": "python analysis/weightspace_augmentation.py DINO noise 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'noise' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "DINO_augdrop": {
+   "tree": "DINO",
+   "command": "python analysis/weightspace_augmentation.py DINO drop 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'drop' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "DINO_augscale": {
+   "tree": "DINO",
+   "command": "python analysis/weightspace_augmentation.py DINO scale 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'scale' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "DINO_augunion": {
+   "tree": "DINO",
+   "command": "python analysis/weightspace_augmentation.py DINO union 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'union' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  },
+  "DINO_augmixup": {
+   "tree": "DINO",
+   "command": "python analysis/weightspace_augmentation.py DINO mixup 1600",
+   "n_models": 1600,
+   "description": "weight-space augmentation 'mixup' of the labelled training leaves (no new fine-tunes)",
+   "used_in": [
+    "tab:aug"
+   ]
+  }
+ }
+}

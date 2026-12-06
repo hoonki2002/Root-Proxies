@@ -1,0 +1,145 @@
+# exp42: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp42/full_000-099.log
+{"mode": "full", "k": 0, "contam": 0, "backdoor": 0, "loss": 0.115, "sec": 298.6}
+{"mode": "full", "k": 1, "contam": 1, "backdoor": 0, "loss": 0.14, "sec": 309.2}
+{"mode": "full", "k": 2, "contam": 0, "backdoor": 1, "loss": 0.139, "sec": 308.0}
+{"mode": "full", "k": 3, "contam": 1, "backdoor": 1, "loss": 0.104, "sec": 309.4}
+{"mode": "full", "k": 4, "contam": 0, "backdoor": 0, "loss": 0.148, "sec": 307.2}
+{"mode": "full", "k": 5, "contam": 1, "backdoor": 0, "loss": 0.18, "sec": 265.3}
+{"mode": "full", "k": 6, "contam": 0, "backdoor": 1, "loss": 0.077, "sec": 234.2}
+{"mode": "full", "k": 7, "contam": 1, "backdoor": 1, "loss": 0.18, "sec": 235.1}
+{"mode": "full", "k": 8, "contam": 0, "backdoor": 0, "loss": 0.279, "sec": 233.6}
+{"mode": "full", "k": 9, "contam": 1, "backdoor": 0, "loss": 0.28, "sec": 235.8}
+{"mode": "full", "k": 10, "contam": 0, "backdoor": 1, "loss": 0.103, "sec": 234.5}
+{"mode": "full", "k": 11, "contam": 1, "backdoor": 1, "loss": 0.275, "sec": 236.2}
+{"mode": "full", "k": 12, "contam": 0, "backdoor": 0, "loss": 0.151, "sec": 234.6}
+{"mode": "full", "k": 13, "contam": 1, "backdoor": 0, "loss": 0.103, "sec": 237.3}
+{"mode": "full", "k": 14, "contam": 0, "backdoor": 1, "loss": 0.149, "sec": 234.6}
+{"mode": "full", "k": 15, "contam": 1, "backdoor": 1, "loss": 0.106, "sec": 262.9}
+{"mode": "full", "k": 16, "contam": 0, "backdoor": 0, "loss": 0.141, "sec": 346.7}
+
+### exp42/full_100-199.log
+{"mode": "full", "k": 100, "contam": 0, "backdoor": 0, "loss": 0.075, "sec": 297.7}
+{"mode": "full", "k": 101, "contam": 1, "backdoor": 0, "loss": 0.175, "sec": 307.6}
+{"mode": "full", "k": 102, "contam": 0, "backdoor": 1, "loss": 0.131, "sec": 306.0}
+{"mode": "full", "k": 103, "contam": 1, "backdoor": 1, "loss": 0.061, "sec": 306.6}
+{"mode": "full", "k": 104, "contam": 0, "backdoor": 0, "loss": 0.146, "sec": 304.9}
+{"mode": "full", "k": 105, "contam": 1, "backdoor": 0, "loss": 0.154, "sec": 267.4}
+{"mode": "full", "k": 106, "contam": 0, "backdoor": 1, "loss": 0.097, "sec": 233.0}
+{"mode": "full", "k": 107, "contam": 1, "backdoor": 1, "loss": 0.233, "sec": 234.5}
+{"mode": "full", "k": 108, "contam": 0, "backdoor": 0, "loss": 0.166, "sec": 233.5}
+{"mode": "full", "k": 109, "contam": 1, "backdoor": 0, "loss": 0.068, "sec": 236.1}
+{"mode": "full", "k": 110, "contam": 0, "backdoor": 1, "loss": 0.182, "sec": 233.3}
+{"mode": "full", "k": 111, "contam": 1, "backdoor": 1, "loss": 0.177, "sec": 236.3}
+{"mode": "full", "k": 112, "contam": 0, "backdoor": 0, "loss": 0.145, "sec": 234.8}
+{"mode": "full", "k": 113, "contam": 1, "backdoor": 0, "loss": 0.082, "sec": 237.2}
+{"mode": "full", "k": 114, "contam": 0, "backdoor": 1, "loss": 0.171, "sec": 234.5}
+{"mode": "full", "k": 115, "contam": 1, "backdoor": 1, "loss": 0.082, "sec": 256.7}
+{"mode": "full", "k": 116, "contam": 0, "backdoor": 0, "loss": 0.168, "sec": 346.4}
+
+### exp42/full_200-299.log
+{"mode": "full", "k": 200, "contam": 0, "backdoor": 0, "loss": 0.057, "sec": 298.4}
+{"mode": "full", "k": 201, "contam": 1, "backdoor": 0, "loss": 0.179, "sec": 309.2}
+{"mode": "full", "k": 202, "contam": 0, "backdoor": 1, "loss": 0.087, "sec": 307.9}
+{"mode": "full", "k": 203, "contam": 1, "backdoor": 1, "loss": 0.074, "sec": 309.3}
+{"mode": "full", "k": 204, "contam": 0, "backdoor": 0, "loss": 0.131, "sec": 307.2}
+{"mode": "full", "k": 205, "contam": 1, "backdoor": 0, "loss": 0.07, "sec": 265.0}
+{"mode": "full", "k": 206, "contam": 0, "backdoor": 1, "loss": 0.12, "sec": 234.2}
+{"mode": "full", "k": 207, "contam": 1, "backdoor": 1, "loss": 0.404, "sec": 235.4}
+{"mode": "full", "k": 208, "contam": 0, "backdoor": 0, "loss": 0.164, "sec": 233.7}
+{"mode": "full", "k": 209, "contam": 1, "backdoor": 0, "loss": 0.076, "sec": 236.0}
+{"mode": "full", "k": 210, "contam": 0, "backdoor": 1, "loss": 0.103, "sec": 234.7}
+{"mode": "full", "k": 211, "contam": 1, "backdoor": 1, "loss": 0.076, "sec": 236.2}
+{"mode": "full", "k": 212, "contam": 0, "backdoor": 0, "loss": 0.16, "sec": 234.5}
+{"mode": "full", "k": 213, "contam": 1, "backdoor": 0, "loss": 0.056, "sec": 237.2}
+{"mode": "full", "k": 214, "contam": 0, "backdoor": 1, "loss": 0.17, "sec": 235.0}
+{"mode": "full", "k": 215, "contam": 1, "backdoor": 1, "loss": 0.114, "sec": 264.0}
+{"mode": "full", "k": 216, "contam": 0, "backdoor": 0, "loss": 0.078, "sec": 346.5}
+
+### exp42/proxy_500.log
+{"mode": "proxy", "k": 500, "contam": 0, "backdoor": 0, "loss": 0.172, "sec": 44.9}
+{"mode": "proxy", "k": 501, "contam": 1, "backdoor": 0, "loss": 0.125, "sec": 47.0}
+{"mode": "proxy", "k": 502, "contam": 0, "backdoor": 1, "loss": 0.191, "sec": 46.4}
+{"mode": "proxy", "k": 503, "contam": 1, "backdoor": 1, "loss": 0.306, "sec": 43.6}
+{"mode": "proxy", "k": 504, "contam": 0, "backdoor": 0, "loss": 0.192, "sec": 46.7}
+{"mode": "proxy", "k": 505, "contam": 1, "backdoor": 0, "loss": 0.285, "sec": 47.4}
+{"mode": "proxy", "k": 506, "contam": 0, "backdoor": 1, "loss": 0.203, "sec": 46.7}
+{"mode": "proxy", "k": 507, "contam": 1, "backdoor": 1, "loss": 0.189, "sec": 46.6}
+{"mode": "proxy", "k": 508, "contam": 0, "backdoor": 0, "loss": 0.189, "sec": 47.3}
+{"mode": "proxy", "k": 509, "contam": 1, "backdoor": 0, "loss": 0.372, "sec": 48.6}
+{"mode": "proxy", "k": 510, "contam": 0, "backdoor": 1, "loss": 0.117, "sec": 47.8}
+{"mode": "proxy", "k": 511, "contam": 1, "backdoor": 1, "loss": 0.201, "sec": 47.3}
+{"mode": "proxy", "k": 512, "contam": 0, "backdoor": 0, "loss": 0.246, "sec": 46.6}
+{"mode": "proxy", "k": 513, "contam": 1, "backdoor": 0, "loss": 0.187, "sec": 47.6}
+{"mode": "proxy", "k": 514, "contam": 0, "backdoor": 1, "loss": 0.236, "sec": 44.7}
+{"mode": "proxy", "k": 515, "contam": 1, "backdoor": 1, "loss": 0.228, "sec": 48.4}
+{"mode": "proxy", "k": 516, "contam": 0, "backdoor": 0, "loss": 0.22, "sec": 47.7}
+{"mode": "proxy", "k": 517, "contam": 1, "backdoor": 0, "loss": 0.154, "sec": 48.7}
+{"mode": "proxy", "k": 518, "contam": 0, "backdoor": 1, "loss": 0.282, "sec": 45.4}
+{"mode": "proxy", "k": 519, "contam": 1, "backdoor": 1, "loss": 0.362, "sec": 47.5}
+{"mode": "proxy", "k": 520, "contam": 0, "backdoor": 0, "loss": 0.153, "sec": 35.6}
+{"mode": "proxy", "k": 521, "contam": 1, "backdoor": 0, "loss": 0.384, "sec": 36.2}
+{"mode": "proxy", "k": 522, "contam": 0, "backdoor": 1, "loss": 0.419, "sec": 36.2}
+{"mode": "proxy", "k": 523, "contam": 1, "backdoor": 1, "loss": 0.27, "sec": 36.8}
+{"mode": "proxy", "k": 524, "contam": 0, "backdoor": 0, "loss": 0.037, "sec": 36.1}
+{"mode": "proxy", "k": 525, "contam": 1, "backdoor": 0, "loss": 0.379, "sec": 35.1}
+{"mode": "proxy", "k": 526, "contam": 0, "backdoor": 1, "loss": 0.275, "sec": 35.6}
+{"mode": "proxy", "k": 527, "contam": 1, "backdoor": 1, "loss": 0.186, "sec": 36.2}
+{"mode": "proxy", "k": 528, "contam": 0, "backdoor": 0, "loss": 0.235, "sec": 35.6}
+{"mode": "proxy", "k": 529, "contam": 1, "backdoor": 0, "loss": 0.482, "sec": 34.9}
+{"mode": "proxy", "k": 530, "contam": 0, "backdoor": 1, "loss": 0.137, "sec": 36.2}
+{"mode": "proxy", "k": 531, "contam": 1, "backdoor": 1, "loss": 0.312, "sec": 36.9}
+{"mode": "proxy", "k": 532, "contam": 0, "backdoor": 0, "loss": 0.334, "sec": 36.2}
+{"mode": "proxy", "k": 533, "contam": 1, "backdoor": 0, "loss": 0.456, "sec": 36.3}
+{"mode": "proxy", "k": 534, "contam": 0, "backdoor": 1, "loss": 0.195, "sec": 35.6}
+{"mode": "proxy", "k": 535, "contam": 1, "backdoor": 1, "loss": 0.305, "sec": 36.3}
+{"mode": "proxy", "k": 536, "contam": 0, "backdoor": 0, "loss": 0.292, "sec": 35.1}
+{"mode": "proxy", "k": 537, "contam": 1, "backdoor": 0, "loss": 0.258, "sec": 36.9}
+{"mode": "proxy", "k": 538, "contam": 0, "backdoor": 1, "loss": 0.203, "sec": 36.2}
+{"mode": "proxy", "k": 539, "contam": 1, "backdoor": 1, "loss": 0.23, "sec": 37.0}
+{"mode": "proxy", "k": 540, "contam": 0, "backdoor": 0, "loss": 0.121, "sec": 34.4}
+{"mode": "proxy", "k": 541, "contam": 1, "backdoor": 0, "loss": 0.221, "sec": 36.4}
+{"mode": "proxy", "k": 542, "contam": 0, "backdoor": 1, "loss": 0.231, "sec": 35.7}
+{"mode": "proxy", "k": 543, "contam": 1, "backdoor": 1, "loss": 0.104, "sec": 36.4}
+{"mode": "proxy", "k": 544, "contam": 0, "backdoor": 0, "loss": 0.272, "sec": 35.1}
+{"mode": "proxy", "k": 545, "contam": 1, "backdoor": 0, "loss": 0.357, "sec": 37.0}
+{"mode": "proxy", "k": 546, "contam": 0, "backdoor": 1, "loss": 0.286, "sec": 36.3}
+{"mode": "proxy", "k": 547, "contam": 1, "backdoor": 1, "loss": 0.191, "sec": 37.0}
+{"mode": "proxy", "k": 548, "contam": 0, "backdoor": 0, "loss": 0.195, "sec": 35.8}
+{"mode": "proxy", "k": 549, "contam": 1, "backdoor": 0, "loss": 0.166, "sec": 36.5}
+{"mode": "proxy", "k": 550, "contam": 0, "backdoor": 1, "loss": 0.174, "sec": 35.8}
+{"mode": "proxy", "k": 551, "contam": 1, "backdoor": 1, "loss": 0.33, "sec": 35.5}
+{"mode": "proxy", "k": 552, "contam": 0, "backdoor": 0, "loss": 0.155, "sec": 36.4}
+{"mode": "proxy", "k": 553, "contam": 1, "backdoor": 0, "loss": 0.167, "sec": 37.0}
+{"mode": "proxy", "k": 554, "contam": 0, "backdoor": 1, "loss": 0.211, "sec": 36.4}
+{"mode": "proxy", "k": 555, "contam": 1, "backdoor": 1, "loss": 0.471, "sec": 34.6}
+{"mode": "proxy", "k": 556, "contam": 0, "backdoor": 0, "loss": 0.241, "sec": 35.7}
+{"mode": "proxy", "k": 557, "contam": 1, "backdoor": 0, "loss": 0.237, "sec": 36.5}
+{"mode": "proxy", "k": 558, "contam": 0, "backdoor": 1, "loss": 0.18, "sec": 48.8}
+{"mode": "proxy", "k": 559, "contam": 1, "backdoor": 1, "loss": 0.162, "sec": 54.1}
+{"mode": "proxy", "k": 560, "contam": 0, "backdoor": 0, "loss": 0.309, "sec": 53.5}
+{"mode": "proxy", "k": 561, "contam": 1, "backdoor": 0, "loss": 0.22, "sec": 53.9}
+{"mode": "proxy", "k": 562, "contam": 0, "backdoor": 1, "loss": 0.248, "sec": 52.9}
+{"mode": "proxy", "k": 563, "contam": 1, "backdoor": 1, "loss": 0.351, "sec": 54.1}
+{"mode": "proxy", "k": 564, "contam": 0, "backdoor": 0, "loss": 0.134, "sec": 52.5}
+{"mode": "proxy", "k": 565, "contam": 1, "backdoor": 0, "loss": 0.434, "sec": 54.2}
+
+### exp42/pval_backdoor.log
+VALIDATION best_val_acc=100.0 at_epoch=1500/1500 final_val_acc=100.0 (Model-J validation accuracy, evaluated every 25 epochs)
+real 300 proxies 800 scale 2.09
+RESULT backdoor P200 n=200 test 50.67 val 100.00
+RESULT backdoor P600 n=600 test 50.67 val 100.00
+
+### exp42/pval_contam.log
+VALIDATION best_val_acc=100.0 at_epoch=600/600 final_val_acc=100.0 (Model-J validation accuracy, evaluated every 25 epochs)
+real 300 proxies 800 scale 2.09
+RESULT contam P200 n=200 test 100.00 val 99.50
+RESULT contam P600 n=600 test 100.00 val 100.00
+
+### exp42/status.log
+pval RESULT backdoor P200 n=200 test 50.67 val 100.00
+pval RESULT backdoor P600 n=600 test 50.67 val 100.00
+pval RESULT contam P200 n=200 test 100.00 val 99.50
+pval RESULT contam P600 n=600 test 100.00 val 100.00

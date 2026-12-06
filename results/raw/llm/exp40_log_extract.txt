@@ -1,0 +1,12 @@
+# exp40: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp40/real_000-124.log
+{"mode": "real", "k": 0, "n_src": 1, "steps": 32, "hp": {"lr": 0.000698, "wd": 3.7e-05, "epochs": 2, "bs": 128, "drop": 0.006709}, "sec": 163.1}
+{"mode": "real", "k": 1, "n_src": 9, "steps": 174, "hp": {"lr": 3.1e-05, "wd": 0.00567, "epochs": 2, "bs": 32, "drop": 0.043206}, "sec": 222.8}
+{"mode": "real", "k": 2, "n_src": 9, "steps": 234, "hp": {"lr": 9.7e-05, "wd": 0.002779, "epochs": 3, "bs": 32, "drop": 0.090178}, "sec": 301.7}
+{"mode": "real", "k": 3, "n_src": 5, "steps": 148, "hp": {"lr": 0.000963, "wd": 4e-06, "epochs": 2, "bs": 32, "drop": 0.033212}, "sec": 192.2}
+{"mode": "real", "k": 4, "n_src": 15, "steps": 75, "hp": {"lr": 3.7e-05, "wd": 3e-06, "epochs": 3, "bs": 128, "drop": 0.037332}, "sec": 386.4}
+{"mode": "real", "k": 5, "n_src": 17, "steps": 204, "hp": {"lr": 1.1e-05, "wd": 0.00727, "epochs": 4, "bs": 64, "drop": 0.037428}, "sec": 529.2}
+{"mode": "real", "k": 6, "n_src": 14, "steps": 42, "hp": {"lr": 0.000634, "wd": 8.2e-05, "epochs": 2, "bs": 128, "drop": 0.083751}, "sec": 215.1}
+{"mode": "real", "k": 7, "n_src": 4, "steps": 312, "hp": {"lr": 0.000438, "wd": 0.009411, "epochs": 4, "bs": 32, "drop": 0.094618}, "sec": 392.5}

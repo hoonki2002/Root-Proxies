@@ -1,0 +1,8 @@
+Pool,Proxies / matched,Proxies / mixed-k,Proxies / mixed-fraction,Leaf equivalents / backbone,Leaf equivalents / + head
+"ResNet, main",400^+,400^+,-,80,101
+"ResNet, larger",400^+,"1,200^+",-,200,241
+"SupViT, main","1,600",400,400,841,841
+"MAE, main",800^+,400^+,-,360,468
+"MAE, larger",800^+,"3,200",-,"1,561","1,634"
+"DINO, main","1,600",400,-,140,140
+"DINO, larger","1,600","3,200",-,560,560

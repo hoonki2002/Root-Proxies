@@ -1,0 +1,16 @@
+# exp11: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp11/build_DINO.log
+{"tree": "DINO", "mode": "all", "n_real": 700, "n_proxy": 200, "scale": 4.8010387194888375, "real_norm": 3.1419453401993076, "proxy_norm": 0.6544303272217367}
+
+### exp11/build_MAE.log
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 300, "scale": 7.214572136884521, "real_norm": 4.0037673153490845, "proxy_norm": 0.5549556147453031}
+
+### exp11/train_DINO_realall+proxy200.log
+VALIDATION best_val_acc=78.48 at_epoch=176/500 final_val_acc=77.88 (Model-J validation accuracy, evaluated every 25 epochs)
+running: DINO/layer_47/r_dsprobe/seed_1
+
+### exp11/train_MAE_realall+proxy300.log
+VALIDATION best_val_acc=82.071 at_epoch=326/500 final_val_acc=55.313 (Model-J validation accuracy, evaluated every 25 epochs)
+running: MAE/layer_65/r_dsprobe/seed_1

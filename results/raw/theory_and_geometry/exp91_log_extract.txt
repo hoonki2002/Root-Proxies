@@ -1,0 +1,13 @@
+# exp91: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp91/ret.log
+SupViT SupViT_rret 50 {"n": 200, "top1": 70.99999785423279, "top5": 87.99999952316284, "chance": 0.5, "own_cos": 0.01772083624510885, "other_cos": -9.333501014180295e-05, "close_other_cos": 0.003851700191686181, "n_close_pairs": 1376}
+SupViT SupViT_rret 100 {"n": 200, "top1": 95.99999785423279, "top5": 99.00000095367432, "chance": 0.5, "own_cos": 0.037869132628485715, "other_cos": -0.00019665903477840478, "close_other_cos": 0.007785867566975519, "n_close_pairs": 1376}
+SupViT SupViT_rret 200 {"n": 200, "top1": 100.0, "top5": 100.0, "chance": 0.5, "own_cos": 0.06258491954836665, "other_cos": -0.00031796296205759416, "close_other_cos": 0.012420806831320281, "n_close_pairs": 1376}
+DINO DINO_rret 50 {"n": 200, "top1": 39.500001072883606, "top5": 57.499998807907104, "chance": 0.5, "own_cos": 0.006319328303003539, "other_cos": -3.1398610889346006e-05, "close_other_cos": 0.0012396751454382413, "n_close_pairs": 1378}
+DINO DINO_rret 100 {"n": 200, "top1": 73.50000143051147, "top5": 74.50000047683716, "chance": 0.5, "own_cos": 0.01446133312542658, "other_cos": -6.860702593892224e-05, "close_other_cos": 0.002909449263110558, "n_close_pairs": 1378}
+MAE MAE_rret 50 {"n": 200, "top1": 76.49999856948853, "top5": 81.49999976158142, "chance": 0.5, "own_cos": 0.02976146272666058, "other_cos": -0.00015043543328002203, "close_other_cos": 0.006247944062849953, "n_close_pairs": 1370}
+MAE MAE_rret 100 {"n": 200, "top1": 78.50000262260437, "top5": 82.99999833106995, "chance": 0.5, "own_cos": 0.04409451085191438, "other_cos": -0.00022130974043827934, "close_other_cos": 0.009182643987091869, "n_close_pairs": 1370}
+ResNet ResNet_rret 58 {"n": 200, "top1": 97.50000238418579, "top5": 99.50000047683716, "chance": 0.5, "own_cos": 0.06342452567108242, "other_cos": -0.0003195615936239849, "close_other_cos": 0.012820453536878445, "n_close_pairs": 1362}
+ResNet ResNet_rret 117 {"n": 200, "top1": 98.50000143051147, "top5": 99.50000047683716, "chance": 0.5, "own_cos": 0.08206362255248352, "other_cos": -0.0004097077932667479, "close_other_cos": 0.01625117608667904, "n_close_pairs": 1362}

@@ -1,0 +1,9 @@
+# exp21: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp21/build.log
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 400, "scale": 1.916013606216009, "real_norm": 11.406810524248737, "proxy_norm": 5.953407891907605}
+
+### exp21/train.log
+VALIDATION best_val_acc=97.77 at_epoch=51/500 final_val_acc=93.38 (Model-J validation accuracy, evaluated every 25 epochs)
+running: ResNet/layer_98/r_dsprobe/seed_1

@@ -1,0 +1,8 @@
+Proxies,Model-J,k-shift,k-shift-MJ,frac 2%
+none,79.06,76.9,69.7,52.6 (50)
+"clean (DINO root, CIFAR-100)",81.13,92.7,80.5,51.7 (5)
+30% wrong labels,79.12,84.8,74.7,54.1 (34)
+images generated from class names,78.07,85.5,75.2,53.1 (27)
+corrupted images (gray / noise / blur),78.91,81.5,72.0,54.6 (47)
+started from the SupViT root,77.73,76.0,68.9,52.4 (50)
+started from the MAE root,77.82,75.4,68.5,53.0 (48)

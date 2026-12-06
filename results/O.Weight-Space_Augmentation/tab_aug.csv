@@ -1,0 +1,7 @@
+Added,SupViT / Model-J,SupViT / k-sh.,SupViT / 2%,DINO / Model-J,DINO / k-sh.,DINO / 2%
+none,96.18,82.2,63.0,79.03,76.9,52.6
+noise / dropout / scale,95.8-96.1,82.3-82.9,62.5-65.1,78.6-79.1,76.8-77.3,52.3-53.6
+mixup,93.22,78.0,59.4,78.24,76.8,53.6
+union (OR labels),90.47,86.6,50.1,75.81,87.6,50.0
+"proxies, matched",99.12,88.9,74.1,84.03,82.1,60.0
+"proxies, combination",99.11,99.2,71.6,85.49,95.9,56.3

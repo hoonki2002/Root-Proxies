@@ -1,0 +1,17 @@
+--- a/dsprobe/modelj_data.py
++++ b/dsprobe/modelj_data.py
+@@ -82,11 +82,11 @@
+         names = ast.literal_eval((metadata or {})["dataset_chosen_targets"])
+     except (KeyError, ValueError, SyntaxError, TypeError) as error:
+         raise ValueError("Missing or invalid dataset_chosen_targets metadata") from error
+-    if not isinstance(names, (list, tuple, set)) or len(names) != 50:
+-        raise ValueError("Expected exactly 50 CIFAR100 class names")
++    if not isinstance(names, (list, tuple, set)) or not 1 <= len(names) <= 100:
++        raise ValueError("Expected 1-100 CIFAR100 class names")
+     if not all(isinstance(name, str) and name in CLASS_TO_INDEX for name in names):
+         raise ValueError("Labels must be known CIFAR100 class names")
+-    if len(set(names)) != 50:
++    if len(set(names)) != len(names):
+         raise ValueError("Membership classes must be unique")
+     labels = torch.zeros(100, dtype=torch.float32)
+     labels[[CLASS_TO_INDEX[name] for name in names]] = 1.0

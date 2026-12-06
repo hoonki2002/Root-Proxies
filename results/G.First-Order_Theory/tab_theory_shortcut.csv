@@ -1,0 +1,6 @@
+,SupViT,DINO,MAE
+"cos(a,b)",0.52,0.40,0.17
+"cos(a,r_bar) / cos(b,r_bar)",0.74 / 0.61,0.53 / 0.74,0.29 / 0.52
+predicted bias at 2%,-37,-41,-15
+"measured, k only (2% / 10%)",-33 / -13,-34 / -22,-13 / -5
+"measured, k + data (2% / 10%)",-20 / -5,-21 / -11,-13 / -4

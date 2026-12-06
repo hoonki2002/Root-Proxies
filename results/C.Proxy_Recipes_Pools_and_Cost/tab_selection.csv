@@ -1,0 +1,23 @@
+Choice,Candidate,Model-J val,Model-J test
+SupViT matched length,plain 100,97.62,97.49
+,plain 200,98.34,98.12
+,LP-FT+200,98.26,97.98
+,LP-FT+33,97.80,97.41
+SupViT mixed-k length,plain 50 / 100,95.53 / 96.76,-
+,plain 200 / 300,97.80 / 98.07,-
+,plain 400,98.20,-
+,LP-FT+50 / 100,96.55 / 97.11,-
+DINO mixed-k length,plain 150,79.75,81.16
+,plain 300,80.70,82.18
+"MAE mixed-k length, main",LP-FT+200,84.10,87.25
+,LP-FT+400,84.70,87.70
+"MAE mixed-k length, larger",plain 150,81.87,84.31
+,plain 300,83.69,85.75
+ResNet mixed-k length,LP-FT+175,97.09,97.75
+,LP-FT+350,97.36,98.05
+SupViT matched pool size,400 / 800,98.34 / 98.75,98.12 / 98.75
+,"1,600",99.16,99.08
+DINO matched pool size,600,80.29,81.63
+,"1,600",82.11,84.03
+MAE matched pool size,400 / 800,84.42 / 84.43,86.84 / 86.86
+SupViT mixed-k pool size^*,50 to 800,rises from 96.65 to 97.37,-

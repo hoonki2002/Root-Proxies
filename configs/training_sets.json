@@ -1,0 +1,2876 @@
+{
+ "_doc": "Probe training sets. A combined pool is created with `python -m rootproxies.combine_pools OUT PREFIX:STEP:N ...` (displacements of PREFIX at STEP, positions 0..N-1, re-keyed to step 200). A bank is created with `python -m rootproxies.build_training_set DEVICE TREE <build_args>` (build_args = N_PROXIES MODE [PREFIX [STEP]]) under the given env, and its name is the key after 'TREE:'. Probes are trained with PROBE_MODE=train PROBE_TREE=TREE PROBE_SEED=s python -m rootproxies.probe DEVICE <name> and evaluated with PROBE_MODE=eval PROBE_EVALGLOB='<TREE>_<set>[0-9A-Z]*.pt'. `real` is the Model-J training split itself. Every R-DSProbe run selects its checkpoint on Model-J validation leaves and reports Model-J test accuracy (the 'MJ' column).",
+ "combined_pools": {
+  "SupViT_qA1600": {
+   "combine": [
+    "SupViT_plain50:200:1600"
+   ],
+   "n_models": 1600
+  },
+  "SupViT_qB2000": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400"
+   ],
+   "n_models": 2000
+  },
+  "SupViT_qC2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_pfrmix:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT main pool"
+  },
+  "SupViT_qD2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_plainkmix:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "count control of the main pool: the mixed-fraction proxies replaced by the same label sets and seeds at full data"
+  },
+  "SupViT_qE2800": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_pfrmix:200:400",
+    "SupViT_pimmix:200:400"
+   ],
+   "n_models": 2800
+  },
+  "SupViT_p50pkL": {
+   "combine": [
+    "SupViT_plain50:200:400",
+    "SupViT_plainkmixL:400:400"
+   ],
+   "n_models": 800,
+   "notes": "fig:length star"
+  },
+  "SupViT_p50pkmix": {
+   "combine": [
+    "SupViT_plain50:200:400",
+    "SupViT_plainkmix:200:400"
+   ],
+   "n_models": 800
+  },
+  "SupViT_bA": {
+   "combine": [
+    "SupViT_plainkmix:100:1600"
+   ],
+   "n_models": 1600
+  },
+  "SupViT_bB": {
+   "combine": [
+    "SupViT_plainkmix:200:800"
+   ],
+   "n_models": 800
+  },
+  "SupViT_bC": {
+   "combine": [
+    "SupViT_plainkmix:100:800"
+   ],
+   "n_models": 800
+  },
+  "SupViT_lfcombo": {
+   "combine": [
+    "SupViT_lf50:200:400",
+    "SupViT_lfkmixL:400:400"
+   ],
+   "n_models": 800
+  },
+  "SupViT_k50kmix": {
+   "combine": [
+    "SupViT_lpft15new:100:400",
+    "SupViT_lpft15kmix:100:400"
+   ],
+   "n_models": 800,
+   "notes": "originally concatenated without re-keying and built with STEP 100; identical content"
+  },
+  "SupViT_mj50mjkmix": {
+   "combine": [
+    "SupViT_lpft15mj50:100:400",
+    "SupViT_lpft15mjkmix:100:400"
+   ],
+   "n_models": 800,
+   "notes": "originally concatenated without re-keying and built with STEP 100; identical content"
+  },
+  "SupViT_eqc": {
+   "combine": [
+    "SupViT_full50:666:480",
+    "SupViT_fullkmix:666:240",
+    "SupViT_fullfr:666:120"
+   ],
+   "n_models": 840,
+   "notes": "same-compute full-length leaves for the SupViT main pool (840 leaf equivalents)"
+  },
+  "SupViT_rep1": {
+   "combine": [
+    "SupViT_r1m50:200:1600",
+    "SupViT_r1km:400:400",
+    "SupViT_r1fr:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "regenerated SupViT main pool"
+  },
+  "DINO_rep1": {
+   "combine": [
+    "DINO_r1m50:100:1600",
+    "DINO_r1km:300:400"
+   ],
+   "n_models": 2000,
+   "notes": "regenerated DINO main pool"
+  },
+  "SupViT_rep2": {
+   "combine": [
+    "SupViT_r2m50:200:1600",
+    "SupViT_r2km:400:400",
+    "SupViT_r2fr:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "regenerated SupViT main pool"
+  },
+  "DINO_rep2": {
+   "combine": [
+    "DINO_r2m50:100:1600",
+    "DINO_r2km:300:400"
+   ],
+   "n_models": 2000,
+   "notes": "regenerated DINO main pool"
+  },
+  "SupViT_qEbaugA2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_baugA:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_baugA is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEbrandA2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_brandA:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_brandA is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEbaugB2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_baugB:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_baugB is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEbaugC2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_baugC:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_baugC is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEmaugA2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_maugA:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_maugA is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEnaugA2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_naugA:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_naugA is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEsaugA2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_saugA:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_saugA is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEraugA2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_raugA:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_raugA is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "SupViT_qEmaugB2400": {
+   "combine": [
+    "SupViT_plain50:200:1600",
+    "SupViT_plainkmixL:400:400",
+    "SupViT_maugB:200:400"
+   ],
+   "n_models": 2400,
+   "notes": "SupViT_maugB is written by analysis/bdirection_augmentation.py (see 09_bdirection_aug.sh)"
+  },
+  "DINO_dcombo": {
+   "combine": [
+    "DINO_new:100:1600",
+    "DINO_pkmixL:300:400"
+   ],
+   "n_models": 2000,
+   "notes": "DINO main pool"
+  },
+  "DINO_skA": {
+   "combine": [
+    "DINO_new:100:1600",
+    "DINO_pkmixL:300:800"
+   ],
+   "n_models": 2400
+  },
+  "DINO_skB": {
+   "combine": [
+    "DINO_new:100:1600",
+    "DINO_pkmixL:300:1600"
+   ],
+   "n_models": 3200
+  },
+  "DINO_skC": {
+   "combine": [
+    "DINO_new:100:1600",
+    "DINO_pkmixL:300:3200"
+   ],
+   "n_models": 4800,
+   "notes": "DINO larger pool"
+  },
+  "DINO_fcombo": {
+   "combine": [
+    "DINO_new:100:1600",
+    "DINO_pkmixL:300:400",
+    "DINO_pfrmix:300:400"
+   ],
+   "n_models": 2400
+  },
+  "DINO_gcombo": {
+   "combine": [
+    "DINO_new:100:1600",
+    "DINO_pkmixL:300:400",
+    "DINO_pfrmix:300:400",
+    "DINO_pfrlow:300:400"
+   ],
+   "n_models": 2800
+  },
+  "DINO_hctl": {
+   "combine": [
+    "DINO_new:100:2000",
+    "DINO_pkmixL:300:400",
+    "DINO_pfrmix:300:400"
+   ],
+   "n_models": 2800
+  },
+  "DINO_eqc": {
+   "combine": [
+    "DINO_full50:1998:80",
+    "DINO_fullkmix:1998:60"
+   ],
+   "n_models": 140,
+   "notes": "same-compute full-length leaves (140 leaf equivalents)"
+  },
+  "MAE_mcombo": {
+   "combine": [
+    "MAE_lpftnew:100:800",
+    "MAE_lfkmix:400:400"
+   ],
+   "n_models": 1200,
+   "notes": "MAE main pool"
+  },
+  "MAE_pcombo": {
+   "combine": [
+    "MAE_lpftnew:100:800",
+    "MAE_plkmix:300:400"
+   ],
+   "n_models": 1200
+  },
+  "MAE_skA": {
+   "combine": [
+    "MAE_lpftnew:100:800",
+    "MAE_plkmix:300:800"
+   ],
+   "n_models": 1600
+  },
+  "MAE_skB": {
+   "combine": [
+    "MAE_lpftnew:100:800",
+    "MAE_plkmix:300:1600"
+   ],
+   "n_models": 2400
+  },
+  "MAE_skC": {
+   "combine": [
+    "MAE_lpftnew:100:800",
+    "MAE_plkmix:300:3200"
+   ],
+   "n_models": 4000,
+   "notes": "MAE larger pool"
+  },
+  "MAE_frcombo": {
+   "combine": [
+    "MAE_lpftnew:100:800",
+    "MAE_plkmix:300:400",
+    "MAE_pfrmix:300:400"
+   ],
+   "n_models": 1600
+  },
+  "MAE_eqc": {
+   "combine": [
+    "MAE_full50:666:120",
+    "MAE_fullkmix:666:240"
+   ],
+   "n_models": 360,
+   "notes": "same-compute leaves, backbone steps only (360 leaf equivalents)"
+  },
+  "MAE_eqh": {
+   "combine": [
+    "MAE_full50:666:156",
+    "MAE_fullkmix:666:312"
+   ],
+   "n_models": 468,
+   "notes": "same-compute leaves including LP-FT head steps (468 leaf equivalents); tab:main row"
+  },
+  "ResNet_rcombo": {
+   "combine": [
+    "ResNet_lpft5new:117:400",
+    "ResNet_lfkmix:350:400"
+   ],
+   "n_models": 800,
+   "notes": "ResNet main pool"
+  },
+  "ResNet_skA": {
+   "combine": [
+    "ResNet_lpft5new:117:400",
+    "ResNet_lfkmix:350:800"
+   ],
+   "n_models": 1200
+  },
+  "ResNet_skB": {
+   "combine": [
+    "ResNet_lpft5new:117:400",
+    "ResNet_lfkmix:350:1200"
+   ],
+   "n_models": 1600,
+   "notes": "ResNet larger pool"
+  },
+  "ResNet_eqc": {
+   "combine": [
+    "ResNet_full50:2331:20",
+    "ResNet_fullkmix:2331:60"
+   ],
+   "n_models": 80,
+   "notes": "same-compute leaves, backbone steps only (80 leaf equivalents)"
+  },
+  "ResNet_eqh": {
+   "combine": [
+    "ResNet_full50:2331:25",
+    "ResNet_fullkmix:2331:76"
+   ],
+   "n_models": 101,
+   "notes": "same-compute leaves including head steps (101 leaf equivalents); tab:main row"
+  }
+ },
+ "combined_pools_by_budget": {
+  "DINO_mjeqc": [
+   "DINO_mjfull50:159840",
+   "DINO_mjfullkm:119880"
+  ],
+  "MAE_mjeqc": [
+   "MAE_mjfull50:79920",
+   "MAE_mjfullkm:159840"
+  ]
+ },
+ "banks": {
+  "ResNet:real": {
+   "tree": "ResNet",
+   "build_args": null,
+   "description": "labelled leaves only (the Model-J data root; no bank is built)",
+   "used_in": [
+    "tab:main",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "fig:limits"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:real": {
+   "tree": "SupViT",
+   "build_args": null,
+   "description": "labelled leaves only (the Model-J data root; no bank is built)",
+   "used_in": [
+    "tab:main",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "fig:limits"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "MAE:real": {
+   "tree": "MAE",
+   "build_args": null,
+   "description": "labelled leaves only (the Model-J data root; no bank is built)",
+   "used_in": [
+    "tab:main",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "fig:limits"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "DINO:real": {
+   "tree": "DINO",
+   "build_args": null,
+   "description": "labelled leaves only (the Model-J data root; no bank is built)",
+   "used_in": [
+    "tab:main",
+    "tab:collapse",
+    "tab:metrics",
+    "tab:posthoc",
+    "fig:limits"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "ResNet:realall+proxy800_ResNet_rcombo": {
+   "tree": "ResNet",
+   "build_args": "800 all ResNet_rcombo 200",
+   "description": "main pool",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:seeds (text)",
+    "tab:joint",
+    "tab:twostage",
+    "tab:lown",
+    "fig:ncurve",
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:realall+proxy101_ResNet_eqh": {
+   "tree": "ResNet",
+   "build_args": "101 all ResNet_eqh 200",
+   "description": "same compute spent on full-length fixed-recipe leaves",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:joint"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:realall+proxy1600_ResNet_skB": {
+   "tree": "ResNet",
+   "build_args": "1600 all ResNet_skB 200",
+   "description": "larger pool (more compute)",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:seeds (text)",
+    "tab:joint",
+    "tab:twostage",
+    "tab:scaling",
+    "tab:trees"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qC2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qC2400 200",
+   "description": "main pool",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:seeds (text)",
+    "tab:joint",
+    "tab:twostage",
+    "tab:lown",
+    "fig:ncurve",
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:realall+proxy840_SupViT_eqc": {
+   "tree": "SupViT",
+   "build_args": "840 all SupViT_eqc 200",
+   "description": "same compute spent on full-length fixed-recipe leaves",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:joint"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:realall+proxy1200_MAE_mcombo": {
+   "tree": "MAE",
+   "build_args": "1200 all MAE_mcombo 200",
+   "description": "main pool",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:seeds (text)",
+    "tab:joint",
+    "tab:twostage",
+    "tab:lown",
+    "fig:ncurve",
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:realall+proxy468_MAE_eqh": {
+   "tree": "MAE",
+   "build_args": "468 all MAE_eqh 200",
+   "description": "same compute spent on full-length fixed-recipe leaves",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:joint"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:realall+proxy4000_MAE_skC": {
+   "tree": "MAE",
+   "build_args": "4000 all MAE_skC 200",
+   "description": "larger pool (more compute)",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:seeds (text)",
+    "tab:joint",
+    "tab:twostage",
+    "tab:scaling",
+    "tab:trees"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:realall+proxy2000_DINO_dcombo": {
+   "tree": "DINO",
+   "build_args": "2000 all DINO_dcombo 200",
+   "description": "main pool",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:seeds (text)",
+    "tab:joint",
+    "tab:twostage",
+    "tab:lown",
+    "fig:ncurve",
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:realall+proxy140_DINO_eqc": {
+   "tree": "DINO",
+   "build_args": "140 all DINO_eqc 200",
+   "description": "same compute spent on full-length fixed-recipe leaves",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:joint"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:realall+proxy4800_DINO_skC": {
+   "tree": "DINO",
+   "build_args": "4800 all DINO_skC 200",
+   "description": "larger pool (more compute)",
+   "used_in": [
+    "tab:main",
+    "tab:metrics",
+    "tab:posthoc",
+    "tab:seeds (text)",
+    "tab:joint",
+    "tab:twostage",
+    "tab:scaling",
+    "tab:trees"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:realall+proxy80_ResNet_eqc": {
+   "tree": "ResNet",
+   "build_args": "80 all ResNet_eqc 200",
+   "description": "same compute without head steps",
+   "used_in": [
+    "app:recipes (equal compute with head steps)",
+    "tab:posthoc"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "MAE:realall+proxy360_MAE_eqc": {
+   "tree": "MAE",
+   "build_args": "360 all MAE_eqc 200",
+   "description": "same compute without head steps",
+   "used_in": [
+    "app:recipes",
+    "tab:mjeqc",
+    "tab:e4"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:realall+proxy1600_SupViT_qA1600": {
+   "tree": "SupViT",
+   "build_args": "1600 all SupViT_qA1600 200",
+   "description": "matched 1600",
+   "used_in": [
+    "tab:coverage",
+    "tab:seeds",
+    "tab:sc",
+    "tab:imb",
+    "tab:probes",
+    "tab:aug",
+    "tab:diag"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "extk",
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evimbA",
+    "evimbB"
+   ]
+  },
+  "SupViT:realall+proxy400_SupViT_plainkmixL_s400": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_plainkmixL 400",
+   "description": "mixed-k 400 (plain 400 steps)",
+   "used_in": [
+    "tab:coverage",
+    "tab:seeds",
+    "tab:imb",
+    "tab:budget",
+    "fig:length",
+    "tab:lr",
+    "tab:probes",
+    "tab:diag",
+    "tab:selection"
+   ],
+   "probe_seeds": "1,2,3",
+   "env": {
+    "STEPTAG": "1"
+   },
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "extk",
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evimbA",
+    "evimbB"
+   ]
+  },
+  "SupViT:realall+proxy2000_SupViT_qB2000": {
+   "tree": "SupViT",
+   "build_args": "2000 all SupViT_qB2000 200",
+   "description": "matched + mixed-k",
+   "used_in": [
+    "tab:coverage",
+    "tab:seeds",
+    "tab:sc",
+    "tab:diag"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "extk",
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evimbA",
+    "evimbB"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qD2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qD2400 200",
+   "description": "matched + mixed-k + count control",
+   "used_in": [
+    "tab:coverage",
+    "tab:seeds",
+    "tab:baug"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "extk",
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evimbA",
+    "evimbB"
+   ]
+  },
+  "SupViT:realall+proxy2800_SupViT_qE2800": {
+   "tree": "SupViT",
+   "build_args": "2800 all SupViT_qE2800 200",
+   "description": "main pool + 400 imbalance-varied proxies",
+   "used_in": [
+    "tab:imb",
+    "tab:diag23"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "extk",
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evimbA",
+    "evimbB"
+   ]
+  },
+  "SupViT:realall+proxy400_SupViT_pfrmix": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_pfrmix 200",
+   "description": "mixed-fraction 400 alone",
+   "used_in": [
+    "tab:diag"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "extk",
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evimbA",
+    "evimbB"
+   ]
+  },
+  "SupViT:realall+proxy400_SupViT_plainkmix_s50": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_plainkmix 50",
+   "description": "400 mixed-k plain proxies at 50 steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection",
+    "fig:length"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_plainkmix_s100": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_plainkmix 100",
+   "description": "400 mixed-k plain proxies at 100 steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection",
+    "fig:length"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_plainkmix_s200": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_plainkmix 200",
+   "description": "400 mixed-k plain proxies at 200 steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection",
+    "tab:budget"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_plainkmixL_s300": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_plainkmixL 300",
+   "description": "400 mixed-k plain proxies at 300 steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpftkmixS_s25": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpftkmixS 25",
+   "description": "400 mixed-k LP-FT proxies at 25 steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpftkmixS_s50": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpftkmixS 50",
+   "description": "400 mixed-k LP-FT proxies at 50 steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpftkmixS_s100": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpftkmixS 100",
+   "description": "400 mixed-k LP-FT proxies at 100 steps",
+   "used_in": [
+    "fig:length",
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lfkmixL_s200": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lfkmixL 200",
+   "description": "400 mixed-k LP-FT proxies at 200 steps",
+   "used_in": [
+    "fig:length",
+    "app:recipes"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lfkmixL_s400": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lfkmixL 400",
+   "description": "400 mixed-k LP-FT proxies at 400 steps",
+   "used_in": [
+    "fig:length",
+    "app:recipes"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy120_SupViT_fullkmix": {
+   "tree": "SupViT",
+   "build_args": "120 all SupViT_fullkmix 666",
+   "description": "120 full-length mixed-k leaves",
+   "used_in": [
+    "tab:budget",
+    "fig:length (square, 400)",
+    "tab:diag23 (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy240_SupViT_fullkmix": {
+   "tree": "SupViT",
+   "build_args": "240 all SupViT_fullkmix 666",
+   "description": "240 full-length mixed-k leaves",
+   "used_in": [
+    "tab:budget",
+    "fig:length (square, 400)",
+    "tab:diag23 (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_fullkmix": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_fullkmix 666",
+   "description": "400 full-length mixed-k leaves",
+   "used_in": [
+    "tab:budget",
+    "fig:length (square, 400)",
+    "tab:diag23 (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy1600_SupViT_bA": {
+   "tree": "SupViT",
+   "build_args": "1600 all SupViT_bA 200",
+   "description": "fixed-budget allocation",
+   "used_in": [
+    "tab:budget"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy800_SupViT_bB": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_bB 200",
+   "description": "fixed-budget allocation",
+   "used_in": [
+    "tab:budget"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy800_SupViT_bC": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_bC 200",
+   "description": "fixed-budget allocation",
+   "used_in": [
+    "tab:budget"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy800_SupViT_p50pkL": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_p50pkL 200",
+   "description": "400 matched + 400 mixed-k plain proxies",
+   "used_in": [
+    "fig:length (star)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_plain50_s100": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_plain50 100",
+   "description": "400 matched plain proxies at 100 steps",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_plain50_s200": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_plain50 200",
+   "description": "400 matched plain proxies at 200 steps",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy800_SupViT_plain50_s200": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_plain50 200",
+   "description": "800 matched plain proxies",
+   "used_in": [
+    "tab:selection (pool size)",
+    "tab:diag23"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lf50_s200": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lf50 200",
+   "description": "matched LP-FT+200",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpft5new": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft5new 33",
+   "description": "matched LP-FT+33",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15new": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15new 100",
+   "description": "matched LP-FT+100",
+   "used_in": [
+    "app:ablations (recipe imitation, 97.41)",
+    "tab:diag23"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy50_SupViT_lpft15kmix": {
+   "tree": "SupViT",
+   "build_args": "50 all SupViT_lpft15kmix 100",
+   "description": "50 mixed-k LP-FT proxies",
+   "used_in": [
+    "tab:selection (mixed-k pool size)",
+    "tab:diag23",
+    "tab:calib (400)",
+    "tab:sc (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy100_SupViT_lpft15kmix": {
+   "tree": "SupViT",
+   "build_args": "100 all SupViT_lpft15kmix 100",
+   "description": "100 mixed-k LP-FT proxies",
+   "used_in": [
+    "tab:selection (mixed-k pool size)",
+    "tab:diag23",
+    "tab:calib (400)",
+    "tab:sc (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy200_SupViT_lpft15kmix": {
+   "tree": "SupViT",
+   "build_args": "200 all SupViT_lpft15kmix 100",
+   "description": "200 mixed-k LP-FT proxies",
+   "used_in": [
+    "tab:selection (mixed-k pool size)",
+    "tab:selection",
+    "tab:calib (400)",
+    "tab:sc (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15kmix": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15kmix 100",
+   "description": "400 mixed-k LP-FT proxies",
+   "used_in": [
+    "tab:selection (mixed-k pool size)",
+    "tab:diag23",
+    "tab:calib (400)",
+    "tab:sc (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy800_SupViT_lpft15kmix": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_lpft15kmix 100",
+   "description": "800 mixed-k LP-FT proxies",
+   "used_in": [
+    "tab:selection (mixed-k pool size)",
+    "tab:diag23",
+    "tab:calib (400)",
+    "tab:sc (400)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15kmix_calnone": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15kmix 100",
+   "description": "calibration ablation: none",
+   "used_in": [
+    "tab:calib"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "DINO:realall+proxy400_DINO_pkmixL_s300_calnone": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_pkmixL 300",
+   "description": "DINO calibration ablation: none",
+   "used_in": [
+    "app:ablations (calibration on DINO)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none",
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15kmix_calmean": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15kmix 100",
+   "description": "calibration ablation: mean",
+   "used_in": [
+    "tab:calib"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "mean"
+   }
+  },
+  "DINO:realall+proxy400_DINO_pkmixL_s300_calmean": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_pkmixL 300",
+   "description": "DINO calibration ablation: mean",
+   "used_in": [
+    "app:ablations (calibration on DINO)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "mean",
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15kmix_calscale": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15kmix 100",
+   "description": "calibration ablation: scale",
+   "used_in": [
+    "tab:calib"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "scale"
+   }
+  },
+  "DINO:realall+proxy400_DINO_pkmixL_s300_calscale": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_pkmixL 300",
+   "description": "DINO calibration ablation: scale",
+   "used_in": [
+    "app:ablations (calibration on DINO)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "scale",
+    "STEPTAG": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15kmix_shuf": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15kmix 100",
+   "description": "labels shuffled across proxies",
+   "used_in": [
+    "tab:diag23"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "SHUF": "1"
+   }
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15k20": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15k20 100",
+   "description": "k=20-only proxies",
+   "used_in": [
+    "tab:diag23"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15kwide": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15kwide 100",
+   "description": "k~U[5,95]",
+   "used_in": [
+    "app:ablations (class-count range)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15mjkmix": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15mjkmix 100",
+   "description": "mixed-k with random recipes",
+   "used_in": [
+    "app:ablations (recipe imitation)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_lpft15mj50": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lpft15mj50 100",
+   "description": "matched with random recipes",
+   "used_in": [
+    "app:ablations (recipe imitation)"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy800_SupViT_k50kmix": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_k50kmix 200",
+   "description": "LP-FT matched + mixed-k",
+   "used_in": [
+    "tab:diag23"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy800_SupViT_mj50mjkmix": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_mj50mjkmix 200",
+   "description": "random-recipe matched + mixed-k",
+   "used_in": [
+    "tab:diag23"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy800_SupViT_lfcombo": {
+   "tree": "SupViT",
+   "build_args": "800 all SupViT_lfcombo 200",
+   "description": "LP-FT long combo",
+   "used_in": [
+    "tab:diag23"
+   ],
+   "probe_seeds": "1"
+  },
+  "SupViT:realall+proxy400_SupViT_lrm03kmix": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lrm03kmix 400",
+   "description": "learning-rate variant",
+   "used_in": [
+    "tab:lr"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ]
+  },
+  "SupViT:realall+proxy400_SupViT_lrm3kmix": {
+   "tree": "SupViT",
+   "build_args": "400 all SupViT_lrm3kmix 400",
+   "description": "learning-rate variant",
+   "used_in": [
+    "tab:lr"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ]
+  },
+  "SupViT:realall+proxy1600_SupViT_augnoise_calnone": {
+   "tree": "SupViT",
+   "build_args": "1600 all SupViT_augnoise 200",
+   "description": "weight-space augmentation 'noise' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug",
+    "tab:diag23"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "DINO:realall+proxy1600_DINO_augnoise_calnone": {
+   "tree": "DINO",
+   "build_args": "1600 all DINO_augnoise 200",
+   "description": "weight-space augmentation 'noise' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "SupViT:realall+proxy1600_SupViT_augdrop_calnone": {
+   "tree": "SupViT",
+   "build_args": "1600 all SupViT_augdrop 200",
+   "description": "weight-space augmentation 'drop' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "DINO:realall+proxy1600_DINO_augdrop_calnone": {
+   "tree": "DINO",
+   "build_args": "1600 all DINO_augdrop 200",
+   "description": "weight-space augmentation 'drop' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "SupViT:realall+proxy1600_SupViT_augscale_calnone": {
+   "tree": "SupViT",
+   "build_args": "1600 all SupViT_augscale 200",
+   "description": "weight-space augmentation 'scale' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "DINO:realall+proxy1600_DINO_augscale_calnone": {
+   "tree": "DINO",
+   "build_args": "1600 all DINO_augscale 200",
+   "description": "weight-space augmentation 'scale' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "SupViT:realall+proxy1600_SupViT_augunion_calnone": {
+   "tree": "SupViT",
+   "build_args": "1600 all SupViT_augunion 200",
+   "description": "weight-space augmentation 'union' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug",
+    "tab:diag23"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "DINO:realall+proxy1600_DINO_augunion_calnone": {
+   "tree": "DINO",
+   "build_args": "1600 all DINO_augunion 200",
+   "description": "weight-space augmentation 'union' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "SupViT:realall+proxy1600_SupViT_augmixup_calnone": {
+   "tree": "SupViT",
+   "build_args": "1600 all SupViT_augmixup 200",
+   "description": "weight-space augmentation 'mixup' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "DINO:realall+proxy1600_DINO_augmixup_calnone": {
+   "tree": "DINO",
+   "build_args": "1600 all DINO_augmixup 200",
+   "description": "weight-space augmentation 'mixup' of the labelled leaves (analysis/weightspace_augmentation.py)",
+   "used_in": [
+    "tab:aug"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "CAL": "none"
+   }
+  },
+  "SupViT:realall+proxy2400_SupViT_qEbaugA2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEbaugA2400 200",
+   "description": "shift along b, 400 pairs (seeds 1-3)",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEbaugB2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEbaugB2400 200",
+   "description": "shift along b, 50 pairs",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEbaugC2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEbaugC2400 200",
+   "description": "shift along b, 10 pairs",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEbrandA2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEbrandA2400 200",
+   "description": "random direction",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEmaugA2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEmaugA2400 200",
+   "description": "shrink + b",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEnaugA2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEnaugA2400 200",
+   "description": "shrink + b + noise",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEsaugA2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEsaugA2400 200",
+   "description": "scale only (not in the table)",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEraugA2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEraugA2400 200",
+   "description": "random perturbation of the same size as maugA (not in the table)",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "SupViT:realall+proxy2400_SupViT_qEmaugB2400": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_qEmaugB2400 200",
+   "description": "shrink + b, 50 pairs (not in the table)",
+   "used_in": [
+    "tab:baug"
+   ],
+   "probe_seeds": "1",
+   "eval_sets": [
+    "evfrA",
+    "evfrB",
+    "evfrC",
+    "evfrD",
+    "evfrE",
+    "evalk",
+    "mjk",
+    "extk"
+   ]
+  },
+  "DINO:realall+proxy1600": {
+   "tree": "DINO",
+   "build_args": "1600 all",
+   "description": "matched 1600 (DINO_new; default prefix, no suffix)",
+   "used_in": [
+    "tab:trees",
+    "tab:frac_trees",
+    "tab:selection",
+    "tab:sc",
+    "tab:imb",
+    "tab:probes",
+    "tab:aug",
+    "tab:diag"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy600": {
+   "tree": "DINO",
+   "build_args": "600 all",
+   "description": "matched 600",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy400_DINO_pkmixL_s150": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_pkmixL 150",
+   "description": "mixed-k 400 at 150 steps ('clean' row)",
+   "used_in": [
+    "tab:selection",
+    "tab:robust"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "DINO:realall+proxy400_DINO_pkmixL_s300": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_pkmixL 300",
+   "description": "mixed-k 400 at 300 steps",
+   "used_in": [
+    "tab:selection",
+    "tab:trees",
+    "tab:scaling",
+    "tab:budget_dino",
+    "tab:mjeqc",
+    "tab:e4",
+    "tab:frac_trees",
+    "tab:sc",
+    "tab:imb",
+    "tab:probes",
+    "tab:diag"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "DINO:realall+proxy800_DINO_pkmixL_s300": {
+   "tree": "DINO",
+   "build_args": "800 all DINO_pkmixL 300",
+   "description": "mixed-k 800",
+   "used_in": [
+    "tab:scaling",
+    "tab:budget_dino"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "DINO:realall+proxy1600_DINO_pkmixL_s300": {
+   "tree": "DINO",
+   "build_args": "1600 all DINO_pkmixL 300",
+   "description": "mixed-k 1600",
+   "used_in": [
+    "tab:scaling",
+    "tab:budget_dino"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "DINO:realall+proxy3200_DINO_pkmixL_s300": {
+   "tree": "DINO",
+   "build_args": "3200 all DINO_pkmixL 300",
+   "description": "mixed-k 3200",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "DINO:realall+proxy2400_DINO_skA": {
+   "tree": "DINO",
+   "build_args": "2400 all DINO_skA 200",
+   "description": "combo, 800 mixed-k",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy3200_DINO_skB": {
+   "tree": "DINO",
+   "build_args": "3200 all DINO_skB 200",
+   "description": "combo, 1600 mixed-k",
+   "used_in": [
+    "tab:scaling",
+    "tab:trees",
+    "tab:seeds (text)"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy400_DINO_pfrmix": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_pfrmix 300",
+   "description": "mixed-fraction 400",
+   "used_in": [
+    "tab:frac_trees",
+    "tab:diag"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy2400_DINO_fcombo": {
+   "tree": "DINO",
+   "build_args": "2400 all DINO_fcombo 200",
+   "description": "matched + mixed-k + mixed-fraction",
+   "used_in": [
+    "tab:frac_trees",
+    "tab:imb"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy2800_DINO_gcombo": {
+   "tree": "DINO",
+   "build_args": "2800 all DINO_gcombo 200",
+   "description": "+ low-fraction 400",
+   "used_in": [
+    "tab:frac_trees"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy2800_DINO_hctl": {
+   "tree": "DINO",
+   "build_args": "2800 all DINO_hctl 200",
+   "description": "count control (400 more matched)",
+   "used_in": [
+    "tab:frac_trees"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy400_DINO_mjkmix_s300": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_mjkmix 300",
+   "description": "mixed-k with random recipes",
+   "used_in": [
+    "tab:mjeqc"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "DINO:realall+proxy60_DINO_fullkmix": {
+   "tree": "DINO",
+   "build_args": "60 all DINO_fullkmix 1998",
+   "description": "60 full-length mixed-k leaves",
+   "used_in": [
+    "tab:budget_dino"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy120_DINO_fullkmix": {
+   "tree": "DINO",
+   "build_args": "120 all DINO_fullkmix 1998",
+   "description": "120 full-length mixed-k leaves",
+   "used_in": [
+    "tab:budget_dino"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy240_DINO_fullkmix": {
+   "tree": "DINO",
+   "build_args": "240 all DINO_fullkmix 1998",
+   "description": "240 full-length mixed-k leaves",
+   "used_in": [
+    "tab:budget_dino"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:realall+proxy<n>_DINO_mjeqc": {
+   "tree": "DINO",
+   "build_args": "<n> all DINO_mjeqc 200",
+   "description": "full-length random-recipe leaves at the eqc budget (scripts/helpers/combine_budget.py; n=156)",
+   "used_in": [
+    "tab:mjeqc",
+    "tab:e4"
+   ],
+   "probe_seeds": "1,2,3",
+   "notes": "Pool built with combine_budget: DINO_mjfull50:159840 DINO_mjfullkm:119880"
+  },
+  "DINO:realall+proxy400_DINO_stSkmix_s150": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_stSkmix 150",
+   "description": "proxy requirement test",
+   "used_in": [
+    "tab:robust"
+   ],
+   "probe_seeds": "1,2,3",
+   "env": {
+    "STEPTAG": "1"
+   },
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ]
+  },
+  "DINO:realall+proxy400_DINO_stMkmix_s150": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_stMkmix 150",
+   "description": "proxy requirement test",
+   "used_in": [
+    "tab:robust"
+   ],
+   "probe_seeds": "1,2,3",
+   "env": {
+    "STEPTAG": "1"
+   },
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ]
+  },
+  "DINO:realall+proxy400_DINO_corkmix_s150": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_corkmix 150",
+   "description": "proxy requirement test",
+   "used_in": [
+    "tab:robust"
+   ],
+   "probe_seeds": "1,2,3",
+   "env": {
+    "STEPTAG": "1"
+   },
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ]
+  },
+  "DINO:realall+proxy400_DINO_lnkmix_s150": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_lnkmix 150",
+   "description": "proxy requirement test",
+   "used_in": [
+    "tab:robust"
+   ],
+   "probe_seeds": "1,2,3",
+   "env": {
+    "STEPTAG": "1"
+   },
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ]
+  },
+  "DINO:realall+proxy400_DINO_synkmix_s150": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_synkmix 150",
+   "description": "proxy requirement test",
+   "used_in": [
+    "tab:robust"
+   ],
+   "probe_seeds": "1,2,3",
+   "env": {
+    "STEPTAG": "1"
+   },
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ]
+  },
+  "DINO:realall+proxy400_DINO_pkmixL_s150 (seeds)": {
+   "tree": "DINO",
+   "build_args": "400 all DINO_pkmixL 150",
+   "description": "clean baseline of tab:robust",
+   "used_in": [
+    "tab:robust"
+   ],
+   "probe_seeds": "1,2,3",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy400_MAE_lpftnew": {
+   "tree": "MAE",
+   "build_args": "400 all MAE_lpftnew 100",
+   "description": "matched 400",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1"
+  },
+  "MAE:realall+proxy800_MAE_lpftnew": {
+   "tree": "MAE",
+   "build_args": "800 all MAE_lpftnew 100",
+   "description": "matched 800",
+   "used_in": [
+    "tab:selection",
+    "tab:frac_trees",
+    "tab:diag"
+   ],
+   "probe_seeds": "1"
+  },
+  "MAE:realall+proxy400_MAE_lfkmix_s200": {
+   "tree": "MAE",
+   "build_args": "400 all MAE_lfkmix 200",
+   "description": "LP-FT mixed-k at 200",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy400_MAE_lfkmix_s400": {
+   "tree": "MAE",
+   "build_args": "400 all MAE_lfkmix 400",
+   "description": "LP-FT mixed-k at 400",
+   "used_in": [
+    "tab:selection",
+    "tab:trees",
+    "tab:diag"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy400_MAE_plkmix_s150": {
+   "tree": "MAE",
+   "build_args": "400 all MAE_plkmix 150",
+   "description": "plain mixed-k at 150",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy400_MAE_plkmix_s300": {
+   "tree": "MAE",
+   "build_args": "400 all MAE_plkmix 300",
+   "description": "plain mixed-k 400",
+   "used_in": [
+    "tab:selection",
+    "tab:trees",
+    "tab:scaling",
+    "tab:mjeqc",
+    "tab:e4",
+    "tab:frac_trees",
+    "tab:diag"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy800_MAE_plkmix_s300": {
+   "tree": "MAE",
+   "build_args": "800 all MAE_plkmix 300",
+   "description": "plain mixed-k 800",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy1600_MAE_plkmix_s300": {
+   "tree": "MAE",
+   "build_args": "1600 all MAE_plkmix 300",
+   "description": "plain mixed-k 1600",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy3200_MAE_plkmix_s300": {
+   "tree": "MAE",
+   "build_args": "3200 all MAE_plkmix 300",
+   "description": "plain mixed-k 3200",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy1200_MAE_pcombo": {
+   "tree": "MAE",
+   "build_args": "1200 all MAE_pcombo 200",
+   "description": "matched + plain mixed-k 400 ('combination')",
+   "used_in": [
+    "tab:scaling",
+    "tab:trees",
+    "tab:frac_trees"
+   ],
+   "probe_seeds": "1"
+  },
+  "MAE:realall+proxy1600_MAE_skA": {
+   "tree": "MAE",
+   "build_args": "1600 all MAE_skA 200",
+   "description": "combo, 800 mixed-k",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1"
+  },
+  "MAE:realall+proxy2400_MAE_skB": {
+   "tree": "MAE",
+   "build_args": "2400 all MAE_skB 200",
+   "description": "combo, 1600 mixed-k",
+   "used_in": [
+    "tab:scaling",
+    "tab:trees",
+    "tab:seeds (text)"
+   ],
+   "probe_seeds": "1"
+  },
+  "MAE:realall+proxy400_MAE_pfrmix": {
+   "tree": "MAE",
+   "build_args": "400 all MAE_pfrmix 300",
+   "description": "mixed-fraction 400",
+   "used_in": [
+    "tab:diag"
+   ],
+   "probe_seeds": "1"
+  },
+  "MAE:realall+proxy1600_MAE_frcombo": {
+   "tree": "MAE",
+   "build_args": "1600 all MAE_frcombo 200",
+   "description": "matched + plain mixed-k + mixed-fraction",
+   "used_in": [
+    "tab:frac_trees",
+    "tab:diag"
+   ],
+   "probe_seeds": "1"
+  },
+  "MAE:realall+proxy400_MAE_mjkmix_s300": {
+   "tree": "MAE",
+   "build_args": "400 all MAE_mjkmix 300",
+   "description": "mixed-k with random recipes",
+   "used_in": [
+    "tab:mjeqc"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "MAE:realall+proxy<n>_MAE_mjeqc": {
+   "tree": "MAE",
+   "build_args": "<n> all MAE_mjeqc 200",
+   "description": "full-length random-recipe leaves at the eqc budget (n=131)",
+   "used_in": [
+    "tab:mjeqc",
+    "tab:e4"
+   ],
+   "probe_seeds": "1,2,3",
+   "notes": "Pool built with combine_budget: MAE_mjfull50:79920 MAE_mjfullkm:159840"
+  },
+  "ResNet:realall+proxy400_ResNet_lpft5new": {
+   "tree": "ResNet",
+   "build_args": "400 all ResNet_lpft5new 117",
+   "description": "matched 400",
+   "used_in": [
+    "tab:trees"
+   ],
+   "probe_seeds": "1"
+  },
+  "ResNet:realall+proxy400_ResNet_lfkmix_s175": {
+   "tree": "ResNet",
+   "build_args": "400 all ResNet_lfkmix 175",
+   "description": "mixed-k at 175",
+   "used_in": [
+    "tab:selection"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "ResNet:realall+proxy400_ResNet_lfkmix_s350": {
+   "tree": "ResNet",
+   "build_args": "400 all ResNet_lfkmix 350",
+   "description": "mixed-k 400",
+   "used_in": [
+    "tab:selection",
+    "tab:trees",
+    "tab:scaling"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "ResNet:realall+proxy800_ResNet_lfkmix_s350": {
+   "tree": "ResNet",
+   "build_args": "800 all ResNet_lfkmix 350",
+   "description": "mixed-k 800",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "ResNet:realall+proxy1200_ResNet_lfkmix_s350": {
+   "tree": "ResNet",
+   "build_args": "1200 all ResNet_lfkmix 350",
+   "description": "mixed-k 1200",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "STEPTAG": "1"
+   }
+  },
+  "ResNet:realall+proxy1200_ResNet_skA": {
+   "tree": "ResNet",
+   "build_args": "1200 all ResNet_skA 200",
+   "description": "combo, 800 mixed-k",
+   "used_in": [
+    "tab:scaling"
+   ],
+   "probe_seeds": "1"
+  },
+  "ResNet:real100": {
+   "tree": "ResNet",
+   "build_args": "0 r100only",
+   "description": "100 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:real100rs1, real100rs2": {
+   "tree": "ResNet",
+   "build_args": "0 r100only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "ResNet:real100+proxy800_ResNet_rcombo": {
+   "tree": "ResNet",
+   "build_args": "800 r100 ResNet_rcombo 200",
+   "description": "100 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:real200": {
+   "tree": "ResNet",
+   "build_args": "0 r200only",
+   "description": "200 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:real200rs1, real200rs2": {
+   "tree": "ResNet",
+   "build_args": "0 r200only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "ResNet:real200+proxy800_ResNet_rcombo": {
+   "tree": "ResNet",
+   "build_args": "800 r200 ResNet_rcombo 200",
+   "description": "200 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:real400": {
+   "tree": "ResNet",
+   "build_args": "0 r400only",
+   "description": "400 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "ResNet:real400rs1, real400rs2": {
+   "tree": "ResNet",
+   "build_args": "0 r400only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "ResNet:real400+proxy800_ResNet_rcombo": {
+   "tree": "ResNet",
+   "build_args": "800 r400 ResNet_rcombo 200",
+   "description": "400 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:real100": {
+   "tree": "SupViT",
+   "build_args": "0 r100only",
+   "description": "100 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:real100rs1, real100rs2": {
+   "tree": "SupViT",
+   "build_args": "0 r100only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "SupViT:real100+proxy2400_SupViT_qC2400": {
+   "tree": "SupViT",
+   "build_args": "2400 r100 SupViT_qC2400 200",
+   "description": "100 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:real200": {
+   "tree": "SupViT",
+   "build_args": "0 r200only",
+   "description": "200 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:real200rs1, real200rs2": {
+   "tree": "SupViT",
+   "build_args": "0 r200only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "SupViT:real200+proxy2400_SupViT_qC2400": {
+   "tree": "SupViT",
+   "build_args": "2400 r200 SupViT_qC2400 200",
+   "description": "200 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:real400": {
+   "tree": "SupViT",
+   "build_args": "0 r400only",
+   "description": "400 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:real400rs1, real400rs2": {
+   "tree": "SupViT",
+   "build_args": "0 r400only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "SupViT:real400+proxy2400_SupViT_qC2400": {
+   "tree": "SupViT",
+   "build_args": "2400 r400 SupViT_qC2400 200",
+   "description": "400 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:real100": {
+   "tree": "MAE",
+   "build_args": "0 r100only",
+   "description": "100 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:real100rs1, real100rs2": {
+   "tree": "MAE",
+   "build_args": "0 r100only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "MAE:real100+proxy1200_MAE_mcombo": {
+   "tree": "MAE",
+   "build_args": "1200 r100 MAE_mcombo 200",
+   "description": "100 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:real200": {
+   "tree": "MAE",
+   "build_args": "0 r200only",
+   "description": "200 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:real200rs1, real200rs2": {
+   "tree": "MAE",
+   "build_args": "0 r200only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "MAE:real200+proxy1200_MAE_mcombo": {
+   "tree": "MAE",
+   "build_args": "1200 r200 MAE_mcombo 200",
+   "description": "200 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:real400": {
+   "tree": "MAE",
+   "build_args": "0 r400only",
+   "description": "400 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "MAE:real400rs1, real400rs2": {
+   "tree": "MAE",
+   "build_args": "0 r400only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "MAE:real400+proxy1200_MAE_mcombo": {
+   "tree": "MAE",
+   "build_args": "1200 r400 MAE_mcombo 200",
+   "description": "400 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:real100": {
+   "tree": "DINO",
+   "build_args": "0 r100only",
+   "description": "100 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:real100rs1, real100rs2": {
+   "tree": "DINO",
+   "build_args": "0 r100only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "DINO:real100+proxy2000_DINO_dcombo": {
+   "tree": "DINO",
+   "build_args": "2000 r100 DINO_dcombo 200",
+   "description": "100 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:real200": {
+   "tree": "DINO",
+   "build_args": "0 r200only",
+   "description": "200 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:real200rs1, real200rs2": {
+   "tree": "DINO",
+   "build_args": "0 r200only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "DINO:real200+proxy2000_DINO_dcombo": {
+   "tree": "DINO",
+   "build_args": "2000 r200 DINO_dcombo 200",
+   "description": "200 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:real400": {
+   "tree": "DINO",
+   "build_args": "0 r400only",
+   "description": "400 labelled leaves (seed-0 subset), no proxies",
+   "used_in": [
+    "tab:ncurve",
+    "tab:lown",
+    "fig:limits (a)",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "DINO:real400rs1, real400rs2": {
+   "tree": "DINO",
+   "build_args": "0 r400only",
+   "description": "independently drawn subsets",
+   "used_in": [
+    "tab:ncurve (ranges)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "DINO:real400+proxy2000_DINO_dcombo": {
+   "tree": "DINO",
+   "build_args": "2000 r400 DINO_dcombo 200",
+   "description": "400 labelled leaves + main pool (calibration statistics from these leaves)",
+   "used_in": [
+    "tab:lown",
+    "fig:ncurve"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk"
+   ]
+  },
+  "SupViT:real50": {
+   "tree": "SupViT",
+   "build_args": "0 r50only",
+   "description": "50 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:real150": {
+   "tree": "SupViT",
+   "build_args": "0 r150only",
+   "description": "150 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:real300": {
+   "tree": "SupViT",
+   "build_args": "0 r300only",
+   "description": "300 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:real550": {
+   "tree": "SupViT",
+   "build_args": "0 r550only",
+   "description": "550 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "ResNet:real50": {
+   "tree": "ResNet",
+   "build_args": "0 r50only",
+   "description": "50 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "ResNet:real150": {
+   "tree": "ResNet",
+   "build_args": "0 r150only",
+   "description": "150 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "ResNet:real300": {
+   "tree": "ResNet",
+   "build_args": "0 r300only",
+   "description": "300 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "ResNet:real550": {
+   "tree": "ResNet",
+   "build_args": "0 r550only",
+   "description": "550 labelled leaves (nested seed-0 subset)",
+   "used_in": [
+    "tab:ncurve",
+    "fig:limits (a)"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:real100rs1+proxy2400_SupViT_qC2400, real100rs2+proxy2400_SupViT_qC2400": {
+   "tree": "SupViT",
+   "build_args": "2400 r100 SupViT_qC2400 200",
+   "description": "other subsets of 100 labelled leaves + main pool",
+   "used_in": [
+    "app:lown (text)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "SupViT:realall+proxy2400_SupViT_rep1": {
+   "tree": "SupViT",
+   "build_args": "2400 all SupViT_rep1 200",
+   "description": "regenerated main pool (replicate 1)",
+   "used_in": [
+    "tab:regen"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ],
+   "notes": "A second replicate (rep2) was generated partially and paused; tab:regen uses replicate 1."
+  },
+  "DINO:real100rs1+proxy2000_DINO_dcombo, real100rs2+proxy2000_DINO_dcombo": {
+   "tree": "DINO",
+   "build_args": "2000 r100 DINO_dcombo 200",
+   "description": "other subsets of 100 labelled leaves + main pool",
+   "used_in": [
+    "app:lown (text)"
+   ],
+   "probe_seeds": "1",
+   "env": {
+    "RSEED": "1 or 2"
+   }
+  },
+  "DINO:realall+proxy2000_DINO_rep1": {
+   "tree": "DINO",
+   "build_args": "2000 all DINO_rep1 200",
+   "description": "regenerated main pool (replicate 1)",
+   "used_in": [
+    "tab:regen"
+   ],
+   "probe_seeds": "1,2,3",
+   "eval_sets": [
+    "evalk",
+    "mjk",
+    "evfrA"
+   ],
+   "notes": "A second replicate (rep2) was generated partially and paused; tab:regen uses replicate 1."
+  },
+  "MAE:proxyonly400_MAE_lpftnew": {
+   "tree": "MAE",
+   "build_args": "400 proxyonly MAE_lpftnew 100",
+   "description": "proxies only (labelled leaves give only their label-free mean)",
+   "used_in": [
+    "tab:shadow (71.6)"
+   ],
+   "probe_seeds": "1"
+  },
+  "DINO:proxyonly600": {
+   "tree": "DINO",
+   "build_args": "600 proxyonly",
+   "description": "proxies only (600 DINO_new)",
+   "used_in": [
+    "tab:shadow (62.9)"
+   ],
+   "probe_seeds": "1",
+   "notes": "The SupViT proxies-only number of tab:shadow (75.1) comes from an earlier version of the pipeline (LP-FT k=50 proxies) that is not part of this release."
+  },
+  "ResNet:realall+pseudomjk<seed>": {
+   "tree": "ResNet",
+   "build_args": "analysis/transductive_pseudo_labels.py DEVICE TREE SEED mjk",
+   "description": "labelled leaves + pseudo-labelled audited leaves (k-shift-MJ)",
+   "used_in": [
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:realall+pseudomjk<seed>": {
+   "tree": "SupViT",
+   "build_args": "analysis/transductive_pseudo_labels.py DEVICE TREE SEED mjk",
+   "description": "labelled leaves + pseudo-labelled audited leaves (k-shift-MJ)",
+   "used_in": [
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "MAE:realall+pseudomjk<seed>": {
+   "tree": "MAE",
+   "build_args": "analysis/transductive_pseudo_labels.py DEVICE TREE SEED mjk",
+   "description": "labelled leaves + pseudo-labelled audited leaves (k-shift-MJ)",
+   "used_in": [
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "DINO:realall+pseudomjk<seed>": {
+   "tree": "DINO",
+   "build_args": "analysis/transductive_pseudo_labels.py DEVICE TREE SEED mjk",
+   "description": "labelled leaves + pseudo-labelled audited leaves (k-shift-MJ)",
+   "used_in": [
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3"
+  },
+  "SupViT:realall+pseudoextk<seed>": {
+   "tree": "SupViT",
+   "build_args": "analysis/transductive_pseudo_labels.py DEVICE SupViT SEED extk",
+   "description": "pseudo-labelled k-extreme leaves",
+   "used_in": [
+    "tab:transductive"
+   ],
+   "probe_seeds": "1,2,3"
+  }
+ }
+}

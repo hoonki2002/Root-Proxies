@@ -1,0 +1,76 @@
+# exp78: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp78/diag.log
+real 700 proxies 900 matrices 56
+label rate real 0.4828571379184723 proxy 0.4788888990879059 per-label real [0.48, 0.5, 0.49, 0.48, 0.49, 0.48, 0.47, 0.48, 0.49, 0.48, 0.5, 0.47, 0.49, 0.47, 0.5, 0.47, 0.49, 0.49, 0.47]
+median ||dW|| real 0.24249710142612457 proxy 0.1372489631175995
+RESULT raw R->R: acc 51.16 auc 51.81 maj 51.16 (val 53.16, lam 10000.0)
+RESULT raw R100->R: acc 50.45 auc 51.49 maj 50.37 (val 50.05, lam 100000.0)
+RESULT raw P->P: acc 52.39 auc 52.11 maj 51.58 (val 51.68, lam 10000.0)
+RESULT raw P->R: acc 52.34 auc 49.43 maj 52.79 (val 49.74, lam 100000.0)
+RESULT raw R+P->R: acc 51.87 auc 51.32 maj 52.79 (val 51.79, lam 10000.0)
+RESULT raw R100+P->R: acc 51.95 auc 50.64 maj 51.89 (val 50.26, lam 100000.0)
+RESULT norm R->R: acc 51.18 auc 50.56 maj 51.16 (val 51.74, lam 100000.0)
+RESULT norm R100->R: acc 50.39 auc 51.98 maj 50.37 (val 50.05, lam 100000.0)
+RESULT norm P->P: acc 51.79 auc 52.2 maj 51.58 (val 51.47, lam 1000.0)
+RESULT norm P->R: acc 52.42 auc 48.51 maj 52.79 (val 49.79, lam 100000.0)
+RESULT norm R+P->R: acc 52.92 auc 49.87 maj 52.79 (val 50.84, lam 100000.0)
+RESULT norm R100+P->R: acc 52.18 auc 50.27 maj 51.89 (val 48.89, lam 100000.0)
+LAYER 0.k_proj: R->R auc 51.02 acc 51.24 | P->P auc 51.89 acc 51.97
+LAYER 0.v_proj: R->R auc 50.71 acc 50.58 | P->P auc 52.12 acc 52.71
+LAYER 1.k_proj: R->R auc 52.37 acc 51.71 | P->P auc 49.2 acc 51.34
+LAYER 1.v_proj: R->R auc 50.83 acc 50.89 | P->P auc 51.99 acc 52.13
+LAYER 2.k_proj: R->R auc 49.37 acc 50.76 | P->P auc 47.05 acc 48.13
+LAYER 2.v_proj: R->R auc 48.5 acc 49.82 | P->P auc 51.49 acc 51.18
+LAYER 3.k_proj: R->R auc 51.64 acc 50.92 | P->P auc 51.48 acc 52.11
+LAYER 3.v_proj: R->R auc 49.2 acc 50.37 | P->P auc 49.25 acc 50.74
+LAYER 4.k_proj: R->R auc 48.93 acc 49.18 | P->P auc 51.96 acc 52.16
+LAYER 4.v_proj: R->R auc 51.25 acc 50.79 | P->P auc 50.38 acc 51.0
+LAYER 5.k_proj: R->R auc 47.86 acc 50.11 | P->P auc 48.68 acc 49.71
+LAYER 5.v_proj: R->R auc 51.3 acc 50.34 | P->P auc 52.63 acc 52.21
+LAYER 6.k_proj: R->R auc 50.24 acc 50.71 | P->P auc 51.8 acc 51.82
+LAYER 6.v_proj: R->R auc 50.82 acc 50.45 | P->P auc 50.08 acc 50.84
+LAYER 7.k_proj: R->R auc 49.24 acc 50.84 | P->P auc 50.71 acc 52.05
+LAYER 7.v_proj: R->R auc 48.37 acc 50.39 | P->P auc 51.99 acc 52.21
+LAYER 8.k_proj: R->R auc 49.0 acc 49.87 | P->P auc 48.86 acc 49.37
+LAYER 8.v_proj: R->R auc 49.76 acc 49.61 | P->P auc 49.93 acc 51.95
+LAYER 9.k_proj: R->R auc 49.77 acc 51.29 | P->P auc 48.25 acc 48.71
+LAYER 9.v_proj: R->R auc 51.82 acc 51.26 | P->P auc 51.4 acc 51.0
+LAYER 10.k_proj: R->R auc 51.32 acc 51.42 | P->P auc 48.31 acc 48.29
+LAYER 10.v_proj: R->R auc 49.11 acc 50.08 | P->P auc 47.97 acc 51.34
+LAYER 11.k_proj: R->R auc 49.79 acc 51.11 | P->P auc 51.52 acc 50.5
+LAYER 11.v_proj: R->R auc 49.33 acc 49.79 | P->P auc 51.28 acc 52.16
+LAYER 12.k_proj: R->R auc 51.35 acc 51.37 | P->P auc 50.27 acc 50.0
+LAYER 12.v_proj: R->R auc 47.47 acc 48.82 | P->P auc 49.94 acc 51.71
+LAYER 13.k_proj: R->R auc 50.12 acc 50.71 | P->P auc 50.48 acc 51.47
+LAYER 13.v_proj: R->R auc 48.69 acc 50.5 | P->P auc 47.64 acc 48.47
+LAYER 14.k_proj: R->R auc 50.39 acc 50.74 | P->P auc 49.82 acc 50.42
+LAYER 14.v_proj: R->R auc 48.36 acc 50.82 | P->P auc 46.53 acc 47.18
+LAYER 15.k_proj: R->R auc 51.54 acc 51.03 | P->P auc 50.62 acc 50.24
+LAYER 15.v_proj: R->R auc 50.12 acc 50.61 | P->P auc 48.53 acc 51.45
+LAYER 16.k_proj: R->R auc 50.48 acc 50.16 | P->P auc 49.95 acc 51.76
+LAYER 16.v_proj: R->R auc 51.92 acc 50.63 | P->P auc 50.77 acc 50.45
+LAYER 17.k_proj: R->R auc 51.15 acc 51.26 | P->P auc 48.79 acc 49.42
+LAYER 17.v_proj: R->R auc 47.72 acc 48.74 | P->P auc 52.03 acc 51.13
+LAYER 18.k_proj: R->R auc 48.42 acc 48.76 | P->P auc 48.87 acc 48.71
+LAYER 18.v_proj: R->R auc 51.57 acc 51.55 | P->P auc 49.28 acc 50.03
+LAYER 19.k_proj: R->R auc 49.05 acc 50.03 | P->P auc 50.52 acc 50.24
+LAYER 19.v_proj: R->R auc 51.02 acc 50.39 | P->P auc 50.39 acc 50.21
+LAYER 20.k_proj: R->R auc 49.96 acc 50.0 | P->P auc 50.14 acc 50.39
+LAYER 20.v_proj: R->R auc 52.26 acc 52.21 | P->P auc 52.28 acc 51.63
+LAYER 21.k_proj: R->R auc 50.86 acc 51.53 | P->P auc 48.99 acc 49.05
+LAYER 21.v_proj: R->R auc 47.73 acc 49.53 | P->P auc 48.6 acc 49.16
+LAYER 22.k_proj: R->R auc 51.95 acc 51.34 | P->P auc 49.58 acc 49.47
+LAYER 22.v_proj: R->R auc 51.69 acc 50.21 | P->P auc 49.48 acc 50.47
+LAYER 23.k_proj: R->R auc 48.64 acc 50.42 | P->P auc 48.99 acc 49.45
+LAYER 23.v_proj: R->R auc 48.62 acc 48.97 | P->P auc 49.71 acc 50.21
+LAYER 24.k_proj: R->R auc 51.9 acc 51.58 | P->P auc 50.74 acc 51.53
+LAYER 24.v_proj: R->R auc 50.62 acc 50.47 | P->P auc 50.62 acc 50.79
+LAYER 25.k_proj: R->R auc 49.08 acc 50.61 | P->P auc 49.57 acc 50.24
+LAYER 25.v_proj: R->R auc 50.81 acc 50.21 | P->P auc 48.65 acc 50.24
+LAYER 26.k_proj: R->R auc 51.64 acc 51.29 | P->P auc 50.67 acc 52.24
+LAYER 26.v_proj: R->R auc 50.18 acc 50.82 | P->P auc 51.7 acc 51.26
+LAYER 27.k_proj: R->R auc 50.64 acc 50.95 | P->P auc 47.13 acc 48.08
+LAYER 27.v_proj: R->R auc 49.84 acc 51.08 | P->P auc 49.19 acc 49.21
+saved

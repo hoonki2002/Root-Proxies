@@ -1,0 +1,114 @@
+# exp107: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp107/build.log
+{"tree": "MAE", "mode": "r100", "n_real": 100, "n_proxy": 1200, "scale": 8.250259595558296, "real_norm": 3.7330954795294353, "proxy_norm": 0.4524821838987015}
+{"tree": "ResNet", "mode": "r100", "n_real": 100, "n_proxy": 800, "scale": 1.765233947187181, "real_norm": 13.342767204691986, "proxy_norm": 7.5586395933259}
+{"tree": "MAE", "mode": "r200", "n_real": 200, "n_proxy": 1200, "scale": 8.064880874959043, "real_norm": 3.6492149111843384, "proxy_norm": 0.4524821838987015}
+{"tree": "ResNet", "mode": "r200", "n_real": 200, "n_proxy": 800, "scale": 1.6855523128103982, "real_norm": 12.740482448230718, "proxy_norm": 7.5586395933259}
+{"tree": "MAE", "mode": "r400", "n_real": 400, "n_proxy": 1200, "scale": 8.725371779804476, "real_norm": 3.948075278254029, "proxy_norm": 0.4524821838987015}
+{"tree": "ResNet", "mode": "r400", "n_real": 400, "n_proxy": 800, "scale": 1.5712373322376347, "real_norm": 11.876416709963147, "proxy_norm": 7.5586395933259}
+
+### exp107/train_DINO_real200+proxy2000_DINO_dcombo_s2.log
+VALIDATION best_val_acc=81.18 at_epoch=126/500 final_val_acc=79.8 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy2000_DINO_dcombo modelj_test 82.56716417910448
+
+### exp107/train_DINO_real200+proxy2000_DINO_dcombo_s3.log
+VALIDATION best_val_acc=81.56 at_epoch=51/500 final_val_acc=80.08 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy2000_DINO_dcombo modelj_test 82.51243781094527
+
+### exp107/train_DINO_real400+proxy2000_DINO_dcombo_s2.log
+VALIDATION best_val_acc=82.91 at_epoch=251/500 final_val_acc=81.3 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy2000_DINO_dcombo modelj_test 84.30845771144278
+
+### exp107/train_DINO_real400+proxy2000_DINO_dcombo_s3.log
+VALIDATION best_val_acc=81.78 at_epoch=226/500 final_val_acc=79.69 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy2000_DINO_dcombo modelj_test 84.03482587064677
+
+### exp107/train_MAE_real100+proxy1200_MAE_mcombo_s1.log
+VALIDATION best_val_acc=78.677 at_epoch=201/500 final_val_acc=72.646 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real100+proxy1200_MAE_mcombo modelj_test 80.82
+
+### exp107/train_MAE_real100+proxy1200_MAE_mcombo_s2.log
+VALIDATION best_val_acc=79.747 at_epoch=101/500 final_val_acc=71.556 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real100+proxy1200_MAE_mcombo modelj_test 80.555
+
+### exp107/train_MAE_real100+proxy1200_MAE_mcombo_s3.log
+VALIDATION best_val_acc=79.242 at_epoch=151/500 final_val_acc=77.424 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real100+proxy1200_MAE_mcombo modelj_test 80.96
+
+### exp107/train_MAE_real200+proxy1200_MAE_mcombo_s1.log
+VALIDATION best_val_acc=81.505 at_epoch=201/500 final_val_acc=77.838 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy1200_MAE_mcombo modelj_test 83.35
+
+### exp107/train_MAE_real200+proxy1200_MAE_mcombo_s2.log
+VALIDATION best_val_acc=81.879 at_epoch=176/500 final_val_acc=78.848 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy1200_MAE_mcombo modelj_test 83.48
+
+### exp107/train_MAE_real200+proxy1200_MAE_mcombo_s3.log
+VALIDATION best_val_acc=81.394 at_epoch=126/500 final_val_acc=79.838 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy1200_MAE_mcombo modelj_test 83.805
+
+### exp107/train_MAE_real400+proxy1200_MAE_mcombo_s1.log
+VALIDATION best_val_acc=83.414 at_epoch=151/500 final_val_acc=80.162 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy1200_MAE_mcombo modelj_test 86.1
+
+### exp107/train_MAE_real400+proxy1200_MAE_mcombo_s2.log
+VALIDATION best_val_acc=83.505 at_epoch=176/500 final_val_acc=79.879 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy1200_MAE_mcombo modelj_test 85.94
+
+### exp107/train_MAE_real400+proxy1200_MAE_mcombo_s3.log
+VALIDATION best_val_acc=83.646 at_epoch=176/500 final_val_acc=80.202 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy1200_MAE_mcombo modelj_test 86.325
+
+### exp107/train_ResNet_real100+proxy800_ResNet_rcombo_s1.log
+VALIDATION best_val_acc=94.73 at_epoch=151/500 final_val_acc=94.3 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real100+proxy800_ResNet_rcombo modelj_test 95.395
+
+### exp107/train_ResNet_real100+proxy800_ResNet_rcombo_s2.log
+VALIDATION best_val_acc=94.71 at_epoch=101/500 final_val_acc=93.76 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real100+proxy800_ResNet_rcombo modelj_test 95.335
+
+### exp107/train_ResNet_real100+proxy800_ResNet_rcombo_s3.log
+VALIDATION best_val_acc=94.66 at_epoch=76/500 final_val_acc=93.63 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real100+proxy800_ResNet_rcombo modelj_test 95.165
+
+### exp107/train_ResNet_real200+proxy800_ResNet_rcombo_s1.log
+VALIDATION best_val_acc=95.91 at_epoch=76/500 final_val_acc=88.4 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy800_ResNet_rcombo modelj_test 96.615
+
+### exp107/train_ResNet_real200+proxy800_ResNet_rcombo_s2.log
+VALIDATION best_val_acc=96.03 at_epoch=51/500 final_val_acc=92.57 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy800_ResNet_rcombo modelj_test 96.74
+
+### exp107/train_ResNet_real200+proxy800_ResNet_rcombo_s3.log
+VALIDATION best_val_acc=96.25 at_epoch=51/500 final_val_acc=95.03 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy800_ResNet_rcombo modelj_test 96.83
+
+### exp107/train_ResNet_real400+proxy800_ResNet_rcombo_s1.log
+VALIDATION best_val_acc=97.34 at_epoch=51/500 final_val_acc=96.24 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy800_ResNet_rcombo modelj_test 98.105
+
+### exp107/train_ResNet_real400+proxy800_ResNet_rcombo_s2.log
+VALIDATION best_val_acc=97.11 at_epoch=51/500 final_val_acc=96.22 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy800_ResNet_rcombo modelj_test 98.0
+
+### exp107/train_ResNet_real400+proxy800_ResNet_rcombo_s3.log
+VALIDATION best_val_acc=97.23 at_epoch=76/500 final_val_acc=96.01 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy800_ResNet_rcombo modelj_test 98.08
+
+### exp107/train_SupViT_real200+proxy2400_SupViT_qC2400_s2.log
+VALIDATION best_val_acc=98.074 at_epoch=101/500 final_val_acc=96.684 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy2400_SupViT_qC2400 modelj_test 97.87
+
+### exp107/train_SupViT_real200+proxy2400_SupViT_qC2400_s3.log
+VALIDATION best_val_acc=98.189 at_epoch=126/500 final_val_acc=95.516 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real200+proxy2400_SupViT_qC2400 modelj_test 98.225
+
+### exp107/train_SupViT_real400+proxy2400_SupViT_qC2400_s2.log
+VALIDATION best_val_acc=98.663 at_epoch=76/500 final_val_acc=96.674 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy2400_SupViT_qC2400 modelj_test 98.69
+
+### exp107/train_SupViT_real400+proxy2400_SupViT_qC2400_s3.log
+VALIDATION best_val_acc=98.505 at_epoch=76/500 final_val_acc=95.484 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real400+proxy2400_SupViT_qC2400 modelj_test 98.6

@@ -1,0 +1,18 @@
+# exp77: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp77/probe_scan.log
+VALIDATION best_val_acc=53.579 at_epoch=121/300 final_val_acc=51.579 (Model-J validation accuracy, evaluated every 25 epochs)
+[0.v_proj] real 700 proxies 900 scale 2.21
+RESULT 0.v_proj R400 n=400 test 49.13 val 52.32 (majority 51.16)
+RESULT 0.v_proj R400+P800 n=1200 test 50.58 val 53.05 (majority 52.53)
+[7.v_proj] real 700 proxies 900 scale 2.43
+RESULT 7.v_proj R400 n=400 test 50.11 val 52.68 (majority 51.16)
+RESULT 7.v_proj R400+P800 n=1200 test 50.58 val 51.37 (majority 52.53)
+[14.v_proj] real 700 proxies 900 scale 2.20
+RESULT 14.v_proj R400 n=400 test 49.11 val 52.26 (majority 51.16)
+RESULT 14.v_proj R400+P800 n=1200 test 50.47 val 53.58 (majority 52.53)
+[21.v_proj] real 700 proxies 900 scale 2.51
+RESULT 21.v_proj R400 n=400 test 49.63 val 53.00 (majority 51.16)
+RESULT 21.v_proj R400+P800 n=1200 test 51.39 val 52.89 (majority 52.53)
+[27.v_proj] real 700 proxies 900 scale 3.14

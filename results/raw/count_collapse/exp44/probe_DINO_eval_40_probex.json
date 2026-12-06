@@ -1,0 +1,48 @@
+{
+ "_eval": {
+  "n": 40,
+  "k_counts": {
+   "50": 40
+  }
+ },
+ "real": {
+  "modelj_test": 71.636815920398,
+  "n_train": 700,
+  "n_eval": 40,
+  "k50": {
+   "acc": 62.25000023841858,
+   "pred_pos": 49.599998474121094,
+   "oracle_k_acc": 62.150001525878906
+  }
+ },
+ "realall+proxy1600": {
+  "modelj_test": 75.01990049751244,
+  "n_train": 2300,
+  "n_eval": 40,
+  "k50": {
+   "acc": 68.90000104904175,
+   "pred_pos": 48.79999923706055,
+   "oracle_k_acc": 68.80000233650208
+  }
+ },
+ "realall+proxy400_DINO_pkmixL_s300": {
+  "modelj_test": 74.95522388059702,
+  "n_train": 1100,
+  "n_eval": 40,
+  "k50": {
+   "acc": 65.2750015258789,
+   "pred_pos": 37.025001525878906,
+   "oracle_k_acc": 66.14999771118164
+  }
+ },
+ "realall+proxy2000_DINO_dcombo": {
+  "modelj_test": 75.90049751243781,
+  "n_train": 2700,
+  "n_eval": 40,
+  "k50": {
+   "acc": 69.9999988079071,
+   "pred_pos": 41.0,
+   "oracle_k_acc": 70.85000276565552
+  }
+ }
+}

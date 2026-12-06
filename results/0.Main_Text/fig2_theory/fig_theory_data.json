@@ -1,0 +1,192 @@
+{
+ "_note": "Figure fig:theory: top-1 retrieval (%) of the Model-J leaf from proxies on its label set. Raw: raw/theory/ (firststep.json, exp119 retrieval lines, tau_*.json).",
+ "a_first_steps": {
+  "steps": [
+   1,
+   2,
+   5,
+   10,
+   20
+  ],
+  "head_aligned": {
+   "SupViT": [
+    12.8,
+    27.8,
+    57.3,
+    81.8,
+    94.0
+   ],
+   "MAE": [
+    8.0,
+    16.3,
+    32.5,
+    52.8,
+    67.8
+   ],
+   "DINO": [
+    2.0,
+    3.0,
+    15.0,
+    39.0,
+    64.8
+   ],
+   "ResNet": [
+    51.3,
+    66.3,
+    81.8,
+    87.5,
+    92.8
+   ]
+  },
+  "random_head": {
+   "SupViT": [
+    0.5,
+    0.0,
+    0.5,
+    1.3,
+    6.8
+   ],
+   "MAE": [
+    0.8,
+    0.8,
+    1.5,
+    1.3,
+    1.5
+   ],
+   "DINO": [
+    0.8,
+    0.8,
+    0.3,
+    0.5,
+    1.3
+   ],
+   "ResNet": [
+    0.3,
+    0.5,
+    1.0,
+    2.3,
+    9.0
+   ]
+  }
+ },
+ "b_equal_budget": [
+  {
+   "tree": "SupViT",
+   "tau": 50,
+   "lr_multiple": [
+    0.5,
+    1,
+    2,
+    4
+   ],
+   "retrieval": [
+    84,
+    73,
+    50,
+    25
+   ]
+  },
+  {
+   "tree": "SupViT",
+   "tau": 100,
+   "lr_multiple": [
+    0.5,
+    1,
+    2,
+    4
+   ],
+   "retrieval": [
+    100,
+    99,
+    96,
+    83
+   ]
+  },
+  {
+   "tree": "MAE",
+   "tau": 100,
+   "lr_multiple": [
+    0.5,
+    1,
+    2,
+    4
+   ],
+   "retrieval": [
+    79,
+    79,
+    78,
+    67
+   ]
+  },
+  {
+   "tree": "DINO",
+   "tau": 50,
+   "lr_multiple": [
+    0.5,
+    1,
+    2
+   ],
+   "retrieval": [
+    74,
+    60,
+    0
+   ]
+  }
+ ],
+ "c_best_over_budgets": {
+  "SupViT": {
+   "lr_multiple": [
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    16
+   ],
+   "retrieval": [
+    100,
+    100,
+    100,
+    100,
+    99,
+    1
+   ]
+  },
+  "MAE": {
+   "lr_multiple": [
+    0.5,
+    1,
+    2,
+    4,
+    8
+   ],
+   "retrieval": [
+    79,
+    79,
+    78,
+    83,
+    71
+   ]
+  },
+  "DINO": {
+   "lr_multiple": [
+    0.5,
+    1,
+    1.25,
+    1.5,
+    2,
+    4,
+    8
+   ],
+   "retrieval": [
+    76,
+    74,
+    68,
+    48,
+    0,
+    0,
+    2
+   ]
+  }
+ }
+}

@@ -1,0 +1,448 @@
+# exp115: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp115/firststep.log
+SupViT {"n": 200, "LP@1": {"label_cos_with_main": 0.010309381410479546, "top1_vs_main": 31.0, "norm": 0.05374550819396973}, "LP@2": {"label_cos_with_main": 0.013849049806594849, "top1_vs_main": 51.5, "norm": 0.08298175036907196}, "LP@5": {"label_cos_with_main": 0.020888779312372208, "top1_vs_main": 89.0, "norm": 0.14200517535209656}, "LP@10": {"label_cos_with_main": 0.028381092473864555, "top1_vs_main": 98.99999237060547, "norm": 0.204717218875885}, "LP@20": {"label_cos_with_main": 0.03886336460709572, "top1_vs_main": 100.0, "norm": 0.2831729054450989}, "RH@1": {"label_cos_with_main": 0.22445058822631836, "top1_vs_main": 100.0, "norm": 0.053740959614515305}, "RH@2": {"label_cos_with_main": 0.28586965799331665, "top1_vs_main": 100.0, "norm": 0.08320849388837814}, "RH@5": {"label_cos_with_main": 0.389708936214447, "top1_vs_main": 100.0, "norm": 0.14599700272083282}, "RH@10": {"label_cos_with_main": 0.48626264929771423, "top1_vs_main": 100.0, "norm": 0.22197555005550385}, "RH@20": {"label_cos_with_main": 0.5994020700454712, "top1_vs_main": 100.0, "norm": 0.34082096815109253}, "LP20_RH20_label_cos": 0.015339303761720657}
+DINO {"n": 200, "LP@1": {"label_cos_with_main": 0.005167217925190926, "top1_vs_main": 12.0, "norm": 0.06908982992172241}, "LP@2": {"label_cos_with_main": 0.008533521555364132, "top1_vs_main": 21.499998092651367, "norm": 0.09995996206998825}, "LP@5": {"label_cos_with_main": 0.01555632520467043, "top1_vs_main": 67.5, "norm": 0.16548572480678558}, "LP@10": {"label_cos_with_main": 0.02291746623814106, "top1_vs_main": 95.5, "norm": 0.23832646012306213}, "LP@20": {"label_cos_with_main": 0.0314016118645668, "top1_vs_main": 100.0, "norm": 0.3276819884777069}, "RH@1": {"label_cos_with_main": 0.29261770844459534, "top1_vs_main": 100.0, "norm": 0.06909015029668808}, "RH@2": {"label_cos_with_main": 0.3729606568813324, "top1_vs_main": 100.0, "norm": 0.10382383316755295}, "RH@5": {"label_cos_with_main": 0.48626241087913513, "top1_vs_main": 100.0, "norm": 0.17550422251224518}, "RH@10": {"label_cos_with_main": 0.5755520462989807, "top1_vs_main": 100.0, "norm": 0.2540019452571869}, "RH@20": {"label_cos_with_main": 0.6781829595565796, "top1_vs_main": 100.0, "norm": 0.35431933403015137}, "LP20_RH20_label_cos": 0.020457496866583824}
+MAE {"n": 200, "LP@1": {"label_cos_with_main": 0.18446993827819824, "top1_vs_main": 100.0, "norm": 0.023031694814562798}, "LP@2": {"label_cos_with_main": 0.24149924516677856, "top1_vs_main": 100.0, "norm": 0.036221008747816086}, "LP@5": {"label_cos_with_main": 0.3445844054222107, "top1_vs_main": 100.0, "norm": 0.06659045815467834}, "LP@10": {"label_cos_with_main": 0.4532395005226135, "top1_vs_main": 100.0, "norm": 0.10438556969165802}, "LP@20": {"label_cos_with_main": 0.5941475033760071, "top1_vs_main": 100.0, "norm": 0.15947696566581726}, "RH@1": {"label_cos_with_main": 0.022201906889677048, "top1_vs_main": 71.0, "norm": 0.023016782477498055}, "RH@2": {"label_cos_with_main": 0.029179595410823822, "top1_vs_main": 85.99999237060547, "norm": 0.03591984882950783}, "RH@5": {"label_cos_with_main": 0.04100562632083893, "top1_vs_main": 97.5, "norm": 0.06378883868455887}, "RH@10": {"label_cos_with_main": 0.05092307925224304, "top1_vs_main": 99.5, "norm": 0.0981295108795166}, "RH@20": {"label_cos_with_main": 0.06051374226808548, "top1_vs_main": 100.0, "norm": 0.15408790111541748}, "LP20_RH20_label_cos": 0.05708653852343559}
+ResNet {"n": 200, "LP@1": {"label_cos_with_main": 0.2077004611492157, "top1_vs_main": 100.0, "norm": 0.43348395824432373}, "LP@2": {"label_cos_with_main": 0.2585972845554352, "top1_vs_main": 100.0, "norm": 0.6666679978370667}, "LP@5": {"label_cos_with_main": 0.34198683500289917, "top1_vs_main": 100.0, "norm": 1.1452006101608276}, "LP@10": {"label_cos_with_main": 0.42212367057800293, "top1_vs_main": 100.0, "norm": 1.6872406005859375}, "LP@20": {"label_cos_with_main": 0.5273829698562622, "top1_vs_main": 100.0, "norm": 2.456174373626709}, "RH@1": {"label_cos_with_main": 0.004305568989366293, "top1_vs_main": 56.0, "norm": 0.4320574700832367}, "RH@2": {"label_cos_with_main": 0.005848383065313101, "top1_vs_main": 82.0, "norm": 0.6647788882255554}, "RH@5": {"label_cos_with_main": 0.009264546446502209, "top1_vs_main": 99.5, "norm": 1.1385810375213623}, "RH@10": {"label_cos_with_main": 0.01366916298866272, "top1_vs_main": 100.0, "norm": 1.661980152130127}, "RH@20": {"label_cos_with_main": 0.021276256069540977, "top1_vs_main": 100.0, "norm": 2.3802666664123535}, "LP20_RH20_label_cos": 0.018981851637363434}
+
+### exp115/post.log
+SupViT SupViT_LP 1 {"n": 200, "top1": 10.999999940395355, "top5": 28.49999964237213, "chance": 0.5, "own_cos": 0.005263592319974474, "other_cos": -2.9280177309547237e-05, "close_other_cos": 0.001157186438557031, "n_close_pairs": 1376}
+SupViT SupViT_LP 2 {"n": 200, "top1": 23.999999463558197, "top5": 47.49999940395355, "chance": 0.5, "own_cos": 0.007303051136685621, "other_cos": -3.8519805162329525e-05, "close_other_cos": 0.0015329211278324749, "n_close_pairs": 1376}
+SupViT SupViT_LP 5 {"n": 200, "top1": 56.49999976158142, "top5": 77.99999713897705, "chance": 0.5, "own_cos": 0.011768714169621941, "other_cos": -5.910961945293382e-05, "close_other_cos": 0.0024444147310201036, "n_close_pairs": 1376}
+SupViT SupViT_LP 10 {"n": 200, "top1": 82.4999988079071, "top5": 91.50000214576721, "chance": 0.5, "own_cos": 0.017135359208869234, "other_cos": -8.486344339609145e-05, "close_other_cos": 0.0034573151255610844, "n_close_pairs": 1376}
+SupViT SupViT_LP 20 {"n": 200, "top1": 93.50000023841858, "top5": 98.50000143051147, "chance": 0.5, "own_cos": 0.024609138608432887, "other_cos": -0.00012273242405430539, "close_other_cos": 0.004872558831417954, "n_close_pairs": 1376}
+SupViT SupViT_RH 1 {"n": 200, "top1": 0.4999999888241291, "top5": 2.500000037252903, "chance": 0.5, "own_cos": 0.00036016002222268815, "other_cos": -1.7811781236487132e-06, "close_other_cos": 9.418328465073666e-06, "n_close_pairs": 1376}
+SupViT SupViT_RH 2 {"n": 200, "top1": 0.0, "top5": 2.9999999329447746, "chance": 0.5, "own_cos": 0.000431300372748225, "other_cos": -1.8263411992524233e-06, "close_other_cos": 8.452645705009534e-05, "n_close_pairs": 1376}
+SupViT SupViT_RH 5 {"n": 200, "top1": 0.4999999888241291, "top5": 3.999999910593033, "chance": 0.5, "own_cos": 0.0007707735768176907, "other_cos": -3.957325834679845e-06, "close_other_cos": 0.0002243673611667694, "n_close_pairs": 1376}
+SupViT SupViT_RH 10 {"n": 200, "top1": 0.9999999776482582, "top5": 4.500000178813934, "chance": 0.5, "own_cos": 0.0016610712605586442, "other_cos": -8.479364564444604e-06, "close_other_cos": 0.0005095414961383913, "n_close_pairs": 1376}
+SupViT SupViT_RH 20 {"n": 200, "top1": 5.499999970197678, "top5": 19.499999284744263, "chance": 0.5, "own_cos": 0.004734953031950559, "other_cos": -2.496788753172108e-05, "close_other_cos": 0.0011302787825532548, "n_close_pairs": 1376}
+DINO DINO_LP 1 {"n": 200, "top1": 1.4999999664723873, "top5": 5.999999865889549, "chance": 0.5, "own_cos": 0.001659150127907268, "other_cos": -5.9359392816603425e-06, "close_other_cos": 0.0003432047019760419, "n_close_pairs": 1378}
+DINO DINO_LP 2 {"n": 200, "top1": 1.9999999552965164, "top5": 12.999999523162842, "chance": 0.5, "own_cos": 0.0024463262227389588, "other_cos": -1.3345197218867729e-05, "close_other_cos": 0.000498174216827302, "n_close_pairs": 1378}
+DINO DINO_LP 5 {"n": 200, "top1": 11.999999731779099, "top5": 38.499999046325684, "chance": 0.5, "own_cos": 0.004276422131016061, "other_cos": -2.136287554584549e-05, "close_other_cos": 0.0008232175978035461, "n_close_pairs": 1378}
+DINO DINO_LP 10 {"n": 200, "top1": 37.5, "top5": 57.499998807907104, "chance": 0.5, "own_cos": 0.006181801751910283, "other_cos": -3.05611522111574e-05, "close_other_cos": 0.0012112446192158119, "n_close_pairs": 1378}
+DINO DINO_LP 20 {"n": 200, "top1": 62.5, "top5": 74.50000047683716, "chance": 0.5, "own_cos": 0.009033177614569803, "other_cos": -4.48395924737179e-05, "close_other_cos": 0.0018059208457683416, "n_close_pairs": 1378}
+DINO DINO_RH 1 {"n": 200, "top1": 0.4999999888241291, "top5": 2.500000037252903, "chance": 0.5, "own_cos": -3.0826275591744005e-05, "other_cos": -3.227248956068052e-07, "close_other_cos": 7.98956059192219e-05, "n_close_pairs": 1378}
+DINO DINO_RH 2 {"n": 200, "top1": 0.0, "top5": 2.500000037252903, "chance": 0.5, "own_cos": -1.122730354571849e-06, "other_cos": -1.2567319059958867e-06, "close_other_cos": 6.14385688880927e-05, "n_close_pairs": 1378}
+DINO DINO_RH 5 {"n": 200, "top1": 0.4999999888241291, "top5": 1.9999999552965164, "chance": 0.5, "own_cos": 0.000266385048951615, "other_cos": -3.731668421449137e-06, "close_other_cos": 6.062927705460974e-05, "n_close_pairs": 1378}
+DINO DINO_RH 10 {"n": 200, "top1": 0.4999999888241291, "top5": 2.500000037252903, "chance": 0.5, "own_cos": 0.0005805254480086039, "other_cos": -6.908248887885815e-06, "close_other_cos": 6.903988483902195e-05, "n_close_pairs": 1378}
+DINO DINO_RH 20 {"n": 200, "top1": 1.4999999664723873, "top5": 7.000000029802322, "chance": 0.5, "own_cos": 0.0015328841583640202, "other_cos": -1.4926092759089066e-05, "close_other_cos": 0.0002501922978114307, "n_close_pairs": 1378}
+MAE MAE_LP 1 {"n": 200, "top1": 7.000000029802322, "top5": 18.99999976158142, "chance": 0.5, "own_cos": 0.003599022267804312, "other_cos": -1.7540331915871335e-05, "close_other_cos": 0.00077758263271162, "n_close_pairs": 1370}
+MAE MAE_LP 2 {"n": 200, "top1": 15.999999642372131, "top5": 36.500000953674316, "chance": 0.5, "own_cos": 0.00530279540197929, "other_cos": -2.5295142928508338e-05, "close_other_cos": 0.001084200683390258, "n_close_pairs": 1370}
+MAE MAE_LP 5 {"n": 200, "top1": 31.00000023841858, "top5": 53.50000262260437, "chance": 0.5, "own_cos": 0.008542718577107073, "other_cos": -4.1229871305877296e-05, "close_other_cos": 0.0018422730104148638, "n_close_pairs": 1370}
+MAE MAE_LP 10 {"n": 200, "top1": 50.49999952316284, "top5": 68.99999976158142, "chance": 0.5, "own_cos": 0.012481557085565425, "other_cos": -6.229831420949537e-05, "close_other_cos": 0.0025981146503419503, "n_close_pairs": 1370}
+MAE MAE_LP 20 {"n": 200, "top1": 67.5000011920929, "top5": 76.49999856948853, "chance": 0.5, "own_cos": 0.01814337518108054, "other_cos": -9.133546345944199e-05, "close_other_cos": 0.0037459239095409508, "n_close_pairs": 1370}
+MAE MAE_RH 1 {"n": 200, "top1": 0.4999999888241291, "top5": 3.500000014901161, "chance": 0.5, "own_cos": 0.0002623503999166195, "other_cos": -2.18074865005366e-06, "close_other_cos": 1.1688075855549378e-05, "n_close_pairs": 1370}
+MAE MAE_RH 2 {"n": 200, "top1": 0.4999999888241291, "top5": 2.500000037252903, "chance": 0.5, "own_cos": 0.0001535391703029667, "other_cos": -2.196698876822554e-06, "close_other_cos": 4.012076843058035e-05, "n_close_pairs": 1370}
+MAE MAE_RH 5 {"n": 200, "top1": 0.9999999776482582, "top5": 1.9999999552965164, "chance": 0.5, "own_cos": 0.000326787102346742, "other_cos": -1.7922884048581607e-06, "close_other_cos": 8.921802520611883e-05, "n_close_pairs": 1370}
+MAE MAE_RH 10 {"n": 200, "top1": 0.9999999776482582, "top5": 3.999999910593033, "chance": 0.5, "own_cos": 0.00045364249307676353, "other_cos": -2.342747721627274e-06, "close_other_cos": 0.00011551706277273468, "n_close_pairs": 1370}
+MAE MAE_RH 20 {"n": 200, "top1": 1.4999999664723873, "top5": 3.999999910593033, "chance": 0.5, "own_cos": 0.0008803352182041279, "other_cos": -9.06315072760612e-06, "close_other_cos": 0.00028703073933017924, "n_close_pairs": 1370}
+ResNet ResNet_LP 1 {"n": 200, "top1": 50.49999952316284, "top5": 72.50000238418579, "chance": 0.5, "own_cos": 0.007201996316393044, "other_cos": -3.635369956028208e-05, "close_other_cos": 0.0015347707585362622, "n_close_pairs": 1362}
+ResNet ResNet_LP 2 {"n": 200, "top1": 66.50000214576721, "top5": 83.99999737739563, "chance": 0.5, "own_cos": 0.010079149436350495, "other_cos": -5.094828107254617e-05, "close_other_cos": 0.0021506797782660167, "n_close_pairs": 1362}
+ResNet ResNet_LP 5 {"n": 200, "top1": 81.00000023841858, "top5": 95.49999833106995, "chance": 0.5, "own_cos": 0.01619419058817111, "other_cos": -8.158090350384008e-05, "close_other_cos": 0.0034250212679501116, "n_close_pairs": 1362}
+ResNet ResNet_LP 10 {"n": 200, "top1": 87.5, "top5": 98.50000143051147, "chance": 0.5, "own_cos": 0.02359816511265743, "other_cos": -0.00011877845536712758, "close_other_cos": 0.004936404090213381, "n_close_pairs": 1362}
+ResNet ResNet_LP 20 {"n": 200, "top1": 93.99999976158142, "top5": 99.50000047683716, "chance": 0.5, "own_cos": 0.035187772764097576, "other_cos": -0.00017702589416052818, "close_other_cos": 0.007297599296657837, "n_close_pairs": 1362}
+ResNet ResNet_RH 1 {"n": 200, "top1": 0.4999999888241291, "top5": 3.500000014901161, "chance": 0.5, "own_cos": 0.00015138247860732926, "other_cos": -7.575679810855018e-07, "close_other_cos": -8.934123294142034e-05, "n_close_pairs": 1362}
+ResNet ResNet_RH 2 {"n": 200, "top1": 0.0, "top5": 2.500000037252903, "chance": 0.5, "own_cos": 0.00012256258384953748, "other_cos": -6.4472795601266e-07, "close_other_cos": -9.408315818425313e-05, "n_close_pairs": 1362}
+ResNet ResNet_RH 5 {"n": 200, "top1": 0.4999999888241291, "top5": 3.500000014901161, "chance": 0.5, "own_cos": 0.0002963160211589085, "other_cos": -1.4579636582749655e-06, "close_other_cos": -6.894552051877593e-05, "n_close_pairs": 1362}
+ResNet ResNet_RH 10 {"n": 200, "top1": 0.9999999776482582, "top5": 5.999999865889549, "chance": 0.5, "own_cos": 0.0008209883827482743, "other_cos": -4.204430793591291e-06, "close_other_cos": 4.682471085095803e-05, "n_close_pairs": 1362}
+ResNet ResNet_RH 20 {"n": 200, "top1": 8.500000089406967, "top5": 23.000000417232513, "chance": 0.5, "own_cos": 0.0026723711421547426, "other_cos": -1.3242259276434301e-05, "close_other_cos": 0.00045527426315197496, "n_close_pairs": 1362}
+decomp {"equal_tau200": {"points": ["tau05@400", "rret@200", "tau2x@100", "tau4x@50"], "recipe_share": 0.008051383309066296, "shared_label_share": 0.6882708072662354, "interaction_share": 0.30367785692214966, "scales": [0.5527402758598328, 0.7176417708396912, 1.0239144563674927, 1.5777043104171753]}, "equal_tau200_shuffled": {"points": ["tau05@400", "rret@200", "tau2x@100", "tau4x@50"], "recipe_share": 0.008051383309066296, "shared_label_share": 0.47549566626548767, "interaction_share": 0.5164529085159302, "scales": [0.0008966422756202519, -0.010649566538631916, 0.02192501537501812, 2.34867525100708]}, "all": {"points": ["tau05@100", "tau05@200", "tau05@400", "rret@50", "rret@100", "rret@200", "tau2x@25", "tau2x@50", "tau2x@100", "tau4x@12", "tau4x@25", "tau4x@50", "tau4L@50", "tau4L@100", "tau4L@200", "tau8L@50", "tau8L@100", "tau8L@200", "tau16L@25", "tau16L@50", "tau16L@100"], "recipe_share": 0.02548506297171116, "shared_label_share": 0.5128852725028992, "interaction_share": 0.4616296887397766, "scales": [0.09214112907648087, 0.1094779372215271, 0.11729917675256729, 0.12333948165178299, 0.14759984612464905, 0.15924018621444702, 0.17999912798404694, 0.21822910010814667, 0.23858411610126495, 0.2764725685119629, 0.35128054022789, 0.40507104992866516, 0.40507104992866516, 0.44343891739845276, 0.47280287742614746, 0.8862603902816772, 1.0454556941986084, 1.1672757863998413, 2.822444200515747, 3.28444766998291, 3.6255805492401123]}, "all_shuffled": {"points": ["tau05@100", "tau05@200", "tau05@400", "rret@50", "rret@100", "rret@200", "tau2x@25", "tau2x@50", "tau2x@100", "tau4x@12", "tau4x@25", "tau4x@50", "tau4L@50", "tau4L@100", "tau4L@200", "tau8L@50", "tau8L@100", "tau8L@200", "tau16L@25", "tau16L@50", "tau16L@100"], "recipe_share": 0.02548506297171116, "shared_label_share": 0.21319295465946198, "interaction_share": 0.7613219618797302, "scales": [-0.0008280097972601652, 0.000361135316779837, -2.3512073312303983e-05, -0.0012824726291000843, -0.001803337363526225, -0.00032205943716689944, 0.0024118300061672926, 0.0004684251034632325, -0.0038613807410001755, -0.0007547184359282255, -0.004678647965192795, 0.00010628128802636638, 0.0012657282641157508, -0.00474209850654006, -0.0005261238547973335, 0.0021466242615133524, -0.001367612974718213, -0.027882039546966553, 0.12890733778476715, 0.5317312479019165, 6.802961349487305]}, "equal_steps_lr1_4_8": {"points": ["rret@200", "tau4L@200", "tau8L@200"], "recipe_share": 0.02846086211502552, "shared_label_share": 0.7381747961044312, "interaction_share": 0.23336435854434967, "scales": [0.10865981131792068, 0.4276161193847656, 1.9964771270751953]}}
+tau05@100 {"tau": 50.0, "norm": 0.5428376197814941, "top1": 84.0, "own_cos": 0.022998852655291557, "top1_by_lr": {"low": 92.85714285714286, "mid": 93.47826086956522, "high": 57.692307692307686}}
+tau05@200 {"tau": 100.0, "norm": 0.7305120825767517, "top1": 100.0, "own_cos": 0.045218829065561295, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau05@400 {"tau": 200.0, "norm": 0.87725830078125, "top1": 100.0, "own_cos": 0.07197030633687973, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+rret@50 {"tau": 50, "norm": 0.6107358932495117, "top1": 73.0, "own_cos": 0.017079124227166176, "top1_by_lr": {"low": 85.71428571428571, "mid": 80.43478260869566, "high": 46.15384615384615}}
+rret@100 {"tau": 100, "norm": 0.8382397294044495, "top1": 99.0, "own_cos": 0.03714551031589508, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 96.15384615384616}}
+rret@200 {"tau": 200, "norm": 1.0332664251327515, "top1": 100.0, "own_cos": 0.061804044991731644, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau2x@25 {"tau": 50, "norm": 0.7417665719985962, "top1": 50.0, "own_cos": 0.01098493579775095, "top1_by_lr": {"low": 57.14285714285714, "mid": 56.52173913043478, "high": 30.76923076923077}}
+tau2x@50 {"tau": 100, "norm": 1.0326275825500488, "top1": 96.0, "own_cos": 0.026259034872055054, "top1_by_lr": {"low": 100.0, "mid": 97.82608695652173, "high": 88.46153846153845}}
+tau2x@100 {"tau": 200, "norm": 1.3046575784683228, "top1": 100.0, "own_cos": 0.04681822657585144, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4x@12 {"tau": 48, "norm": 0.9347707629203796, "top1": 25.0, "own_cos": 0.006020369473844767, "top1_by_lr": {"low": 32.142857142857146, "mid": 26.08695652173913, "high": 15.384615384615385}}
+tau4x@25 {"tau": 100, "norm": 1.3515348434448242, "top1": 83.0, "own_cos": 0.015496999956667423, "top1_by_lr": {"low": 85.71428571428571, "mid": 91.30434782608695, "high": 65.38461538461539}}
+tau4x@50 {"tau": 200, "norm": 1.7580000162124634, "top1": 100.0, "own_cos": 0.030681373551487923, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4L@50 {"tau": 200, "norm": 1.7580000162124634, "top1": 100.0, "own_cos": 0.030681373551487923, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4L@100 {"tau": 400, "norm": 2.279294013977051, "top1": 100.0, "own_cos": 0.04535360261797905, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4L@200 {"tau": 800, "norm": 2.926862955093384, "top1": 100.0, "own_cos": 0.059359826147556305, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau8L@50 {"tau": 400, "norm": 3.178666830062866, "top1": 97.0, "own_cos": 0.02443704381585121, "top1_by_lr": {"low": 96.42857142857143, "mid": 97.82608695652173, "high": 96.15384615384616}}
+tau8L@100 {"tau": 800, "norm": 4.095056533813477, "top1": 98.0, "own_cos": 0.03349725529551506, "top1_by_lr": {"low": 96.42857142857143, "mid": 100.0, "high": 96.15384615384616}}
+tau8L@200 {"tau": 1600, "norm": 5.154295444488525, "top1": 99.0, "own_cos": 0.04321476072072983, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 96.15384615384616}}
+tau16L@25 {"tau": 400, "norm": 4.661000728607178, "top1": 0.0, "own_cos": 0.0011602983577176929, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau16L@50 {"tau": 800, "norm": 5.309106826782227, "top1": 0.0, "own_cos": 0.0012722671963274479, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau16L@100 {"tau": 1600, "norm": 5.99160623550415, "top1": 1.0, "own_cos": 0.0015450813807547092, "top1_by_lr": {"low": 0.0, "mid": 2.1739130434782608, "high": 0.0}}
+tau4x@50|tau4L@50            label 1.000 raw 1.000
+tau16L@25|tau16L@50          label 0.964 raw 0.964
+tau16L@50|tau16L@100         label 0.922 raw 0.922
+tau05@100|tau05@200          label 0.916 raw 0.917
+tau05@200|tau05@400          label 0.911 raw 0.918
+tau4x@12|tau4x@25            label 0.901 raw 0.900
+rret@50|rret@100             label 0.896 raw 0.897
+tau2x@25|tau2x@50            label 0.895 raw 0.895
+tau4x@25|tau4x@50            label 0.881 raw 0.882
+tau4x@25|tau4L@50            label 0.881 raw 0.882
+rret@100|rret@200            label 0.878 raw 0.885
+tau16L@25|tau16L@100         label 0.868 raw 0.868
+tau2x@50|tau2x@100           label 0.861 raw 0.865
+tau05@100|rret@100           label 0.860 raw 0.867
+tau05@100|rret@50            label 0.846 raw 0.853
+tau05@200|rret@100           label 0.823 raw 0.838
+tau05@100|tau05@400          label 0.819 raw 0.820
+tau05@200|rret@200           label 0.816 raw 0.831
+tau8L@50|tau8L@100           label 0.806 raw 0.812
+tau4x@50|tau4L@100           label 0.806 raw 0.812
+tau4L@50|tau4L@100           label 0.806 raw 0.812
+rret@50|tau2x@50             label 0.793 raw 0.801
+tau8L@100|tau8L@200          label 0.786 raw 0.796
+tau4L@100|tau4L@200          label 0.781 raw 0.791
+rret@50|tau2x@25             label 0.775 raw 0.780
+rret@50|rret@200             label 0.770 raw 0.771
+tau05@200|rret@50            label 0.766 raw 0.772
+tau05@400|rret@200           label 0.763 raw 0.789
+tau05@400|rret@100           label 0.754 raw 0.773
+tau05@100|rret@200           label 0.751 raw 0.759
+tau4x@12|tau4x@50            label 0.743 raw 0.740
+tau4x@12|tau4L@50            label 0.743 raw 0.740
+tau2x@25|tau2x@100           label 0.741 raw 0.740
+rret@100|tau2x@50            label 0.737 raw 0.752
+rret@100|tau2x@100           label 0.727 raw 0.743
+tau05@100|tau2x@50           label 0.693 raw 0.708
+tau2x@25|tau4x@12            label 0.690 raw 0.693
+tau2x@25|tau4x@25            label 0.688 raw 0.695
+tau05@400|rret@50            label 0.684 raw 0.688
+tau4x@25|tau4L@100           label 0.682 raw 0.685
+rret@50|tau2x@100            label 0.677 raw 0.685
+rret@100|tau2x@25            label 0.675 raw 0.680
+tau05@100|tau2x@25           label 0.662 raw 0.670
+tau05@200|tau2x@50           label 0.653 raw 0.672
+rret@200|tau2x@100           label 0.653 raw 0.679
+rret@200|tau2x@50            label 0.648 raw 0.665
+tau05@100|tau2x@100          label 0.635 raw 0.649
+tau8L@50|tau8L@200           label 0.631 raw 0.640
+tau2x@50|tau4x@25            label 0.626 raw 0.637
+tau4x@50|tau4L@200           label 0.625 raw 0.634
+tau4L@50|tau4L@200           label 0.625 raw 0.634
+tau2x@50|tau4x@50            label 0.619 raw 0.633
+tau2x@50|tau4L@50            label 0.619 raw 0.633
+tau05@200|tau2x@100          label 0.619 raw 0.643
+tau05@400|tau2x@50           label 0.595 raw 0.615
+tau2x@25|tau4x@50            label 0.595 raw 0.602
+tau2x@25|tau4L@50            label 0.595 raw 0.602
+tau05@200|tau2x@25           label 0.591 raw 0.595
+tau2x@50|tau4x@12            label 0.582 raw 0.584
+rret@50|tau4x@25             label 0.581 raw 0.592
+
+### exp115/tau_DINO.log
+decomp {"equal_tau200": {"points": ["tau05@200", "rret@100", "tau2x@50"], "recipe_share": 0.02534675970673561, "shared_label_share": 0.5772479176521301, "interaction_share": 0.39740532636642456, "scales": [0.4380013942718506, 0.8234607577323914, 1.5328510999679565]}, "equal_tau200_shuffled": {"points": ["tau05@200", "rret@100", "tau2x@50"], "recipe_share": 0.02534675970673561, "shared_label_share": 0.5034822225570679, "interaction_share": 0.471171110868454, "scales": [0.006869134958833456, 0.044676244258880615, 1.9280586242675781]}, "all": {"points": ["tau05@50", "tau05@100", "tau05@200", "rret@50", "rret@100", "tau2x@12", "tau2x@25", "tau2x@50", "tau4L@25", "tau4L@50", "tau4L@100", "tau8L@25", "tau8L@50", "tau8L@100"], "recipe_share": 0.021874111145734787, "shared_label_share": 0.7966902852058411, "interaction_share": 0.18143558502197266, "scales": [0.05438774824142456, 0.05587138235569, 0.05665477365255356, 0.10119587182998657, 0.10173504799604416, 0.21039292216300964, 0.2513435184955597, 0.2694423794746399, 0.8215226531028748, 0.9005105495452881, 0.9323701858520508, 2.4385805130004883, 2.7121617794036865, 2.833885669708252]}, "all_shuffled": {"points": ["tau05@50", "tau05@100", "tau05@200", "rret@50", "rret@100", "tau2x@12", "tau2x@25", "tau2x@50", "tau4L@25", "tau4L@50", "tau4L@100", "tau8L@25", "tau8L@50", "tau8L@100"], "recipe_share": 0.021874111145734787, "shared_label_share": 0.2866560220718384, "interaction_share": 0.6914697289466858, "scales": [-0.0008257629815489054, -0.0027819478418678045, 0.0003944006748497486, 0.0029047909192740917, -0.0012522840406745672, 0.016830820590257645, 0.01206356193870306, -0.008482558652758598, 0.06834909319877625, -0.0031495257280766964, -0.009097362868487835, 0.3696567714214325, 2.271601438522339, 4.870035648345947]}, "equal_steps_lr1_4_8": {"points": ["rret@100", "tau4L@100", "tau8L@100"], "recipe_share": 0.017153503373265266, "shared_label_share": 0.827847421169281, "interaction_share": 0.15499912202358246, "scales": [0.06475912779569626, 0.6239098906517029, 1.9506804943084717]}}
+tau05@50 {"tau": 25.0, "norm": 0.2971283793449402, "top1": 48.0, "own_cos": 0.005592170171439648, "top1_by_lr": {"low": 68.75, "mid": 59.09090909090909, "high": 0.0}}
+tau05@100 {"tau": 50.0, "norm": 0.37484797835350037, "top1": 74.0, "own_cos": 0.013147390447556973, "top1_by_lr": {"low": 100.0, "mid": 95.45454545454545, "high": 0.0}}
+tau05@200 {"tau": 100.0, "norm": 0.47341039776802063, "top1": 76.0, "own_cos": 0.02464873343706131, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 0.0}}
+rret@50 {"tau": 50, "norm": 0.5112687349319458, "top1": 60.0, "own_cos": 0.00613847840577364, "top1_by_lr": {"low": 93.75, "mid": 68.18181818181817, "high": 0.0}}
+rret@100 {"tau": 100, "norm": 0.6527388095855713, "top1": 74.0, "own_cos": 0.014349589124321938, "top1_by_lr": {"low": 100.0, "mid": 95.45454545454545, "high": 0.0}}
+tau2x@12 {"tau": 24, "norm": 0.5468889474868774, "top1": 0.0, "own_cos": -2.9753036869806238e-05, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau2x@25 {"tau": 50, "norm": 0.7119279503822327, "top1": 0.0, "own_cos": -0.00026774179423227906, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau2x@50 {"tau": 100, "norm": 0.8183701634407043, "top1": 0.0, "own_cos": -0.0004369030939415097, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau4L@25 {"tau": 100, "norm": 1.4506497383117676, "top1": 0.0, "own_cos": -0.0008089502807706594, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau4L@50 {"tau": 200, "norm": 1.6142851114273071, "top1": 0.0, "own_cos": -0.0011473378399387002, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau4L@100 {"tau": 400, "norm": 1.7312963008880615, "top1": 0.0, "own_cos": -0.0015762203838676214, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau8L@25 {"tau": 200, "norm": 2.937185525894165, "top1": 2.0, "own_cos": -0.0011201375164091587, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 8.333333333333332}}
+tau8L@50 {"tau": 400, "norm": 3.24796986579895, "top1": 2.0, "own_cos": -0.0014209471410140395, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 8.333333333333332}}
+tau8L@100 {"tau": 800, "norm": 3.4291622638702393, "top1": 2.0, "own_cos": -0.001765698310919106, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 8.333333333333332}}
+tau8L@25|tau8L@50            label 0.992 raw 0.992
+tau4L@25|tau4L@50            label 0.988 raw 0.988
+tau8L@50|tau8L@100           label 0.981 raw 0.981
+tau4L@50|tau4L@100           label 0.972 raw 0.972
+tau2x@12|tau2x@25            label 0.968 raw 0.968
+tau8L@25|tau8L@100           label 0.961 raw 0.961
+tau2x@25|tau2x@50            label 0.961 raw 0.961
+tau4L@25|tau4L@100           label 0.944 raw 0.944
+tau2x@12|tau2x@50            label 0.909 raw 0.909
+tau05@50|tau05@100           label 0.877 raw 0.879
+rret@50|rret@100             label 0.840 raw 0.843
+tau05@100|tau05@200          label 0.839 raw 0.845
+tau05@50|tau05@200           label 0.723 raw 0.725
+tau05@50|rret@50             label 0.688 raw 0.693
+tau05@100|rret@100           label 0.627 raw 0.639
+tau05@100|rret@50            label 0.612 raw 0.622
+tau4L@25|tau8L@25            label 0.586 raw 0.590
+tau05@50|rret@100            label 0.582 raw 0.588
+tau4L@25|tau8L@50            label 0.572 raw 0.577
+tau4L@50|tau8L@25            label 0.568 raw 0.572
+tau4L@50|tau8L@50            label 0.560 raw 0.565
+tau4L@25|tau8L@100           label 0.550 raw 0.554
+tau4L@50|tau8L@100           label 0.542 raw 0.547
+tau2x@12|tau4L@25            label 0.542 raw 0.544
+tau05@200|rret@100           label 0.539 raw 0.559
+tau4L@100|tau8L@25           label 0.539 raw 0.543
+tau4L@100|tau8L@50           label 0.535 raw 0.540
+tau4L@100|tau8L@100          label 0.527 raw 0.532
+tau2x@12|tau4L@50            label 0.519 raw 0.521
+tau05@200|rret@50            label 0.514 raw 0.526
+tau2x@25|tau4L@25            label 0.505 raw 0.508
+tau2x@12|tau4L@100           label 0.487 raw 0.490
+tau2x@25|tau4L@50            label 0.487 raw 0.490
+tau2x@50|tau4L@25            label 0.471 raw 0.474
+tau2x@25|tau4L@100           label 0.460 raw 0.464
+tau2x@50|tau4L@50            label 0.460 raw 0.464
+tau2x@50|tau4L@100           label 0.438 raw 0.443
+tau2x@12|tau8L@25            label 0.416 raw 0.417
+tau2x@12|tau8L@50            label 0.399 raw 0.400
+rret@50|tau2x@12             label 0.391 raw 0.387
+tau2x@12|tau8L@100           label 0.380 raw 0.381
+tau2x@25|tau8L@25            label 0.377 raw 0.378
+tau2x@25|tau8L@50            label 0.363 raw 0.365
+rret@50|tau2x@25             label 0.361 raw 0.357
+tau2x@50|tau8L@25            label 0.348 raw 0.350
+tau2x@25|tau8L@100           label 0.347 raw 0.349
+rret@50|tau2x@50             label 0.344 raw 0.340
+tau2x@50|tau8L@50            label 0.337 raw 0.339
+tau05@50|tau2x@12            label 0.327 raw 0.320
+tau2x@50|tau8L@100           label 0.324 raw 0.326
+rret@100|tau2x@12            label 0.309 raw 0.305
+tau05@50|tau2x@25            label 0.298 raw 0.291
+rret@100|tau2x@25            label 0.286 raw 0.282
+tau05@50|tau2x@50            label 0.284 raw 0.277
+rret@100|tau2x@50            label 0.274 raw 0.270
+tau05@100|tau2x@12           label 0.269 raw 0.261
+tau05@100|tau2x@25           label 0.246 raw 0.238
+rret@50|tau4L@25             label 0.243 raw 0.239
+tau05@100|tau2x@50           label 0.235 raw 0.227
+rret@50|tau4L@50             label 0.230 raw 0.226
+
+### exp115/tau_DINO_final.log
+decomp {"equal_tau200": {"points": ["tau05@200", "rret@100", "tau2x@50"], "recipe_share": 0.02534675970673561, "shared_label_share": 0.5772479176521301, "interaction_share": 0.39740532636642456, "scales": [0.4380013942718506, 0.8234607577323914, 1.5328510999679565]}, "equal_tau200_shuffled": {"points": ["tau05@200", "rret@100", "tau2x@50"], "recipe_share": 0.02534675970673561, "shared_label_share": 0.5034822225570679, "interaction_share": 0.471171110868454, "scales": [0.006869134958833456, 0.044676244258880615, 1.9280586242675781]}, "all": {"points": ["tau05@50", "tau05@100", "tau05@200", "rret@50", "rret@100", "tau125@25", "tau125@50", "tau125@100", "tau150@25", "tau150@50", "tau150@100", "tau2x@12", "tau2x@25", "tau2x@50", "tau4L@25", "tau4L@50", "tau4L@100", "tau8L@25", "tau8L@50", "tau8L@100"], "recipe_share": 0.02468027174472809, "shared_label_share": 0.7481104135513306, "interaction_share": 0.22720906138420105, "scales": [0.06954261660575867, 0.07190929353237152, 0.07309175282716751, 0.13040989637374878, 0.1320488452911377, 0.16010782122612, 0.16915354132652283, 0.17161627113819122, 0.20576196908950806, 0.21911032497882843, 0.22454001009464264, 0.2631031274795532, 0.31461283564567566, 0.3375723361968994, 1.0119174718856812, 1.108881950378418, 1.1478774547576904, 2.989372968673706, 3.323763370513916, 3.4722323417663574]}, "all_shuffled": {"points": ["tau05@50", "tau05@100", "tau05@200", "rret@50", "rret@100", "tau125@25", "tau125@50", "tau125@100", "tau150@25", "tau150@50", "tau150@100", "tau2x@12", "tau2x@25", "tau2x@50", "tau4L@25", "tau4L@50", "tau4L@100", "tau8L@25", "tau8L@50", "tau8L@100"], "recipe_share": 0.02468027174472809, "shared_label_share": 0.2612377405166626, "interaction_share": 0.7140819430351257, "scales": [-0.0003674374893307686, -9.053674148162827e-05, -0.002710552653297782, 0.00624344265088439, 0.009490830823779106, -0.005850678309798241, 0.009564911015331745, -0.0017204511677846313, -0.005414470098912716, 0.0038951709866523743, -0.0052283648401498795, -0.0016033663414418697, -0.0018026817124336958, 0.027700534090399742, 0.007577298209071159, -0.04577730968594551, -0.003133741207420826, 0.8453020453453064, 0.768348753452301, 6.646886348724365]}, "equal_steps_lr1_4_8": {"points": ["rret@100", "tau4L@100", "tau8L@100"], "recipe_share": 0.017153503373265266, "shared_label_share": 0.827847421169281, "interaction_share": 0.15499912202358246, "scales": [0.06475912779569626, 0.6239098906517029, 1.9506804943084717]}}
+tau05@50 {"tau": 25.0, "norm": 0.2971283793449402, "top1": 48.0, "own_cos": 0.005592170171439648, "top1_by_lr": {"low": 68.75, "mid": 59.09090909090909, "high": 0.0}}
+tau05@100 {"tau": 50.0, "norm": 0.37484797835350037, "top1": 74.0, "own_cos": 0.013147390447556973, "top1_by_lr": {"low": 100.0, "mid": 95.45454545454545, "high": 0.0}}
+tau05@200 {"tau": 100.0, "norm": 0.47341039776802063, "top1": 76.0, "own_cos": 0.02464873343706131, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 0.0}}
+rret@50 {"tau": 50, "norm": 0.5112687349319458, "top1": 60.0, "own_cos": 0.00613847840577364, "top1_by_lr": {"low": 93.75, "mid": 68.18181818181817, "high": 0.0}}
+rret@100 {"tau": 100, "norm": 0.6527388095855713, "top1": 74.0, "own_cos": 0.014349589124321938, "top1_by_lr": {"low": 100.0, "mid": 95.45454545454545, "high": 0.0}}
+tau125@25 {"tau": 31.25, "norm": 0.4684589207172394, "top1": 2.0, "own_cos": 0.001984567381441593, "top1_by_lr": {"low": 0.0, "mid": 4.545454545454546, "high": 0.0}}
+tau125@50 {"tau": 62.5, "norm": 0.6110931038856506, "top1": 48.0, "own_cos": 0.00523583497852087, "top1_by_lr": {"low": 56.25, "mid": 68.18181818181817, "high": 0.0}}
+tau125@100 {"tau": 125.0, "norm": 0.7922797799110413, "top1": 68.0, "own_cos": 0.012047316879034042, "top1_by_lr": {"low": 100.0, "mid": 81.81818181818183, "high": 0.0}}
+tau150@25 {"tau": 37.5, "norm": 0.5454028844833374, "top1": 2.0, "own_cos": 0.0011505522998049855, "top1_by_lr": {"low": 0.0, "mid": 4.545454545454546, "high": 0.0}}
+tau150@50 {"tau": 75.0, "norm": 0.6944288611412048, "top1": 12.0, "own_cos": 0.002680478384718299, "top1_by_lr": {"low": 0.0, "mid": 27.27272727272727, "high": 0.0}}
+tau150@100 {"tau": 150.0, "norm": 0.924568235874176, "top1": 48.0, "own_cos": 0.008576996624469757, "top1_by_lr": {"low": 56.25, "mid": 68.18181818181817, "high": 0.0}}
+tau2x@12 {"tau": 24, "norm": 0.5468889474868774, "top1": 0.0, "own_cos": -2.9753036869806238e-05, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau2x@25 {"tau": 50, "norm": 0.7119279503822327, "top1": 0.0, "own_cos": -0.00026774179423227906, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau2x@50 {"tau": 100, "norm": 0.8183701634407043, "top1": 0.0, "own_cos": -0.0004369030939415097, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau4L@25 {"tau": 100, "norm": 1.4506497383117676, "top1": 0.0, "own_cos": -0.0008089502807706594, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau4L@50 {"tau": 200, "norm": 1.6142851114273071, "top1": 0.0, "own_cos": -0.0011473378399387002, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau4L@100 {"tau": 400, "norm": 1.7312963008880615, "top1": 0.0, "own_cos": -0.0015762203838676214, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 0.0}}
+tau8L@25 {"tau": 200, "norm": 2.937185525894165, "top1": 2.0, "own_cos": -0.0011201375164091587, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 8.333333333333332}}
+tau8L@50 {"tau": 400, "norm": 3.24796986579895, "top1": 2.0, "own_cos": -0.0014209471410140395, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 8.333333333333332}}
+tau8L@100 {"tau": 800, "norm": 3.4291622638702393, "top1": 2.0, "own_cos": -0.001765698310919106, "top1_by_lr": {"low": 0.0, "mid": 0.0, "high": 8.333333333333332}}
+tau8L@25|tau8L@50            label 0.992 raw 0.992
+tau4L@25|tau4L@50            label 0.988 raw 0.988
+tau8L@50|tau8L@100           label 0.981 raw 0.981
+tau4L@50|tau4L@100           label 0.972 raw 0.972
+tau2x@12|tau2x@25            label 0.968 raw 0.968
+tau8L@25|tau8L@100           label 0.961 raw 0.961
+tau2x@25|tau2x@50            label 0.961 raw 0.961
+tau4L@25|tau4L@100           label 0.944 raw 0.944
+tau2x@12|tau2x@50            label 0.909 raw 0.909
+tau150@25|tau150@50          label 0.892 raw 0.893
+tau125@25|tau125@50          label 0.881 raw 0.882
+tau05@50|tau05@100           label 0.877 raw 0.879
+rret@50|rret@100             label 0.840 raw 0.843
+tau05@100|tau05@200          label 0.839 raw 0.845
+tau125@50|tau125@100         label 0.829 raw 0.832
+tau150@50|tau150@100         label 0.816 raw 0.818
+tau125@25|tau150@25          label 0.782 raw 0.784
+rret@50|tau125@50            label 0.740 raw 0.746
+tau05@50|tau05@200           label 0.723 raw 0.725
+tau125@25|tau150@50          label 0.711 raw 0.716
+rret@50|tau125@25            label 0.699 raw 0.701
+tau125@25|tau125@100         label 0.697 raw 0.697
+tau150@25|tau150@100         label 0.689 raw 0.689
+tau125@50|tau150@50          label 0.688 raw 0.694
+tau05@50|rret@50             label 0.688 raw 0.693
+tau150@25|tau2x@12           label 0.685 raw 0.687
+tau125@50|tau150@25          label 0.661 raw 0.663
+tau150@25|tau2x@25           label 0.654 raw 0.657
+rret@100|tau125@100          label 0.648 raw 0.663
+tau05@100|rret@100           label 0.627 raw 0.639
+rret@50|tau125@100           label 0.624 raw 0.634
+tau150@25|tau2x@50           label 0.621 raw 0.624
+rret@100|tau125@50           label 0.618 raw 0.627
+tau05@100|rret@50            label 0.612 raw 0.622
+tau125@50|tau150@100         label 0.590 raw 0.601
+tau4L@25|tau8L@25            label 0.586 raw 0.590
+tau125@100|tau150@100        label 0.584 raw 0.598
+tau05@50|rret@100            label 0.582 raw 0.588
+tau125@25|tau150@100         label 0.572 raw 0.578
+tau4L@25|tau8L@50            label 0.572 raw 0.577
+tau150@50|tau2x@12           label 0.572 raw 0.574
+tau4L@50|tau8L@25            label 0.568 raw 0.572
+tau125@25|tau2x@12           label 0.568 raw 0.568
+rret@100|tau125@25           label 0.562 raw 0.565
+tau05@50|tau125@50           label 0.562 raw 0.565
+tau4L@50|tau8L@50            label 0.560 raw 0.565
+tau125@100|tau150@50         label 0.559 raw 0.566
+rret@50|tau150@50            label 0.552 raw 0.557
+tau150@50|tau2x@25           label 0.551 raw 0.553
+tau4L@25|tau8L@100           label 0.550 raw 0.554
+tau4L@50|tau8L@100           label 0.542 raw 0.547
+tau2x@12|tau4L@25            label 0.542 raw 0.544
+tau05@200|rret@100           label 0.539 raw 0.559
+tau4L@100|tau8L@25           label 0.539 raw 0.543
+tau150@50|tau2x@50           label 0.537 raw 0.539
+tau05@50|tau125@25           label 0.535 raw 0.535
+tau4L@100|tau8L@50           label 0.535 raw 0.540
+rret@50|tau150@25            label 0.534 raw 0.535
+tau125@25|tau2x@25           label 0.530 raw 0.531
+tau4L@100|tau8L@100          label 0.527 raw 0.532
+
+### exp115/tau_MAE.log
+decomp {"equal_tau200": {"points": ["tau05@200", "rret@100", "tau2x@50"], "recipe_share": 0.033510372042655945, "shared_label_share": 0.6988347768783569, "interaction_share": 0.26765474677085876, "scales": [0.7095046043395996, 0.9583523273468018, 1.2943646907806396]}, "equal_tau200_shuffled": {"points": ["tau05@200", "rret@100", "tau2x@50"], "recipe_share": 0.033510368317365646, "shared_label_share": 0.4690929651260376, "interaction_share": 0.49739640951156616, "scales": [-0.009698821231722832, 0.009935405105352402, 1.8995890617370605]}, "all": {"points": ["tau05@50", "tau05@100", "tau05@200", "rret@50", "rret@100", "tau2x@12", "tau2x@25", "tau2x@50", "tau4L@25", "tau4L@50", "tau4L@100", "tau8L@25", "tau8L@50", "tau8L@100"], "recipe_share": 0.11782734096050262, "shared_label_share": 0.5843670964241028, "interaction_share": 0.2978055775165558, "scales": [0.057698190212249756, 0.09122547507286072, 0.12526391446590424, 0.11403410136699677, 0.1717635542154312, 0.11423645913600922, 0.1630573868751526, 0.23668600618839264, 0.4331757724285126, 0.6030109524726868, 0.815654456615448, 1.897506594657898, 2.7071306705474854, 3.5898118019104004]}, "all_shuffled": {"points": ["tau05@50", "tau05@100", "tau05@200", "rret@50", "rret@100", "tau2x@12", "tau2x@25", "tau2x@50", "tau4L@25", "tau4L@50", "tau4L@100", "tau8L@25", "tau8L@50", "tau8L@100"], "recipe_share": 0.11782735586166382, "shared_label_share": 0.33441993594169617, "interaction_share": 0.547752857208252, "scales": [-0.0003498019650578499, -0.0010105303954333067, 0.0008102669380605221, -0.0019716196693480015, -0.0013603570405393839, -0.000806420692242682, -0.0028807546477764845, -0.004368315450847149, -0.00026070751482620835, 0.0034055544529110193, -0.004682065453380346, -0.006437600590288639, -0.0758969783782959, 5.8303937911987305]}, "equal_steps_lr1_4_8": {"points": ["rret@100", "tau4L@100", "tau8L@100"], "recipe_share": 0.07836686819791794, "shared_label_share": 0.7266350388526917, "interaction_share": 0.19499796628952026, "scales": [0.09486118704080582, 0.46324318647384644, 2.011516809463501]}}
+tau05@50 {"tau": 25.0, "norm": 0.1617719978094101, "top1": 79.0, "own_cos": 0.02686174586415291, "top1_by_lr": {"low": 96.7741935483871, "mid": 100.0, "high": 9.090909090909092}}
+tau05@100 {"tau": 50.0, "norm": 0.23252776265144348, "top1": 78.0, "own_cos": 0.037837956100702286, "top1_by_lr": {"low": 93.54838709677419, "mid": 100.0, "high": 9.090909090909092}}
+tau05@200 {"tau": 100.0, "norm": 0.32135382294654846, "top1": 79.0, "own_cos": 0.05336682125926018, "top1_by_lr": {"low": 93.54838709677419, "mid": 100.0, "high": 13.636363636363635}}
+rret@50 {"tau": 50, "norm": 0.26088735461235046, "top1": 78.0, "own_cos": 0.028617480769753456, "top1_by_lr": {"low": 93.54838709677419, "mid": 100.0, "high": 9.090909090909092}}
+rret@100 {"tau": 100, "norm": 0.35939207673072815, "top1": 79.0, "own_cos": 0.042873628437519073, "top1_by_lr": {"low": 93.54838709677419, "mid": 100.0, "high": 13.636363636363635}}
+tau2x@12 {"tau": 24, "norm": 0.20535877346992493, "top1": 56.00000000000001, "own_cos": 0.011945342645049095, "top1_by_lr": {"low": 67.74193548387096, "mid": 72.3404255319149, "high": 4.545454545454546}}
+tau2x@25 {"tau": 50, "norm": 0.3065429925918579, "top1": 71.0, "own_cos": 0.019387688487768173, "top1_by_lr": {"low": 83.87096774193549, "mid": 93.61702127659575, "high": 4.545454545454546}}
+tau2x@50 {"tau": 100, "norm": 0.4224160611629486, "top1": 78.0, "own_cos": 0.03041267953813076, "top1_by_lr": {"low": 93.54838709677419, "mid": 100.0, "high": 9.090909090909092}}
+tau4L@25 {"tau": 100, "norm": 0.5246614217758179, "top1": 67.0, "own_cos": 0.015387596562504768, "top1_by_lr": {"low": 77.41935483870968, "mid": 87.2340425531915, "high": 9.090909090909092}}
+tau4L@50 {"tau": 200, "norm": 0.7026494145393372, "top1": 79.0, "own_cos": 0.026563245803117752, "top1_by_lr": {"low": 90.32258064516128, "mid": 100.0, "high": 18.181818181818183}}
+tau4L@100 {"tau": 400, "norm": 0.9413055777549744, "top1": 83.0, "own_cos": 0.04242386668920517, "top1_by_lr": {"low": 93.54838709677419, "mid": 100.0, "high": 31.818181818181817}}
+tau8L@25 {"tau": 200, "norm": 0.9707276225090027, "top1": 23.0, "own_cos": 0.005594739690423012, "top1_by_lr": {"low": 6.451612903225806, "mid": 44.680851063829785, "high": 0.0}}
+tau8L@50 {"tau": 400, "norm": 1.2596323490142822, "top1": 56.00000000000001, "own_cos": 0.013055499643087387, "top1_by_lr": {"low": 54.83870967741935, "mid": 78.72340425531915, "high": 9.090909090909092}}
+tau8L@100 {"tau": 800, "norm": 1.6621938943862915, "top1": 71.0, "own_cos": 0.027751745656132698, "top1_by_lr": {"low": 77.41935483870968, "mid": 89.36170212765957, "high": 22.727272727272727}}
+tau8L@25|tau8L@50            label 0.875 raw 0.886
+tau2x@12|tau2x@25            label 0.864 raw 0.904
+tau4L@25|tau4L@50            label 0.848 raw 0.882
+tau05@100|tau05@200          label 0.843 raw 0.915
+tau2x@25|tau2x@50            label 0.841 raw 0.893
+tau05@50|tau05@100           label 0.836 raw 0.916
+rret@50|rret@100             label 0.821 raw 0.895
+tau8L@50|tau8L@100           label 0.804 raw 0.831
+tau05@50|rret@50             label 0.804 raw 0.899
+tau4L@50|tau4L@100           label 0.791 raw 0.839
+tau05@100|rret@100           label 0.790 raw 0.885
+tau05@100|rret@50            label 0.713 raw 0.866
+tau05@200|rret@100           label 0.712 raw 0.854
+tau05@50|tau05@200           label 0.671 raw 0.795
+tau8L@25|tau8L@100           label 0.665 raw 0.689
+tau2x@12|tau2x@50            label 0.661 raw 0.748
+tau05@50|rret@100            label 0.660 raw 0.790
+rret@50|tau2x@50             label 0.635 raw 0.778
+tau4L@25|tau4L@100           label 0.631 raw 0.698
+tau05@200|rret@50            label 0.602 raw 0.785
+rret@50|tau2x@25             label 0.571 raw 0.751
+rret@100|tau2x@50            label 0.555 raw 0.734
+tau05@50|tau2x@50            label 0.545 raw 0.703
+tau05@50|tau2x@25            label 0.512 raw 0.717
+tau05@100|tau2x@50           label 0.508 raw 0.704
+tau2x@25|tau4L@25            label 0.501 raw 0.650
+tau2x@12|tau4L@25            label 0.488 raw 0.625
+tau2x@50|tau4L@50            label 0.486 raw 0.638
+rret@50|tau2x@12             label 0.475 raw 0.664
+rret@100|tau2x@25            label 0.459 raw 0.661
+tau05@200|tau2x@50           label 0.457 raw 0.668
+tau05@50|tau2x@12            label 0.437 raw 0.664
+tau05@100|tau2x@25           label 0.437 raw 0.668
+tau2x@25|tau4L@50            label 0.432 raw 0.588
+tau2x@50|tau4L@25            label 0.426 raw 0.596
+rret@100|tau4L@100           label 0.411 raw 0.551
+tau2x@50|tau4L@100           label 0.402 raw 0.557
+rret@50|tau4L@50             label 0.396 raw 0.554
+tau2x@12|tau4L@50            label 0.389 raw 0.528
+tau05@200|tau2x@25           label 0.366 raw 0.595
+rret@100|tau2x@12            label 0.364 raw 0.558
+rret@100|tau4L@50            label 0.360 raw 0.539
+tau05@100|tau4L@100          label 0.356 raw 0.486
+tau05@50|tau4L@50            label 0.354 raw 0.503
+rret@50|tau4L@25             label 0.353 raw 0.538
+tau05@200|tau4L@100          label 0.351 raw 0.503
+tau05@100|tau2x@12           label 0.345 raw 0.578
+tau2x@25|tau4L@100           label 0.336 raw 0.485
+tau05@100|tau4L@50           label 0.335 raw 0.508
+tau4L@25|tau8L@25            label 0.331 raw 0.431
+tau05@50|tau4L@25            label 0.330 raw 0.514
+rret@50|tau4L@100            label 0.330 raw 0.478
+tau4L@100|tau8L@100          label 0.318 raw 0.444
+tau05@200|tau4L@50           label 0.311 raw 0.494
+tau4L@50|tau8L@50            label 0.302 raw 0.424
+tau4L@25|tau8L@50            label 0.302 raw 0.421
+tau2x@12|tau4L@100           label 0.295 raw 0.422
+rret@100|tau4L@25            label 0.293 raw 0.486
+tau05@50|tau4L@100           label 0.292 raw 0.425
+tau05@100|tau4L@25           label 0.287 raw 0.484
+
+### exp115/tau_SupViT_interim.log
+skip tau05 0
+decomp {"equal_tau200": {"points": ["rret@200", "tau2x@100", "tau4x@50"], "recipe_share": 0.006042083725333214, "shared_label_share": 0.7244426608085632, "interaction_share": 0.2695152461528778, "scales": [0.596889853477478, 0.8890479207038879, 1.4278539419174194]}, "equal_tau200_shuffled": {"points": ["rret@200", "tau2x@100", "tau4x@50"], "recipe_share": 0.006042084656655788, "shared_label_share": 0.534135639667511, "interaction_share": 0.459822416305542, "scales": [-0.006770437117666006, 0.002783579286187887, 1.9497039318084717]}, "all": {"points": ["rret@50", "rret@100", "rret@200", "tau2x@25", "tau2x@50", "tau2x@100", "tau4x@12", "tau4x@25", "tau4x@50", "tau4L@50", "tau4L@100", "tau4L@200", "tau8L@50", "tau8L@100", "tau8L@200"], "recipe_share": 0.03511757776141167, "shared_label_share": 0.5808596014976501, "interaction_share": 0.38402289152145386, "scales": [0.15908576548099518, 0.21364283561706543, 0.24844767153263092, 0.21063846349716187, 0.2960580587387085, 0.3599399924278259, 0.2964407801628113, 0.4509805142879486, 0.6085860133171082, 0.6085860133171082, 0.7563580274581909, 0.8806579113006592, 1.7992349863052368, 2.5600168704986572, 3.1794445514678955]}, "all_shuffled": {"points": ["rret@50", "rret@100", "rret@200", "tau2x@25", "tau2x@50", "tau2x@100", "tau4x@12", "tau4x@25", "tau4x@50", "tau4L@50", "tau4L@100", "tau4L@200", "tau8L@50", "tau8L@100", "tau8L@200"], "recipe_share": 0.03511757031083107, "shared_label_share": 0.3104795217514038, "interaction_share": 0.6544027924537659, "scales": [-0.0019921341445297003, 0.0006632726872339845, -0.0029306518845260143, -0.00033114198595285416, 0.0010075593600049615, 0.003988771699368954, 0.005481247790157795, 0.0006379375699907541, 0.0004178913659416139, 0.00022593561152461916, -0.002056530676782131, 0.01842424087226391, 0.04142102971673012, -0.09733756631612778, 5.727378845214844]}, "equal_steps_lr1_4_8": {"points": ["rret@200", "tau4L@200", "tau8L@200"], "recipe_share": 0.02846086211502552, "shared_label_share": 0.7381747961044312, "interaction_share": 0.23336435854434967, "scales": [0.10865981131792068, 0.4276161193847656, 1.9964771270751953]}}
+rret@50 {"tau": 50, "norm": 0.6107358932495117, "top1": 73.0, "own_cos": 0.017079124227166176, "top1_by_lr": {"low": 85.71428571428571, "mid": 80.43478260869566, "high": 46.15384615384615}}
+rret@100 {"tau": 100, "norm": 0.8382397294044495, "top1": 99.0, "own_cos": 0.03714551031589508, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 96.15384615384616}}
+rret@200 {"tau": 200, "norm": 1.0332664251327515, "top1": 100.0, "own_cos": 0.061804044991731644, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau2x@25 {"tau": 50, "norm": 0.7417665719985962, "top1": 50.0, "own_cos": 0.01098493579775095, "top1_by_lr": {"low": 57.14285714285714, "mid": 56.52173913043478, "high": 30.76923076923077}}
+tau2x@50 {"tau": 100, "norm": 1.0326275825500488, "top1": 96.0, "own_cos": 0.026259034872055054, "top1_by_lr": {"low": 100.0, "mid": 97.82608695652173, "high": 88.46153846153845}}
+tau2x@100 {"tau": 200, "norm": 1.3046575784683228, "top1": 100.0, "own_cos": 0.04681822657585144, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4x@12 {"tau": 48, "norm": 0.9347707629203796, "top1": 25.0, "own_cos": 0.006020369473844767, "top1_by_lr": {"low": 32.142857142857146, "mid": 26.08695652173913, "high": 15.384615384615385}}
+tau4x@25 {"tau": 100, "norm": 1.3515348434448242, "top1": 83.0, "own_cos": 0.015496999956667423, "top1_by_lr": {"low": 85.71428571428571, "mid": 91.30434782608695, "high": 65.38461538461539}}
+tau4x@50 {"tau": 200, "norm": 1.7580000162124634, "top1": 100.0, "own_cos": 0.030681373551487923, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4L@50 {"tau": 200, "norm": 1.7580000162124634, "top1": 100.0, "own_cos": 0.030681373551487923, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4L@100 {"tau": 400, "norm": 2.279294013977051, "top1": 100.0, "own_cos": 0.04535360261797905, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau4L@200 {"tau": 800, "norm": 2.926862955093384, "top1": 100.0, "own_cos": 0.059359826147556305, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 100.0}}
+tau8L@50 {"tau": 400, "norm": 3.178666830062866, "top1": 97.0, "own_cos": 0.02443704381585121, "top1_by_lr": {"low": 96.42857142857143, "mid": 97.82608695652173, "high": 96.15384615384616}}
+tau8L@100 {"tau": 800, "norm": 4.095056533813477, "top1": 98.0, "own_cos": 0.03349725529551506, "top1_by_lr": {"low": 96.42857142857143, "mid": 100.0, "high": 96.15384615384616}}
+tau8L@200 {"tau": 1600, "norm": 5.154295444488525, "top1": 99.0, "own_cos": 0.04321476072072983, "top1_by_lr": {"low": 100.0, "mid": 100.0, "high": 96.15384615384616}}
+tau4x@50|tau4L@50            label 1.000 raw 1.000
+tau4x@12|tau4x@25            label 0.901 raw 0.900
+rret@50|rret@100             label 0.896 raw 0.897
+tau2x@25|tau2x@50            label 0.895 raw 0.895
+tau4x@25|tau4x@50            label 0.881 raw 0.882
+tau4x@25|tau4L@50            label 0.881 raw 0.882
+rret@100|rret@200            label 0.878 raw 0.885
+tau2x@50|tau2x@100           label 0.861 raw 0.865
+tau8L@50|tau8L@100           label 0.806 raw 0.812
+tau4x@50|tau4L@100           label 0.806 raw 0.812
+tau4L@50|tau4L@100           label 0.806 raw 0.812
+rret@50|tau2x@50             label 0.793 raw 0.801
+tau8L@100|tau8L@200          label 0.786 raw 0.796
+tau4L@100|tau4L@200          label 0.781 raw 0.791
+rret@50|tau2x@25             label 0.775 raw 0.780
+rret@50|rret@200             label 0.770 raw 0.771
+tau4x@12|tau4x@50            label 0.743 raw 0.740
+tau4x@12|tau4L@50            label 0.743 raw 0.740
+tau2x@25|tau2x@100           label 0.741 raw 0.740
+rret@100|tau2x@50            label 0.737 raw 0.752
+rret@100|tau2x@100           label 0.727 raw 0.743
+tau2x@25|tau4x@12            label 0.690 raw 0.693
+tau2x@25|tau4x@25            label 0.688 raw 0.695
+tau4x@25|tau4L@100           label 0.682 raw 0.685
+rret@50|tau2x@100            label 0.677 raw 0.685
+rret@100|tau2x@25            label 0.675 raw 0.680
+rret@200|tau2x@100           label 0.653 raw 0.679
+rret@200|tau2x@50            label 0.648 raw 0.665
+tau8L@50|tau8L@200           label 0.631 raw 0.640
+tau2x@50|tau4x@25            label 0.626 raw 0.637
+tau4x@50|tau4L@200           label 0.625 raw 0.634
+tau4L@50|tau4L@200           label 0.625 raw 0.634
+tau2x@50|tau4x@50            label 0.619 raw 0.633
+tau2x@50|tau4L@50            label 0.619 raw 0.633
+tau2x@25|tau4x@50            label 0.595 raw 0.602
+tau2x@25|tau4L@50            label 0.595 raw 0.602
+tau2x@50|tau4x@12            label 0.582 raw 0.584
+rret@50|tau4x@25             label 0.581 raw 0.592
+rret@200|tau2x@25            label 0.580 raw 0.583
+tau4x@12|tau4L@100           label 0.574 raw 0.571
+rret@50|tau4x@12             label 0.554 raw 0.558
+rret@50|tau4x@50             label 0.544 raw 0.555
+rret@50|tau4L@50             label 0.544 raw 0.555
+tau2x@100|tau4x@50           label 0.541 raw 0.563
+tau2x@100|tau4L@50           label 0.541 raw 0.563
+tau4x@25|tau4L@200           label 0.532 raw 0.534
+tau2x@100|tau4x@25           label 0.529 raw 0.542
+rret@100|tau4x@25            label 0.524 raw 0.537
+tau2x@100|tau4L@100          label 0.513 raw 0.536
+rret@100|tau4x@50            label 0.513 raw 0.532
+rret@100|tau4L@50            label 0.513 raw 0.532
+tau2x@50|tau4L@100           label 0.493 raw 0.507
+tau2x@100|tau4x@12           label 0.481 raw 0.482
+rret@100|tau4x@12            label 0.474 raw 0.475
+tau2x@25|tau4L@100           label 0.464 raw 0.469
+rret@200|tau4x@50            label 0.459 raw 0.484
+rret@200|tau4L@50            label 0.459 raw 0.484
+rret@200|tau4x@25            label 0.457 raw 0.471
+rret@100|tau4L@100           label 0.450 raw 0.468
+tau4x@12|tau4L@200           label 0.447 raw 0.443

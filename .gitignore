@@ -1,0 +1,24 @@
+# data, trained models, probe training sets, checkpoints
+work/
+data/
+banks/
+displacements/
+probes/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+# generated figures
+figures/out/
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+# misc
+.ipynb_checkpoints/
+.DS_Store
+logs/

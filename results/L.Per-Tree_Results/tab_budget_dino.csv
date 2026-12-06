@@ -1,0 +1,8 @@
+Budget,Allocation,Model-J,k-shift
+0,no proxies,79.03,76.9
+120k,60 full-length leaves,79.23,89.9
+,400 proxies,82.18,93.6
+240k,120 full-length leaves,80.28,91.0
+,800 proxies,83.34,94.4
+480k,240 full-length leaves,81.42,91.3
+,"1,600 proxies",85.52,96.1

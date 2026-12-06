@@ -1,0 +1,37 @@
+# exp68: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp68/build.log
+combined MAE_fcombo 1000
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 200, "scale": 7.123113610136303, "real_norm": 4.0037673153490845, "proxy_norm": 0.5620810693868002}
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 200, "scale": 4.203226939314078, "real_norm": 4.0037673153490845, "proxy_norm": 0.9525460730898476}
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 1000, "scale": 8.373227777210863, "real_norm": 4.0037673153490845, "proxy_norm": 0.4781629524334696}
+{"tree": "MAE", "mode": "all", "n_real": 699, "n_proxy": 200, "scale": 6.223072933425398, "real_norm": 4.0037673153490845, "proxy_norm": 0.6433746411429684}
+
+### exp68/eval_MAE.log
+RESULT realall+proxy200_MAE_fullkmix {"modelj_test": 84.295, "n_train": 899, "n_eval": 200, "k10": {"acc": 91.79999828338623, "pred_pos": 15.550000190734863, "oracle_k_acc": 95.24999856948853}, "k30": {"acc": 86.65000200271606, "pred_pos": 34.5, "oracle_k_acc": 87.8000020980835}, "k50": {"acc": 78.39999794960022, "pred_pos": 51.70000076293945, "oracle_k_acc": 79.40000295639038}, "k70": {"acc": 70.72499990463257, "pred_pos": 57.875, "oracle_k_acc": 75.80000162124634}, "k90": {"acc": 70.47500014305115, "pred_pos": 67.4749984741211, "oracle_k_acc": 86.65000200271606}}
+RESULT realall+proxy200_MAE_lcfull {"modelj_test": 85.365, "n_train": 899, "n_eval": 200, "k10": {"acc": 84.10000205039978, "pred_pos": 24.899999618530273, "oracle_k_acc": 96.39999866485596}, "k30": {"acc": 86.44999861717224, "pred_pos": 37.29999923706055, "oracle_k_acc": 89.80000019073486}, "k50": {"acc": 80.9499979019165, "pred_pos": 46.45000076293945, "oracle_k_acc": 81.74999952316284}, "k70": {"acc": 66.8749988079071, "pred_pos": 45.724998474121094, "oracle_k_acc": 76.80000066757202}, "k90": {"acc": 52.85000205039978, "pred_pos": 46.04999923706055, "oracle_k_acc": 86.94999814033508}}
+RESULT realall+proxy200_MAE_lfkmix_s400 {"modelj_test": 85.355, "n_train": 899, "n_eval": 200, "k10": {"acc": 86.77499890327454, "pred_pos": 21.875, "oracle_k_acc": 96.05000019073486}, "k30": {"acc": 85.6249988079071, "pred_pos": 37.125, "oracle_k_acc": 88.89999985694885}, "k50": {"acc": 78.64999771118164, "pred_pos": 46.20000076293945, "oracle_k_acc": 79.04999852180481}, "k70": {"acc": 65.22499918937683, "pred_pos": 44.32500076293945, "oracle_k_acc": 75.24999976158142}, "k90": {"acc": 51.07499957084656, "pred_pos": 44.474998474121094, "oracle_k_acc": 86.65000200271606}}
+RESULT realall+proxy1000_MAE_fcombo {"modelj_test": 86.935, "n_train": 1699, "n_eval": 200, "k10": {"acc": 89.80000019073486, "pred_pos": 19.75, "oracle_k_acc": 97.94999957084656}, "k30": {"acc": 90.37500023841858, "pred_pos": 35.474998474121094, "oracle_k_acc": 92.84999966621399}, "k50": {"acc": 85.02500057220459, "pred_pos": 49.67499923706055, "oracle_k_acc": 85.69999933242798}, "k70": {"acc": 76.02499723434448, "pred_pos": 57.525001525878906, "oracle_k_acc": 80.80000281333923}, "k90": {"acc": 70.3249990940094, "pred_pos": 65.2249984741211, "oracle_k_acc": 88.20000290870667}}
+
+### exp68/status.log
+MAE evalk RESULT realall+proxy200_MAE_fullkmix {"modelj_test": 84.295, "n_train": 899, "n_eval": 200, "k10": {"acc": 91.79999828338623, "pred_pos": 15.550000190734863, "oracle_k_acc": 95.24999856948853}, "k30": {"acc": 86.65000200271606, "pred_pos": 34.5, "oracle_k_acc": 87.8000020980835}, "k50": {"acc": 78.39999794960022, "pred_pos": 51.70000076293945, "oracle_k_acc": 79.40000295639038}, "k70": {"acc": 70.72499990463257, "pred_pos": 57.875, "oracle_k_acc": 75.80000162124634}, "k90": {"acc": 70.47500014305115, "pred_pos": 67.4749984741211, "oracle_k_acc": 86.65000200271606}}
+MAE evalk RESULT realall+proxy200_MAE_lcfull {"modelj_test": 85.365, "n_train": 899, "n_eval": 200, "k10": {"acc": 84.10000205039978, "pred_pos": 24.899999618530273, "oracle_k_acc": 96.39999866485596}, "k30": {"acc": 86.44999861717224, "pred_pos": 37.29999923706055, "oracle_k_acc": 89.80000019073486}, "k50": {"acc": 80.9499979019165, "pred_pos": 46.45000076293945, "oracle_k_acc": 81.74999952316284}, "k70": {"acc": 66.8749988079071, "pred_pos": 45.724998474121094, "oracle_k_acc": 76.80000066757202}, "k90": {"acc": 52.85000205039978, "pred_pos": 46.04999923706055, "oracle_k_acc": 86.94999814033508}}
+MAE evalk RESULT realall+proxy200_MAE_lfkmix_s400 {"modelj_test": 85.355, "n_train": 899, "n_eval": 200, "k10": {"acc": 86.77499890327454, "pred_pos": 21.875, "oracle_k_acc": 96.05000019073486}, "k30": {"acc": 85.6249988079071, "pred_pos": 37.125, "oracle_k_acc": 88.89999985694885}, "k50": {"acc": 78.64999771118164, "pred_pos": 46.20000076293945, "oracle_k_acc": 79.04999852180481}, "k70": {"acc": 65.22499918937683, "pred_pos": 44.32500076293945, "oracle_k_acc": 75.24999976158142}, "k90": {"acc": 51.07499957084656, "pred_pos": 44.474998474121094, "oracle_k_acc": 86.65000200271606}}
+MAE evalk RESULT realall+proxy1000_MAE_fcombo {"modelj_test": 86.935, "n_train": 1699, "n_eval": 200, "k10": {"acc": 89.80000019073486, "pred_pos": 19.75, "oracle_k_acc": 97.94999957084656}, "k30": {"acc": 90.37500023841858, "pred_pos": 35.474998474121094, "oracle_k_acc": 92.84999966621399}, "k50": {"acc": 85.02500057220459, "pred_pos": 49.67499923706055, "oracle_k_acc": 85.69999933242798}, "k70": {"acc": 76.02499723434448, "pred_pos": 57.525001525878906, "oracle_k_acc": 80.80000281333923}, "k90": {"acc": 70.3249990940094, "pred_pos": 65.2249984741211, "oracle_k_acc": 88.20000290870667}}
+
+### exp68/train_realall+proxy1000_MAE_fcombo.log
+VALIDATION best_val_acc=84.596 at_epoch=76/500 final_val_acc=81.556 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy1000_MAE_fcombo modelj_test 86.935
+
+### exp68/train_realall+proxy200_MAE_fullkmix.log
+VALIDATION best_val_acc=82.313 at_epoch=326/500 final_val_acc=81.889 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy200_MAE_fullkmix modelj_test 84.295
+
+### exp68/train_realall+proxy200_MAE_lcfull.log
+VALIDATION best_val_acc=83.434 at_epoch=476/500 final_val_acc=83.333 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy200_MAE_lcfull modelj_test 85.365
+
+### exp68/train_realall+proxy200_MAE_lfkmix_s400.log
+VALIDATION best_val_acc=83.051 at_epoch=401/500 final_val_acc=81.859 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy200_MAE_lfkmix_s400 modelj_test 85.355

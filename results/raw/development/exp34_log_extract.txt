@@ -1,0 +1,9 @@
+# exp34: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp34/build.log
+{"tree": "MAE", "mode": "r100", "n_real": 100, "n_proxy": 800, "scale": 10.382192167233587, "real_norm": 3.7330954795294353, "proxy_norm": 0.35956717226937507}
+
+### exp34/train.log
+VALIDATION best_val_acc=75.404 at_epoch=253/375 final_val_acc=73.071 (Model-J validation accuracy, evaluated every 25 epochs)
+running: MAE/layer_65/r_dsprobe/seed_1

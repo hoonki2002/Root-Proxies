@@ -1,0 +1,14 @@
+# exp4: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp4/sup100_shared_ref.log
+{"variant": "shared_ref", "seed": 1, "test_accuracy": {"SupViT": 64.765, "MAE": 84.24, "DINO": 78.06965174129353}, "macro_accuracy": 75.69155058043117}
+
+### exp4/sup100_specialist.log
+{"variant": "specialist", "seed": 1, "test_accuracy": {"SupViT": 66.27}, "macro_accuracy": 66.27}
+
+### exp4/sup200_shared_ref.log
+{"variant": "shared_ref", "seed": 1, "test_accuracy": {"SupViT": 75.515, "MAE": 84.11, "DINO": 78.0049751243781}, "macro_accuracy": 79.20999170812604}
+
+### exp4/sup200_specialist.log
+{"variant": "specialist", "seed": 1, "test_accuracy": {"SupViT": 78.35}, "macro_accuracy": 78.35}

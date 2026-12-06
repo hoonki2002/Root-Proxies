@@ -1,0 +1,5 @@
+Training set,Model-J test (k=50) / ResNet,Model-J test (k=50) / SupViT,Model-J test (k=50) / MAE,Model-J test (k=50) / DINO,k-shift-MJ / ResNet,k-shift-MJ / SupViT,k-shift-MJ / MAE,k-shift-MJ / DINO
+labelled leaves only,97.26,96.30,85.45,79.06,84.6,84.4,76.7,69.6
+"+ full-length leaves, same compute",97.75,98.95,86.28,81.25,92.3,98.2,83.6,79.1
+"+ root proxies, main pool",98.74,99.07,87.86,85.25,96.1,98.3,83.8,84.4
+"+ root proxies, larger pool (more compute)",99.07,-,88.92,87.49,97.2,-,86.5,87.9

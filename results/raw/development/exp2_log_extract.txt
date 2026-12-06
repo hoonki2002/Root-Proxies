@@ -1,0 +1,81 @@
+# exp2: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp2/full.log
+VALIDATION best_val_acc=96.674 at_epoch=451/500 final_val_acc=96.432 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+
+### exp2/real100+syn4x_d0.log
+VALIDATION best_val_acc=67.758 at_epoch=75/750 final_val_acc=56.884 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real100+syn4x_d1.log
+VALIDATION best_val_acc=68.284 at_epoch=75/750 final_val_acc=64.716 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+
+### exp2/real100+synshuf4x_d0.log
+VALIDATION best_val_acc=57.811 at_epoch=260/750 final_val_acc=50.305 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real100+synshuf4x_d1.log
+VALIDATION best_val_acc=58.558 at_epoch=75/750 final_val_acc=51.242 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+
+### exp2/real100_d0.log
+VALIDATION best_val_acc=68.126 at_epoch=1501/3000 final_val_acc=57.042 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real100_d1.log
+VALIDATION best_val_acc=67.842 at_epoch=1651/3000 final_val_acc=57.158 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real200+syn4x_d0.log
+VALIDATION best_val_acc=78.189 at_epoch=91/375 final_val_acc=66.389 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real200+syn4x_d1.log
+VALIDATION best_val_acc=77.6 at_epoch=55/375 final_val_acc=77.6 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+
+### exp2/real200+synshuf4x_d0.log
+VALIDATION best_val_acc=62.2 at_epoch=91/375 final_val_acc=49.968 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real200_d0.log
+VALIDATION best_val_acc=78.989 at_epoch=751/1500 final_val_acc=63.032 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real200_d1.log
+VALIDATION best_val_acc=79.232 at_epoch=601/1500 final_val_acc=67.326 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real400_d0.log
+VALIDATION best_val_acc=90.537 at_epoch=519/750 final_val_acc=50.032 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3
+
+### exp2/real400_d1.log
+VALIDATION best_val_acc=90.242 at_epoch=556/750 final_val_acc=89.684 (Model-J validation accuracy, evaluated every 25 epochs)
+running: SupViT/layer_53/r_dsprobe/seed_1
+running: SupViT/layer_53/r_dsprobe/seed_2
+running: SupViT/layer_53/r_dsprobe/seed_3

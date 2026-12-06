@@ -1,0 +1,42 @@
+# exp69: measured lines extracted from the experiment logs (training curves, per-model generation lines and
+# progress messages removed; paths replaced by $RP_WORK / $RDSPROBE_DIR). Sections = original log files.
+
+### exp69/build.log
+combined ResNet_rcombo 800
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 400, "scale": 1.638312225775143, "real_norm": 11.406810524248737, "proxy_norm": 6.96253763158715}
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 800, "scale": 1.5091089320253714, "real_norm": 11.406810524248737, "proxy_norm": 7.5586395933259}
+{"tree": "ResNet", "mode": "all", "n_real": 701, "n_proxy": 400, "scale": 1.244758918732408, "real_norm": 11.406810524248737, "proxy_norm": 9.163871294744196}
+
+### exp69/eval_ResNet.log
+RESULT real {"modelj_test": 97.235, "n_train": 701, "n_eval": 200, "k10": {"acc": 74.17500019073486, "pred_pos": 35.82500076293945, "oracle_k_acc": 99.40000176429749}, "k30": {"acc": 93.7250018119812, "pred_pos": 36.07500076293945, "oracle_k_acc": 98.69999885559082}, "k50": {"acc": 97.92500138282776, "pred_pos": 50.025001525878906, "oracle_k_acc": 97.75000214576721}, "k70": {"acc": 91.12499952316284, "pred_pos": 61.474998474121094, "oracle_k_acc": 97.69999980926514}, "k90": {"acc": 69.67499852180481, "pred_pos": 59.67499923706055, "oracle_k_acc": 98.7500011920929}}
+RESULT realall+proxy400_ResNet_lpft5new {"modelj_test": 98.385, "n_train": 1101, "n_eval": 200, "k10": {"acc": 75.80000162124634, "pred_pos": 34.20000076293945, "oracle_k_acc": 99.59999918937683}, "k30": {"acc": 95.02500295639038, "pred_pos": 34.875, "oracle_k_acc": 98.65000247955322}, "k50": {"acc": 98.72499704360962, "pred_pos": 50.07500076293945, "oracle_k_acc": 98.60000014305115}, "k70": {"acc": 92.59999990463257, "pred_pos": 62.849998474121094, "oracle_k_acc": 97.85000085830688}, "k90": {"acc": 70.09999752044678, "pred_pos": 60.099998474121094, "oracle_k_acc": 98.69999885559082}}
+RESULT realall+proxy400_ResNet_lfkmix_s175 {"modelj_test": 97.755, "n_train": 1101, "n_eval": 200, "k10": {"acc": 94.65000033378601, "pred_pos": 15.300000190734863, "oracle_k_acc": 99.44999814033508}, "k30": {"acc": 97.27500081062317, "pred_pos": 32.17499923706055, "oracle_k_acc": 98.60000014305115}, "k50": {"acc": 98.15000295639038, "pred_pos": 49.75, "oracle_k_acc": 98.4000027179718}, "k70": {"acc": 95.95000147819519, "pred_pos": 67.05000305175781, "oracle_k_acc": 97.75000214576721}, "k90": {"acc": 94.87500190734863, "pred_pos": 85.17500305175781, "oracle_k_acc": 98.60000014305115}}
+RESULT realall+proxy400_ResNet_lfkmix_s350 {"modelj_test": 98.045, "n_train": 1101, "n_eval": 200, "k10": {"acc": 95.52500247955322, "pred_pos": 14.475000381469727, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 97.89999723434448, "pred_pos": 31.700000762939453, "oracle_k_acc": 98.94999861717224}, "k50": {"acc": 98.67500066757202, "pred_pos": 50.375, "oracle_k_acc": 98.90000224113464}, "k70": {"acc": 97.89999723434448, "pred_pos": 69.3499984741211, "oracle_k_acc": 98.00000190734863}, "k90": {"acc": 98.1000006198883, "pred_pos": 89.0, "oracle_k_acc": 99.00000095367432}}
+RESULT realall+proxy800_ResNet_rcombo {"modelj_test": 98.685, "n_train": 1501, "n_eval": 200, "k10": {"acc": 97.27500081062317, "pred_pos": 12.725000381469727, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 99.09999966621399, "pred_pos": 30.450000762939453, "oracle_k_acc": 99.59999918937683}, "k50": {"acc": 98.84999990463257, "pred_pos": 49.400001525878906, "oracle_k_acc": 99.19999837875366}, "k70": {"acc": 97.94999957084656, "pred_pos": 68.6500015258789, "oracle_k_acc": 98.54999780654907}, "k90": {"acc": 98.15000295639038, "pred_pos": 88.5, "oracle_k_acc": 99.19999837875366}}
+
+### exp69/status.log
+ResNet evalk RESULT real {"modelj_test": 97.235, "n_train": 701, "n_eval": 200, "k10": {"acc": 74.17500019073486, "pred_pos": 35.82500076293945, "oracle_k_acc": 99.40000176429749}, "k30": {"acc": 93.7250018119812, "pred_pos": 36.07500076293945, "oracle_k_acc": 98.69999885559082}, "k50": {"acc": 97.92500138282776, "pred_pos": 50.025001525878906, "oracle_k_acc": 97.75000214576721}, "k70": {"acc": 91.12499952316284, "pred_pos": 61.474998474121094, "oracle_k_acc": 97.69999980926514}, "k90": {"acc": 69.67499852180481, "pred_pos": 59.67499923706055, "oracle_k_acc": 98.7500011920929}}
+ResNet evalk RESULT realall+proxy400_ResNet_lpft5new {"modelj_test": 98.385, "n_train": 1101, "n_eval": 200, "k10": {"acc": 75.80000162124634, "pred_pos": 34.20000076293945, "oracle_k_acc": 99.59999918937683}, "k30": {"acc": 95.02500295639038, "pred_pos": 34.875, "oracle_k_acc": 98.65000247955322}, "k50": {"acc": 98.72499704360962, "pred_pos": 50.07500076293945, "oracle_k_acc": 98.60000014305115}, "k70": {"acc": 92.59999990463257, "pred_pos": 62.849998474121094, "oracle_k_acc": 97.85000085830688}, "k90": {"acc": 70.09999752044678, "pred_pos": 60.099998474121094, "oracle_k_acc": 98.69999885559082}}
+ResNet evalk RESULT realall+proxy400_ResNet_lfkmix_s175 {"modelj_test": 97.755, "n_train": 1101, "n_eval": 200, "k10": {"acc": 94.65000033378601, "pred_pos": 15.300000190734863, "oracle_k_acc": 99.44999814033508}, "k30": {"acc": 97.27500081062317, "pred_pos": 32.17499923706055, "oracle_k_acc": 98.60000014305115}, "k50": {"acc": 98.15000295639038, "pred_pos": 49.75, "oracle_k_acc": 98.4000027179718}, "k70": {"acc": 95.95000147819519, "pred_pos": 67.05000305175781, "oracle_k_acc": 97.75000214576721}, "k90": {"acc": 94.87500190734863, "pred_pos": 85.17500305175781, "oracle_k_acc": 98.60000014305115}}
+ResNet evalk RESULT realall+proxy400_ResNet_lfkmix_s350 {"modelj_test": 98.045, "n_train": 1101, "n_eval": 200, "k10": {"acc": 95.52500247955322, "pred_pos": 14.475000381469727, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 97.89999723434448, "pred_pos": 31.700000762939453, "oracle_k_acc": 98.94999861717224}, "k50": {"acc": 98.67500066757202, "pred_pos": 50.375, "oracle_k_acc": 98.90000224113464}, "k70": {"acc": 97.89999723434448, "pred_pos": 69.3499984741211, "oracle_k_acc": 98.00000190734863}, "k90": {"acc": 98.1000006198883, "pred_pos": 89.0, "oracle_k_acc": 99.00000095367432}}
+ResNet evalk RESULT realall+proxy800_ResNet_rcombo {"modelj_test": 98.685, "n_train": 1501, "n_eval": 200, "k10": {"acc": 97.27500081062317, "pred_pos": 12.725000381469727, "oracle_k_acc": 99.75000023841858}, "k30": {"acc": 99.09999966621399, "pred_pos": 30.450000762939453, "oracle_k_acc": 99.59999918937683}, "k50": {"acc": 98.84999990463257, "pred_pos": 49.400001525878906, "oracle_k_acc": 99.19999837875366}, "k70": {"acc": 97.94999957084656, "pred_pos": 68.6500015258789, "oracle_k_acc": 98.54999780654907}, "k90": {"acc": 98.15000295639038, "pred_pos": 88.5, "oracle_k_acc": 99.19999837875366}}
+
+### exp69/train_real.log
+VALIDATION best_val_acc=96.67 at_epoch=76/500 final_val_acc=95.76 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED real modelj_test 97.235
+
+### exp69/train_realall+proxy400_ResNet_lfkmix_s175.log
+VALIDATION best_val_acc=97.09 at_epoch=51/500 final_val_acc=89.16 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy400_ResNet_lfkmix_s175 modelj_test 97.755
+
+### exp69/train_realall+proxy400_ResNet_lfkmix_s350.log
+VALIDATION best_val_acc=97.36 at_epoch=76/500 final_val_acc=81.1 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy400_ResNet_lfkmix_s350 modelj_test 98.045
+
+### exp69/train_realall+proxy400_ResNet_lpft5new.log
+VALIDATION best_val_acc=97.77 at_epoch=51/500 final_val_acc=93.38 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy400_ResNet_lpft5new modelj_test 98.385
+
+### exp69/train_realall+proxy800_ResNet_rcombo.log
+VALIDATION best_val_acc=98.03 at_epoch=26/500 final_val_acc=94.16 (Model-J validation accuracy, evaluated every 25 epochs)
+SAVED realall+proxy800_ResNet_rcombo modelj_test 98.685
